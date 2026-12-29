@@ -10,7 +10,9 @@ const https = require('https');
 
 const REPO = path.resolve(__dirname, '..');
 const EPG_DIR = path.join(REPO, 'A', 'epg');
-const LIST = path.join(REPO, 'tv.txt');
+// 频道名单：根目录 tv.txt 优先，其次 A/tv.txt（两种放法都支持）
+const CANDIDATES = [path.join(REPO, 'A', 'z_v.png'), path.join(REPO, 'tv.txt'), path.join(REPO, 'A', 'tv.txt')];
+const LIST = CANDIDATES.find(p => fs.existsSync(p)) || CANDIDATES[0];
 const SOURCE = 'https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc-desc.xml.gz';
 
 function get(url, depth = 0) {
@@ -54,8 +56,9 @@ function placeholder(name) {
 }
 
 (async () => {
-  if (!fs.existsSync(LIST)) throw new Error('找不到 tv.txt');
+  if (!fs.existsSync(LIST)) throw new Error('找不到 tv.txt（根目录或 A/ 下均可）');
   const names = readNames(LIST);
+  console.log('名单文件', LIST);
   console.log('频道名', names.length);
 
   console.log('下载 EPG 源...');
@@ -91,4 +94,6 @@ function placeholder(name) {
   }
   console.log(`真实 ${real} / 保留占位 ${kept} / 新建占位 ${made}`);
 })().catch(e => { console.error(e); process.exit(1); });
+
+
 
