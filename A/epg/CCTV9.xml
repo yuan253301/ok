@@ -1,0 +1,921 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="CCTV9">
+    <display-name lang="zh">CCTV9</display-name>
+    <display-name lang="zh">CCTV-9</display-name>
+    <display-name lang="zh">CCTV-9纪录</display-name>
+    <display-name lang="zh">CCTV-9 纪录</display-name>
+    <display-name lang="zh">CCTV9纪录</display-name>
+    <display-name lang="zh">CCTV 9</display-name>
+    <display-name lang="zh">CCTV-9 高清</display-name>
+    <display-name lang="zh">CCTV9 高清</display-name>
+    <display-name lang="zh">CCTV-9高清</display-name>
+    <display-name lang="zh">CCTV9HD</display-name>
+    <display-name lang="zh">CCTV-9HD</display-name>
+    <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV9.png" />
+    <group>央视</group>
+  </channel>
+<programme start="20261223003100 +0800" stop="20261223012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(356)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261223012700 +0800" stop="20261223022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(356):我的观熊日记</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261223022300 +0800" stop="20261223025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(356):野性的呼唤Ⅱ(3)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261223025300 +0800" stop="20261223035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(359):风起三山开新网</title>
+  </programme>
+<programme start="20261223035400 +0800" stop="20261223041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(356):动物守护行动(4)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261223041100 +0800" stop="20261223044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(356):野性的呼唤Ⅱ(3)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261223044600 +0800" stop="20261223054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(312):活出滋味儿(2)</title>
+  </programme>
+<programme start="20261223054200 +0800" stop="20261223054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261223054600 +0800" stop="20261223064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(356)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261223064700 +0800" stop="20261223074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(356):我的观熊日记</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261223074300 +0800" stop="20261223075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(356):动物守护行动(4)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261223075900 +0800" stop="20261223083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(356):野性的呼唤Ⅱ(3)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261223083100 +0800" stop="20261223092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(359):风起三山开新网</title>
+  </programme>
+<programme start="20261223092700 +0800" stop="20261223102600 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(356)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261223102600 +0800" stop="20261223112400 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(356):我的观熊日记</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261223112400 +0800" stop="20261223122700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(360):大猫的王国(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261223122700 +0800" stop="20261223133100 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(359):风起三山开新网</title>
+  </programme>
+<programme start="20261223133100 +0800" stop="20261223143000 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(356)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261223143000 +0800" stop="20261223152800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(356):我的观熊日记</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261223152800 +0800" stop="20261223162700 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(312):活出滋味儿(2)</title>
+  </programme>
+<programme start="20261223162700 +0800" stop="20261223172800 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(360):大猫的王国(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261223172800 +0800" stop="20261223182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(357)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261223182700 +0800" stop="20261223192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(357)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261223192700 +0800" stop="20261223200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(357)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261223200000 +0800" stop="20261223210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261223210000 +0800" stop="20261223220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(361)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261223220400 +0800" stop="20261223230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(313)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261223230600 +0800" stop="20261223232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(357)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261223232700 +0800" stop="20261224003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(361)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261224003100 +0800" stop="20261224012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(357):动物家族传奇(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261224012700 +0800" stop="20261224022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(357):动物家族传奇(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261224022300 +0800" stop="20261224025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(1)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261224025300 +0800" stop="20261224032300 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(1)</title>
+  </programme>
+<programme start="20261224032300 +0800" stop="20261224035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(2)</title>
+  </programme>
+<programme start="20261224035400 +0800" stop="20261224041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(357):动物守护行动(5)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261224041100 +0800" stop="20261224044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(1)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261224044600 +0800" stop="20261224054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(313):活出滋味儿(3)</title>
+  </programme>
+<programme start="20261224054200 +0800" stop="20261224054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261224054600 +0800" stop="20261224064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(357):动物家族传奇(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261224064700 +0800" stop="20261224074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(357):动物家族传奇(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261224074300 +0800" stop="20261224075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(357):动物守护行动(5)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261224075900 +0800" stop="20261224083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(1)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261224083100 +0800" stop="20261224085900 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(1)</title>
+  </programme>
+<programme start="20261224085900 +0800" stop="20261224092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(2)</title>
+  </programme>
+<programme start="20261224092700 +0800" stop="20261224102600 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(357):动物家族传奇(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261224102600 +0800" stop="20261224112400 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(357):动物家族传奇(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261224112400 +0800" stop="20261224122700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(361):寻找日意格(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261224122700 +0800" stop="20261224125900 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(1)</title>
+  </programme>
+<programme start="20261224125900 +0800" stop="20261224133100 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(360):熊猫守护故事(2)</title>
+  </programme>
+<programme start="20261224133100 +0800" stop="20261224143000 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(357):动物家族传奇(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261224143000 +0800" stop="20261224152800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(357):动物家族传奇(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261224152800 +0800" stop="20261224162700 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(313):活出滋味儿(3)</title>
+  </programme>
+<programme start="20261224162700 +0800" stop="20261224172800 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(361):寻找日意格(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261224172800 +0800" stop="20261224182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(358)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261224182700 +0800" stop="20261224192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(358)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261224192700 +0800" stop="20261224200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(358)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261224210000 +0800" stop="20261224220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(362)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261224220400 +0800" stop="20261224230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(314)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261224230600 +0800" stop="20261224232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(358)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261224232700 +0800" stop="20261225003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(362)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225003100 +0800" stop="20261225012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(358):动物家族传奇(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261225012700 +0800" stop="20261225022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(358):动物家族传奇(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261225022300 +0800" stop="20261225025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(2)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261225025300 +0800" stop="20261225032300 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361):大湖生灵(1)</title>
+  </programme>
+<programme start="20261225032300 +0800" stop="20261225035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361):大湖生灵(2)</title>
+  </programme>
+<programme start="20261225035400 +0800" stop="20261225041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(358):微乎大观(1)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261225041100 +0800" stop="20261225044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(2)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261225044600 +0800" stop="20261225054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(314):活出滋味儿(4)</title>
+  </programme>
+<programme start="20261225054200 +0800" stop="20261225054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261225054600 +0800" stop="20261225064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(358):动物家族传奇(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261225064700 +0800" stop="20261225074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(358):动物家族传奇(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261225074300 +0800" stop="20261225075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(358):微乎大观(1)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261225075900 +0800" stop="20261225083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(2)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261225083100 +0800" stop="20261225085900 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361):大湖生灵(1)</title>
+  </programme>
+<programme start="20261225085900 +0800" stop="20261225092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(361):大湖生灵(2)</title>
+  </programme>
+<programme start="20261225092700 +0800" stop="20261225102600 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:隐秘的野生王国(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225102600 +0800" stop="20261225112400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:隐秘的野生王国(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225112400 +0800" stop="20261225122700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:隐秘的野生王国(3)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225122700 +0800" stop="20261225133100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(310):荒野狮群(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225133100 +0800" stop="20261225143000 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(311):荒野狮群(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225143000 +0800" stop="20261225152800 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(312):荒野狮群(3)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225152800 +0800" stop="20261225162700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(313):荒野狮群(4)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225162700 +0800" stop="20261225172800 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(314):荒野狮群(5)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225172800 +0800" stop="20261225182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(359)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261225182700 +0800" stop="20261225192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(359)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261225192700 +0800" stop="20261225200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(359)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261225200000 +0800" stop="20261225210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261225210000 +0800" stop="20261225220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(363)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261225220400 +0800" stop="20261225230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(315)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261225230600 +0800" stop="20261225232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(359)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261225232700 +0800" stop="20261226003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(363)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261226003100 +0800" stop="20261226012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(359):动物家族传奇(5)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226012700 +0800" stop="20261226022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(359):动物家族传奇(6)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226022300 +0800" stop="20261226025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(3)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261226025300 +0800" stop="20261226032000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(1)</title>
+  </programme>
+<programme start="20261226032000 +0800" stop="20261226035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(362):家园·纪事(2)</title>
+  </programme>
+<programme start="20261226035400 +0800" stop="20261226041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(359):微乎大观(2)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261226041100 +0800" stop="20261226044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(3)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261226044600 +0800" stop="20261226050300 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(315):活出滋味儿(5)</title>
+  </programme>
+<programme start="20261226050300 +0800" stop="20261226052900 +0800" channel="CCTV9">
+    <title lang="zh">猎杀(21)</title>
+  <desc lang="zh">抗战时期，黑山镇上，见习修女安娜（蓝盈莹 饰）到劳工营救治被日军山县（孙亦沐 饰）严刑拷打的女地下党员苏雅（甄锡 饰）。苏雅的坚贞让安娜感动，并萌生帮助她的愿望。在安娜的帮助下，游击队知道了苏雅的处境，并决定进行营救。逃狱成功，但慌乱中游击队却错过了安娜和苏雅，接走了其他的女犯。从此，安娜这个善良、羞涩的女孩走上了一条充满血雨腥风的道路。</desc></programme>
+<programme start="20261226052900 +0800" stop="20261226054200 +0800" channel="CCTV9">
+    <title lang="zh">大国小鲜-石榴说</title>
+    <desc lang="zh">《大国小鲜·石榴说》是一部8K超高清美食文化微纪录片，以石榴为切入点，讲述中国饮食文化中的小故事，展现大国风味与人间烟火。</desc>
+  </programme>
+<programme start="20261226054200 +0800" stop="20261226054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261226054600 +0800" stop="20261226064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(359):动物家族传奇(5)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226064700 +0800" stop="20261226074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(359):动物家族传奇(6)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226074300 +0800" stop="20261226075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(359):微乎大观(2)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261226075900 +0800" stop="20261226093300 +0800" channel="CCTV9">
+    <title lang="zh">纪录影院(50)</title>
+    <desc lang="zh">《纪录影院》是CCTV-9纪录频道晚间黄金时段推出的长片展播栏目。节目精选国内外获奖佳作或重磅原创纪录电影，提供完整的沉浸式观影体验。内容涵盖历史、自然、人文等多个领域，以电影级的制作水准和深刻的主题内涵，为观众奉献一场场视听盛宴。</desc>
+  </programme>
+<programme start="20261226093300 +0800" stop="20261226103200 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(335):大猫传奇(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226103200 +0800" stop="20261226113000 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(335):大猫传奇(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226113000 +0800" stop="20261226123200 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(336):大猫传奇(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226123200 +0800" stop="20261226133100 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:不列颠群岛自然密码(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226133100 +0800" stop="20261226143000 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:不列颠群岛自然密码(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226143000 +0800" stop="20261226152800 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:不列颠群岛自然密码(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226152800 +0800" stop="20261226162700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:不列颠群岛自然密码(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226162700 +0800" stop="20261226172800 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:不列颠群岛自然密码(5)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226172800 +0800" stop="20261226182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(360)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261226182700 +0800" stop="20261226192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(360)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261226192700 +0800" stop="20261226200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(360)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261226200000 +0800" stop="20261226210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(363)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261226210000 +0800" stop="20261226220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(364)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261226220400 +0800" stop="20261226230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(316)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261226230600 +0800" stop="20261226232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(360)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261226232700 +0800" stop="20261227003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(364)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261227003100 +0800" stop="20261227012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:动物生存竞技场(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227012700 +0800" stop="20261227022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:动物生存竞技场(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227022300 +0800" stop="20261227025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(4)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261227025300 +0800" stop="20261227032300 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(363):家园·纪事(3)</title>
+  </programme>
+<programme start="20261227032300 +0800" stop="20261227035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(363):家园·纪事(4)</title>
+  </programme>
+<programme start="20261227035400 +0800" stop="20261227041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(360):微乎大观(3)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261227041100 +0800" stop="20261227044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(4)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261227044600 +0800" stop="20261227054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(316):活出滋味儿(6)</title>
+  </programme>
+<programme start="20261227054200 +0800" stop="20261227054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261227054600 +0800" stop="20261227064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:动物生存竞技场(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227064700 +0800" stop="20261227074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:动物生存竞技场(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227074300 +0800" stop="20261227075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(360):微乎大观(3)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261227075900 +0800" stop="20261227083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(4)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261227083100 +0800" stop="20261227085900 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(363):家园·纪事(3)</title>
+  </programme>
+<programme start="20261227085900 +0800" stop="20261227092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(363):家园·纪事(4)</title>
+  </programme>
+<programme start="20261227092700 +0800" stop="20261227102600 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(343):动物妈妈日记</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227102600 +0800" stop="20261227112400 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(342):沙漠奇景</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227112400 +0800" stop="20261227122700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:猎手与猎物的终极对决</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227122700 +0800" stop="20261227133100 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:猎手与猎物的终极对决</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227133100 +0800" stop="20261227143000 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:猎手与猎物的终极对决</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227143000 +0800" stop="20261227152800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:猎手与猎物的终极对决</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227152800 +0800" stop="20261227162700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:猎手与猎物的终极对决</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227162700 +0800" stop="20261227172800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:猎手与猎物的终极对决</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227172800 +0800" stop="20261227182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(361)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261227182700 +0800" stop="20261227192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(361)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261227192700 +0800" stop="20261227200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(361)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261227200000 +0800" stop="20261227210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(364)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261227210000 +0800" stop="20261227220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(365)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261227220400 +0800" stop="20261227233800 +0800" channel="CCTV9">
+    <title lang="zh">纪录影院(51)</title>
+    <desc lang="zh">《纪录影院》是CCTV-9纪录频道晚间黄金时段推出的长片展播栏目。节目精选国内外获奖佳作或重磅原创纪录电影，提供完整的沉浸式观影体验。内容涵盖历史、自然、人文等多个领域，以电影级的制作水准和深刻的主题内涵，为观众奉献一场场视听盛宴。</desc>
+  </programme>
+<programme start="20261227233800 +0800" stop="20261228000000 +0800" channel="CCTV9">
+    <title lang="zh">9视频(361)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261228000000 +0800" stop="20261228010300 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(365):非洲蜜獾</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228010300 +0800" stop="20261228020000 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:动物生存竞技场(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261228020000 +0800" stop="20261228025700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:动物生存竞技场(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261228025700 +0800" stop="20261228035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(364):黄河归故(1)</title>
+  </programme>
+<programme start="20261228035400 +0800" stop="20261228041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(361):微乎大观(4)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261228041100 +0800" stop="20261228044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(5)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261228044600 +0800" stop="20261228054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(316):活出滋味儿(6)</title>
+  </programme>
+<programme start="20261228054200 +0800" stop="20261228054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261228054600 +0800" stop="20261228064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然:动物生存竞技场(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261228064700 +0800" stop="20261228074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象:动物生存竞技场(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261228074300 +0800" stop="20261228075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(361):微乎大观(4)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261228075900 +0800" stop="20261228083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(5)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261228083100 +0800" stop="20261228092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(364):黄河归故(1)</title>
+  </programme>
+<programme start="20261228092700 +0800" stop="20261228102600 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大堡礁的四季生灵(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228102600 +0800" stop="20261228112400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大堡礁的四季生灵(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228112400 +0800" stop="20261228122700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大堡礁的四季生灵(3)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228122700 +0800" stop="20261228133100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大堡礁的四季生灵(4)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228133100 +0800" stop="20261228143000 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(325):猎杀倒计时(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261228143000 +0800" stop="20261228152800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(325):猎杀倒计时(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261228152800 +0800" stop="20261228162700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(326):猎杀倒计时(3)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261228162700 +0800" stop="20261228172800 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(326):猎杀倒计时(4)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261228172800 +0800" stop="20261228182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(362)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261228182700 +0800" stop="20261228192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(362)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261228192700 +0800" stop="20261228200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(362)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261228200000 +0800" stop="20261228210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(365)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261228210000 +0800" stop="20261228220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(366)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261228220400 +0800" stop="20261228230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(317)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261228230600 +0800" stop="20261228232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(362)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261228232700 +0800" stop="20261229003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(366)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261229003100 +0800" stop="20261229012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(362):森林深处(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261229012700 +0800" stop="20261229022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(362):森林深处(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261229022300 +0800" stop="20261229025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(6)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261229025300 +0800" stop="20261229035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(365):黄河归故(2)</title>
+  </programme>
+<programme start="20261229035400 +0800" stop="20261229041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(362):微乎大观(5)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261229041100 +0800" stop="20261229044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(6)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261229044600 +0800" stop="20261229054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(317):三江之源(1)</title>
+  </programme>
+<programme start="20261229054200 +0800" stop="20261229054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261229054600 +0800" stop="20261229064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(362):森林深处(1)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261229064700 +0800" stop="20261229074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(362):森林深处(2)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261229074300 +0800" stop="20261229075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(362):微乎大观(5)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261229075900 +0800" stop="20261229083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源:我守敦煌日月长(6)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261229083100 +0800" stop="20261229092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(365):黄河归故(2)</title>
+  </programme>
+<programme start="20261229092700 +0800" stop="20261229102600 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大自然中的父母之爱(1)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261229102600 +0800" stop="20261229112400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野:大自然中的父母之爱(2)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261229112400 +0800" stop="20261229122700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229122700 +0800" stop="20261229133100 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229133100 +0800" stop="20261229143000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229143000 +0800" stop="20261229152800 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229152800 +0800" stop="20261229162700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229162700 +0800" stop="20261229172800 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现:自然的力量·大地生灵</title>
+  <desc lang="zh">特别呈现(297)</desc></programme>
+<programme start="20261229172800 +0800" stop="20261229182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(363)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261229182700 +0800" stop="20261229192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(363)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261229192700 +0800" stop="20261229200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(363)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261229200000 +0800" stop="20261229210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(366)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261229210000 +0800" stop="20261229220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(367)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261229220400 +0800" stop="20261229230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(318)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261229230600 +0800" stop="20261229232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(363)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261229232700 +0800" stop="20261230003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(367)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261230003100 +0800" stop="20261230012700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(363)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230012700 +0800" stop="20261230022300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(363)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261230022300 +0800" stop="20261230025300 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(363)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261230025300 +0800" stop="20261230035400 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(366)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261230035400 +0800" stop="20261230041100 +0800" channel="CCTV9">
+    <title lang="zh">9视频(363)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261230041100 +0800" stop="20261230044600 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(363)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261230044600 +0800" stop="20261230054200 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(318)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261230054200 +0800" stop="20261230054600 +0800" channel="CCTV9">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261230054600 +0800" stop="20261230064700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(363)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230064700 +0800" stop="20261230074300 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(363)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261230074300 +0800" stop="20261230075900 +0800" channel="CCTV9">
+    <title lang="zh">9视频(363)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261230075900 +0800" stop="20261230083100 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(363)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261230083100 +0800" stop="20261230092700 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(366)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261230092700 +0800" stop="20261230102600 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(352)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261230102600 +0800" stop="20261230112400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(353)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261230112400 +0800" stop="20261230122700 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(354)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261230122700 +0800" stop="20261230133100 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(317)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230133100 +0800" stop="20261230143000 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(317)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261230143000 +0800" stop="20261230152800 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(318)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230152800 +0800" stop="20261230162700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(318)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261230162700 +0800" stop="20261230172800 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(319)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230172800 +0800" stop="20261230182700 +0800" channel="CCTV9">
+    <title lang="zh">全景自然(364)</title>
+    <desc lang="zh">《全景自然》是CCTV-9纪录频道推出的自然生态类纪录片播出时段。节目聚焦全球范围内的自然景观、地质演变与生物多样性，通过4K超高清影像和前沿拍摄技术，全方位展现地球生态的壮丽图景与生命奇迹，带领观众沉浸于大自然的鬼斧神工之中。</desc>
+  </programme>
+<programme start="20261230182700 +0800" stop="20261230192700 +0800" channel="CCTV9">
+    <title lang="zh">魅力万象(364)</title>
+    <desc lang="zh">《魅力万象》是CCTV-9纪录频道的人文社会类纪录片栏目。节目以多元视角记录世界各地独特的风土人情、历史文化与社会变迁，通过生动的人物故事和细腻的镜头语言，展现人类文明的丰富多彩与无穷魅力，拓宽观众的国际视野。</desc>
+  </programme>
+<programme start="20261230192700 +0800" stop="20261230200000 +0800" channel="CCTV9">
+    <title lang="zh">活力·源(364)</title>
+    <desc lang="zh">《活力·源》是CCTV-9纪录频道关注科技、创新与可持续发展的纪录片时段。节目聚焦新能源、新技术及人类探索未知的历程，讲述科技创新背后的故事，展现人类如何通过智慧与努力寻找发展的源头活水，传递积极向上的时代精神。</desc>
+  </programme>
+<programme start="20261230200000 +0800" stop="20261230210000 +0800" channel="CCTV9">
+    <title lang="zh">特别呈现(367)</title>
+  <desc lang="zh">特别呈现是央视纪录频道的特别纪录片展播子栏目，精选重大题材与精品纪录片特别呈现，展现高品质纪实影像的深度与人文关怀。</desc></programme>
+<programme start="20261230210000 +0800" stop="20261230220400 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(368)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+<programme start="20261230220400 +0800" stop="20261230230600 +0800" channel="CCTV9">
+    <title lang="zh">故事中国(319)</title>
+  <desc lang="zh">故事中国是央视纪录频道的人文纪实子栏目，以故事化手法讲述中国历史人文、社会变迁与时代故事，展现当代中国的发展脉络与人文面貌。</desc></programme>
+<programme start="20261230230600 +0800" stop="20261230232700 +0800" channel="CCTV9">
+    <title lang="zh">9视频(364)</title>
+    <desc lang="zh">《9视频》是CCTV-9纪录频道打造的短视频纪录片品牌。节目时长精炼，节奏明快，选取极具趣味性或知识性的微观题材，以轻量化、碎片化的方式呈现大千世界的精彩瞬间，适应新媒体时代的观看习惯，让观众随时随地享受纪录片的魅力。</desc>
+  </programme>
+<programme start="20261230232700 +0800" stop="20261231003100 +0800" channel="CCTV9">
+    <title lang="zh">寰宇视野(368)</title>
+    <desc lang="zh">《寰宇视野》是CCTV-9纪录频道引进海外优质纪录片的旗舰栏目。节目与国际知名制作机构（如BBC、Discovery等）深度合作，同步播出全球顶尖的自然、历史、科技类纪录片。通过跨文化的视角，展示世界各地的奇观异景与文明成果，搭建起中外文化交流的桥梁。</desc>
+  </programme>
+</tv>

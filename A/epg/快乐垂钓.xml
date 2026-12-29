@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="快乐垂钓">
+    <display-name lang="zh">快乐垂钓</display-name>
+    <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" />
+    <group>湖南</group>
+  </channel>
+<programme start="20261223000000 +0800" stop="20261223010000 +0800" channel="快乐垂钓">
+    <title lang="zh">2026第八届王者之战决赛(11)</title>
+  <desc lang="zh">王者之战已经打响,一场真正的王者战队之间的角逐厮杀,即将在千龙湖的湖面上,逐雨而战.</desc></programme>
+<programme start="20261223010000 +0800" stop="20261223020000 +0800" channel="快乐垂钓">
+    <title lang="zh">2026第八届王者之战决赛(12)</title>
+  <desc lang="zh">王者之战已经打响,一场真正的王者战队之间的角逐厮杀,即将在千龙湖的湖面上,逐雨而战.</desc></programme>
+<programme start="20261223020000 +0800" stop="20261223080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261223080000 +0800" stop="20261223100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261223100000 +0800" stop="20261223110500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第一场</title>
+  <desc lang="zh">第五届CFL复赛第一场</desc></programme>
+<programme start="20261223110500 +0800" stop="20261223121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第二场</title>
+  <desc lang="zh">第五届CFL复赛第二场</desc></programme>
+<programme start="20261223121000 +0800" stop="20261223130000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(4)</title>
+    <desc lang="zh">一起钓鱼吧(4)</desc>
+  </programme>
+<programme start="20261223130000 +0800" stop="20261223133000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(上)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223133000 +0800" stop="20261223140000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(下)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223140000 +0800" stop="20261223150500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第一场</title>
+  <desc lang="zh">第五届CFL复赛第一场</desc></programme>
+<programme start="20261223150500 +0800" stop="20261223161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第二场</title>
+  <desc lang="zh">第五届CFL复赛第二场</desc></programme>
+<programme start="20261223161000 +0800" stop="20261223170000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(4)</title>
+    <desc lang="zh">一起钓鱼吧(4)</desc>
+  </programme>
+<programme start="20261223170000 +0800" stop="20261223173000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(上)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223173000 +0800" stop="20261223180000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(下)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223180000 +0800" stop="20261223190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第一场</title>
+  <desc lang="zh">第五届CFL复赛第一场</desc></programme>
+<programme start="20261223190500 +0800" stop="20261223201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第二场</title>
+  <desc lang="zh">第五届CFL复赛第二场</desc></programme>
+<programme start="20261223201000 +0800" stop="20261223210000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(4)</title>
+    <desc lang="zh">一起钓鱼吧(4)</desc>
+  </programme>
+<programme start="20261223210000 +0800" stop="20261223213000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(上)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223213000 +0800" stop="20261223220000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(下)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261223220000 +0800" stop="20261224000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261224000000 +0800" stop="20261224010500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第一场</title>
+  <desc lang="zh">第五届CFL复赛第一场</desc></programme>
+<programme start="20261224010500 +0800" stop="20261224020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第二场</title>
+  <desc lang="zh">第五届CFL复赛第二场</desc></programme>
+<programme start="20261224020000 +0800" stop="20261224080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261224080000 +0800" stop="20261224100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261224100000 +0800" stop="20261224110500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第三场</title>
+  <desc lang="zh">第五届CFL复赛第三场</desc></programme>
+<programme start="20261224110500 +0800" stop="20261224121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第四场</title>
+  <desc lang="zh">第五届CFL复赛第四场</desc></programme>
+<programme start="20261224121000 +0800" stop="20261224130000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(5)</title>
+    <desc lang="zh">一起钓鱼吧(5)</desc>
+  </programme>
+<programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261224140000 +0800" stop="20261224150500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第三场</title>
+  <desc lang="zh">第五届CFL复赛第三场</desc></programme>
+<programme start="20261224150500 +0800" stop="20261224161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第四场</title>
+  <desc lang="zh">第五届CFL复赛第四场</desc></programme>
+<programme start="20261224161000 +0800" stop="20261224170000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(5)</title>
+    <desc lang="zh">一起钓鱼吧(5)</desc>
+  </programme>
+<programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261224180000 +0800" stop="20261224190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第三场</title>
+  <desc lang="zh">第五届CFL复赛第三场</desc></programme>
+<programme start="20261224190500 +0800" stop="20261224201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第四场</title>
+  <desc lang="zh">第五届CFL复赛第四场</desc></programme>
+<programme start="20261224201000 +0800" stop="20261224210000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(5)</title>
+    <desc lang="zh">一起钓鱼吧(5)</desc>
+  </programme>
+<programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261224220000 +0800" stop="20261225000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261225000000 +0800" stop="20261225010500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第三场</title>
+  <desc lang="zh">第五届CFL复赛第三场</desc></programme>
+<programme start="20261225010500 +0800" stop="20261225020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第四场</title>
+  <desc lang="zh">第五届CFL复赛第四场</desc></programme>
+<programme start="20261225020000 +0800" stop="20261225080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261225080000 +0800" stop="20261225100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261225100000 +0800" stop="20261225110500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第五场</title>
+  <desc lang="zh">第五届CFL复赛第五场</desc></programme>
+<programme start="20261225110500 +0800" stop="20261225121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第一场</title>
+  <desc lang="zh">第五届CFL半决赛第一场</desc></programme>
+<programme start="20261225121000 +0800" stop="20261225130000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(6)</title>
+    <desc lang="zh">一起钓鱼吧(6)</desc>
+  </programme>
+<programme start="20261225130000 +0800" stop="20261225133000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(上)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(下)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225140000 +0800" stop="20261225150500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第五场</title>
+  <desc lang="zh">第五届CFL复赛第五场</desc></programme>
+<programme start="20261225150500 +0800" stop="20261225161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第一场</title>
+  <desc lang="zh">第五届CFL半决赛第一场</desc></programme>
+<programme start="20261225161000 +0800" stop="20261225170000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(6)</title>
+    <desc lang="zh">一起钓鱼吧(6)</desc>
+  </programme>
+<programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(上)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(下)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225180000 +0800" stop="20261225190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第五场</title>
+  <desc lang="zh">第五届CFL复赛第五场</desc></programme>
+<programme start="20261225190500 +0800" stop="20261225201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第一场</title>
+  <desc lang="zh">第五届CFL半决赛第一场</desc></programme>
+<programme start="20261225201000 +0800" stop="20261225210000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(6)</title>
+    <desc lang="zh">一起钓鱼吧(6)</desc>
+  </programme>
+<programme start="20261225210000 +0800" stop="20261225213000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(上)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225213000 +0800" stop="20261225220000 +0800" channel="快乐垂钓">
+    <title lang="zh">热血钓客:济南站(下)</title>
+    <desc lang="zh">钓鱼比赛栏目。</desc>
+  </programme>
+<programme start="20261225220000 +0800" stop="20261226000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261226000000 +0800" stop="20261226010500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛第五场</title>
+  <desc lang="zh">第五届CFL复赛第五场</desc></programme>
+<programme start="20261226010500 +0800" stop="20261226020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第一场</title>
+  <desc lang="zh">第五届CFL半决赛第一场</desc></programme>
+<programme start="20261226020000 +0800" stop="20261226080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261226080000 +0800" stop="20261226100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261226100000 +0800" stop="20261226110500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第二场</title>
+  <desc lang="zh">第五届CFL半决赛第二场</desc></programme>
+<programme start="20261226110500 +0800" stop="20261226121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第三场</title>
+  <desc lang="zh">第五届CFL半决赛第三场</desc></programme>
+<programme start="20261226121000 +0800" stop="20261226130000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(7)</title>
+    <desc lang="zh">一起钓鱼吧(7)</desc>
+  </programme>
+<programme start="20261226130000 +0800" stop="20261226140000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:黑坑拖钓巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261226140000 +0800" stop="20261226150500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第二场</title>
+  <desc lang="zh">第五届CFL半决赛第二场</desc></programme>
+<programme start="20261226150500 +0800" stop="20261226161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第三场</title>
+  <desc lang="zh">第五届CFL半决赛第三场</desc></programme>
+<programme start="20261226161000 +0800" stop="20261226170000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(7)</title>
+    <desc lang="zh">一起钓鱼吧(7)</desc>
+  </programme>
+<programme start="20261226170000 +0800" stop="20261226180000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:黑坑拖钓巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261226180000 +0800" stop="20261226190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第二场</title>
+  <desc lang="zh">第五届CFL半决赛第二场</desc></programme>
+<programme start="20261226190500 +0800" stop="20261226201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第三场</title>
+  <desc lang="zh">第五届CFL半决赛第三场</desc></programme>
+<programme start="20261226201000 +0800" stop="20261226210000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(7)</title>
+    <desc lang="zh">一起钓鱼吧(7)</desc>
+  </programme>
+<programme start="20261226210000 +0800" stop="20261226220000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:黑坑拖钓巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261226220000 +0800" stop="20261227000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261227000000 +0800" stop="20261227010500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第二场</title>
+  <desc lang="zh">第五届CFL半决赛第二场</desc></programme>
+<programme start="20261227010500 +0800" stop="20261227020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第三场</title>
+  <desc lang="zh">第五届CFL半决赛第三场</desc></programme>
+<programme start="20261227020000 +0800" stop="20261227080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261227080000 +0800" stop="20261227100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261227100000 +0800" stop="20261227110500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第四场</title>
+  <desc lang="zh">第五届CFL半决赛第四场</desc></programme>
+<programme start="20261227110500 +0800" stop="20261227121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛第一场</title>
+  <desc lang="zh">第五届CFL决赛第一场</desc></programme>
+<programme start="20261227121000 +0800" stop="20261227130000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(8)</title>
+    <desc lang="zh">一起钓鱼吧(8)</desc>
+  </programme>
+<programme start="20261227130000 +0800" stop="20261227133000 +0800" channel="快乐垂钓">
+    <title lang="zh">钩尖上的美食:鲜香凉粉鲫鱼</title>
+    <desc lang="zh">总是妄想一步登天,技术不行就剑走偏锋,从饵料上追赶上大师们的脚步,去抢先赢得那一汪清水的馈赠。</desc>
+  </programme>
+<programme start="20261227133000 +0800" stop="20261227140000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:低温天钓鲫选位</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261227140000 +0800" stop="20261227150500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第四场</title>
+  <desc lang="zh">第五届CFL半决赛第四场</desc></programme>
+<programme start="20261227150500 +0800" stop="20261227161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛第一场</title>
+  <desc lang="zh">第五届CFL决赛第一场</desc></programme>
+<programme start="20261227161000 +0800" stop="20261227170000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(8)</title>
+    <desc lang="zh">一起钓鱼吧(8)</desc>
+  </programme>
+<programme start="20261227170000 +0800" stop="20261227173000 +0800" channel="快乐垂钓">
+    <title lang="zh">钩尖上的美食:鲜香凉粉鲫鱼</title>
+    <desc lang="zh">总是妄想一步登天,技术不行就剑走偏锋,从饵料上追赶上大师们的脚步,去抢先赢得那一汪清水的馈赠。</desc>
+  </programme>
+<programme start="20261227173000 +0800" stop="20261227180000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:低温天钓鲫选位</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261227180000 +0800" stop="20261227190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛第四场</title>
+  <desc lang="zh">第五届CFL半决赛第四场</desc></programme>
+<programme start="20261227190500 +0800" stop="20261227201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛第一场</title>
+  <desc lang="zh">第五届CFL决赛第一场</desc></programme>
+<programme start="20261227201000 +0800" stop="20261227210000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(8)</title>
+    <desc lang="zh">一起钓鱼吧(8)</desc>
+  </programme>
+<programme start="20261227210000 +0800" stop="20261227213000 +0800" channel="快乐垂钓">
+    <title lang="zh">钩尖上的美食:鲜香凉粉鲫鱼</title>
+    <desc lang="zh">总是妄想一步登天,技术不行就剑走偏锋,从饵料上追赶上大师们的脚步,去抢先赢得那一汪清水的馈赠。</desc>
+  </programme>
+<programme start="20261227213000 +0800" stop="20261227220000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:低温天钓鲫选位</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261227220000 +0800" stop="20261228000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL半决赛</title>
+  <desc lang="zh">第五届CFL半决赛</desc></programme>
+<programme start="20261228010000 +0800" stop="20261228020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛</title>
+  <desc lang="zh">第五届CFL决赛</desc></programme>
+<programme start="20261228020000 +0800" stop="20261228080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261228080000 +0800" stop="20261228100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261228100000 +0800" stop="20261228105000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛</title>
+  <desc lang="zh">第五届CFL决赛</desc></programme>
+<programme start="20261228105000 +0800" stop="20261228120000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261228120000 +0800" stop="20261228124500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(9)</title>
+    <desc lang="zh">一起钓鱼吧(9)</desc>
+  </programme>
+<programme start="20261228124500 +0800" stop="20261228131500 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:短竿浅水寻野鲫</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261228131500 +0800" stop="20261228140000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261228140000 +0800" stop="20261228145000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛</title>
+  <desc lang="zh">第五届CFL决赛</desc></programme>
+<programme start="20261228145000 +0800" stop="20261228160000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261228160000 +0800" stop="20261228164500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(9)</title>
+    <desc lang="zh">一起钓鱼吧(9)</desc>
+  </programme>
+<programme start="20261228164500 +0800" stop="20261228171500 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:短竿浅水寻野鲫</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261228171500 +0800" stop="20261228180000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261228180000 +0800" stop="20261228185000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛</title>
+  <desc lang="zh">第五届CFL决赛</desc></programme>
+<programme start="20261228185000 +0800" stop="20261228200000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261228200000 +0800" stop="20261228204500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(9)</title>
+    <desc lang="zh">一起钓鱼吧(9)</desc>
+  </programme>
+<programme start="20261228204500 +0800" stop="20261228211500 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:短竿浅水寻野鲫</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261228211500 +0800" stop="20261228220000 +0800" channel="快乐垂钓">
+    <title lang="zh">寻找巨物:千岛湖搏巨青</title>
+    <desc lang="zh">《寻找巨物》将是一档具有真实性的户外游钓类节目。复杂精巧的“巨物寻找之旅”,只为探索不为人知的神奇水域，捕捉令人称奇的水中”巨物“，解密为之罕见的奇特钓法。</desc>
+  </programme>
+<programme start="20261228220000 +0800" stop="20261229000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261229000000 +0800" stop="20261229005000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL决赛</title>
+  <desc lang="zh">第五届CFL决赛</desc></programme>
+<programme start="20261229005000 +0800" stop="20261229020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261229020000 +0800" stop="20261229080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261229080000 +0800" stop="20261229100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261229100000 +0800" stop="20261229121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261229121000 +0800" stop="20261229131000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(10)</title>
+    <desc lang="zh">一起钓鱼吧(10)</desc>
+  </programme>
+<programme start="20261229131000 +0800" stop="20261229140000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:深水细线冬钓鲫</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261229140000 +0800" stop="20261229161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261229161000 +0800" stop="20261229171000 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧(10)</title>
+    <desc lang="zh">一起钓鱼吧(10)</desc>
+  </programme>
+<programme start="20261229171000 +0800" stop="20261229180000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:深水细线冬钓鲫</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261229180000 +0800" stop="20261229190500 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261229190500 +0800" stop="20261229194000 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(上)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261229194000 +0800" stop="20261229204500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧Ⅱ:去有鱼的地方(1)</title>
+    <desc lang="zh">一起钓鱼吧</desc>
+  </programme>
+<programme start="20261229204500 +0800" stop="20261229211500 +0800" channel="快乐垂钓">
+    <title lang="zh">就这样钓鱼:师徒冬日乐钓鲫(下)</title>
+    <desc lang="zh">就这样钓鱼——这是全国首档清新风格的钓鱼入门教学节目，让钓鱼变得简单、快乐与时尚</desc>
+  </programme>
+<programme start="20261229211500 +0800" stop="20261229220000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:深水细线冬钓鲫</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261229220000 +0800" stop="20261230000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261230000000 +0800" stop="20261230020000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261230020000 +0800" stop="20261230080000 +0800" channel="快乐垂钓">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261230080000 +0800" stop="20261230100000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+<programme start="20261230100000 +0800" stop="20261230121000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261230121000 +0800" stop="20261230131500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧Ⅱ:去有鱼的地方(1)</title>
+    <desc lang="zh">一起钓鱼吧</desc>
+  </programme>
+<programme start="20261230131500 +0800" stop="20261230140000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:寒冬拉饵黑大坑</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261230140000 +0800" stop="20261230161000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261230161000 +0800" stop="20261230171500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧Ⅱ:去有鱼的地方(1)</title>
+    <desc lang="zh">一起钓鱼吧</desc>
+  </programme>
+<programme start="20261230171500 +0800" stop="20261230180000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:寒冬拉饵黑大坑</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261230180000 +0800" stop="20261230201000 +0800" channel="快乐垂钓">
+    <title lang="zh">第五届CFL复赛</title>
+  <desc lang="zh">第五届CFL复赛</desc></programme>
+<programme start="20261230201000 +0800" stop="20261230211500 +0800" channel="快乐垂钓">
+    <title lang="zh">一起钓鱼吧Ⅱ:去有鱼的地方(1)</title>
+    <desc lang="zh">一起钓鱼吧</desc>
+  </programme>
+<programme start="20261230211500 +0800" stop="20261230220000 +0800" channel="快乐垂钓">
+    <title lang="zh">垂钓学院:寒冬拉饵黑大坑</title>
+    <desc lang="zh">钓鱼爱好者的进阶课堂。看似简单的闲来一钓，其实是一项庞杂的系统工程。无论你爱好江钓、库钓、竞技、休闲。垂钓学院为您悉心网罗各类钓法知识点、小窍门。美籍华人托马斯，探钓国内特色钓场，精彩实践，带您领略路亚的独特魅力！大型励志垂钓教学剧《化氏调集训练营》，讲述了国家一级垂钓大师化绍新老师与来自全国的九名爱钓鱼青年之间励志故事！</desc>
+  </programme>
+<programme start="20261230220000 +0800" stop="20261231000000 +0800" channel="快乐垂钓">
+    <title lang="zh">快乐垂钓商城会员日</title>
+    <desc lang="zh">本节目将以垂钓知识、专家示范、垂钓比赛、垂钓旅游、垂钓娱乐、钓具推荐等内容为基础,以专业、轻松的形式展示给观众极富趣味和知识性的专业视野。节目全面普及垂钓知识,体现出人与自然的和谐精神。</desc>
+  </programme>
+</tv>

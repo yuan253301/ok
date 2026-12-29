@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="安多卫视">
+    <display-name lang="zh">安多卫视</display-name>
+    <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E9%9D%92%E6%B5%B7/%E9%9D%92%E6%B5%B7%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" />
+    <group>卫视</group>
+  </channel>
+<programme start="20261223000000 +0800" stop="20261223001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261223001000 +0800" stop="20261223003000 +0800" channel="安多卫视">
+    <title lang="zh">金色童年</title>
+  <desc lang="zh">金色童年是一档面向少年儿童的综艺栏目，关注儿童成长与才艺展示。节目设有故事讲述、歌舞表演、互动游戏等环节，为孩子们提供展示自我的舞台。内容健康向上，氛围温馨活泼，陪伴小观众度过快乐的童年时光，深受家长与孩子喜爱。</desc></programme>
+<programme start="20261223003000 +0800" stop="20261223010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261223010000 +0800" stop="20261223070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261223070100 +0800" stop="20261223073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261223073100 +0800" stop="20261223080500 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261223080500 +0800" stop="20261223111000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261223111000 +0800" stop="20261223120000 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261223120000 +0800" stop="20261223122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261223122100 +0800" stop="20261223124900 +0800" channel="安多卫视">
+    <title lang="zh">金色童年</title>
+  <desc lang="zh">金色童年是一档面向少年儿童的综艺栏目，关注儿童成长与才艺展示。节目设有故事讲述、歌舞表演、互动游戏等环节，为孩子们提供展示自我的舞台。内容健康向上，氛围温馨活泼，陪伴小观众度过快乐的童年时光，深受家长与孩子喜爱。</desc></programme>
+<programme start="20261223124900 +0800" stop="20261223143000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261223143000 +0800" stop="20261223150000 +0800" channel="安多卫视">
+    <title lang="zh">健康指南</title>
+    <desc lang="zh">《健康指南》是CCTV卫生健康频道的健康科普栏目，聚焦季节养生、疾病预防、健康饮食等话题，为观众提供科学权威的健康指导与养生建议。</desc>
+  </programme>
+<programme start="20261223150000 +0800" stop="20261223180100 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261223180100 +0800" stop="20261223183300 +0800" channel="安多卫视">
+    <title lang="zh">金色童年</title>
+  <desc lang="zh">金色童年是一档面向少年儿童的综艺栏目，关注儿童成长与才艺展示。节目设有故事讲述、歌舞表演、互动游戏等环节，为孩子们提供展示自我的舞台。内容健康向上，氛围温馨活泼，陪伴小观众度过快乐的童年时光，深受家长与孩子喜爱。</desc></programme>
+<programme start="20261223183300 +0800" stop="20261223184900 +0800" channel="安多卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261223184900 +0800" stop="20261223193000 +0800" channel="安多卫视">
+    <title lang="zh">健康指南</title>
+    <desc lang="zh">《健康指南》是CCTV卫生健康频道的健康科普栏目，聚焦季节养生、疾病预防、健康饮食等话题，为观众提供科学权威的健康指导与养生建议。</desc>
+  </programme>
+<programme start="20261223193000 +0800" stop="20261223194900 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261223194900 +0800" stop="20261223200500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223200500 +0800" stop="20261223203000 +0800" channel="安多卫视">
+    <title lang="zh">新闻聚焦</title>
+  <desc lang="zh">新闻聚焦是藏语新闻深度报道节目，聚焦安多藏区社会热点与民生关切，以深入调查和多方解读呈现新闻背后的故事。</desc></programme>
+<programme start="20261223203000 +0800" stop="20261223205000 +0800" channel="安多卫视">
+    <title lang="zh">故乡跟我学普通话</title>
+  </programme>
+<programme start="20261223205000 +0800" stop="20261223223000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261223223000 +0800" stop="20261223230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261223230000 +0800" stop="20261223230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223230500 +0800" stop="20261223232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261223232500 +0800" stop="20261223235959 +0800" channel="安多卫视">
+    <title lang="zh">新闻聚焦</title>
+  <desc lang="zh">新闻聚焦是藏语新闻深度报道节目，聚焦安多藏区社会热点与民生关切，以深入调查和多方解读呈现新闻背后的故事。</desc></programme>
+<programme start="20261224000000 +0800" stop="20261224001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261224001000 +0800" stop="20261224003000 +0800" channel="安多卫视">
+    <title lang="zh">故乡跟我学普通话</title>
+  </programme>
+<programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261224010000 +0800" stop="20261224070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261224070100 +0800" stop="20261224073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261224073100 +0800" stop="20261224080500 +0800" channel="安多卫视">
+    <title lang="zh">跟我学普通话第一访谈</title>
+  </programme>
+<programme start="20261224080500 +0800" stop="20261224113000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="安多卫视">
+    <title lang="zh">跟我学普通话第一访谈</title>
+  </programme>
+<programme start="20261224120000 +0800" stop="20261224122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261224122100 +0800" stop="20261224124900 +0800" channel="安多卫视">
+    <title lang="zh">新闻聚焦</title>
+  <desc lang="zh">新闻聚焦是藏语新闻深度报道节目，聚焦安多藏区社会热点与民生关切，以深入调查和多方解读呈现新闻背后的故事。</desc></programme>
+<programme start="20261224124900 +0800" stop="20261224143000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="安多卫视">
+    <title lang="zh">故乡</title>
+  </programme>
+<programme start="20261224150000 +0800" stop="20261224180100 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261224180100 +0800" stop="20261224183300 +0800" channel="安多卫视">
+    <title lang="zh">第一访谈</title>
+  </programme>
+<programme start="20261224183300 +0800" stop="20261224184900 +0800" channel="安多卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261224184900 +0800" stop="20261224193000 +0800" channel="安多卫视">
+    <title lang="zh">故乡</title>
+  </programme>
+<programme start="20261224193000 +0800" stop="20261224194900 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261224194900 +0800" stop="20261224200500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224200500 +0800" stop="20261224203000 +0800" channel="安多卫视">
+    <title lang="zh">写真</title>
+  <desc lang="zh">写真是藏语人文纪实节目，以镜头记录安多藏区自然风光、民俗风情与人文故事，展现青藏高原安多地区的独特文化与壮美景观。</desc></programme>
+<programme start="20261224203000 +0800" stop="20261224214000 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261224214000 +0800" stop="20261224223000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261224230000 +0800" stop="20261224230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224230500 +0800" stop="20261224232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261224232500 +0800" stop="20261224235959 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261225003000 +0800" stop="20261225010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261225010000 +0800" stop="20261225070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261225070100 +0800" stop="20261225073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261225073100 +0800" stop="20261225080500 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225080500 +0800" stop="20261225111000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261225111000 +0800" stop="20261225120000 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225120000 +0800" stop="20261225122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261225122100 +0800" stop="20261225131000 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225131000 +0800" stop="20261225143000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="安多卫视">
+    <title lang="zh">第一访谈</title>
+  </programme>
+<programme start="20261225150000 +0800" stop="20261225180100 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261225180100 +0800" stop="20261225183300 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225183300 +0800" stop="20261225184900 +0800" channel="安多卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261225184900 +0800" stop="20261225193000 +0800" channel="安多卫视">
+    <title lang="zh">写真</title>
+  <desc lang="zh">写真是藏语人文纪实节目，以镜头记录安多藏区自然风光、民俗风情与人文故事，展现青藏高原安多地区的独特文化与壮美景观。</desc></programme>
+<programme start="20261225193000 +0800" stop="20261225194900 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261225194900 +0800" stop="20261225200500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225200500 +0800" stop="20261225205000 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261225205000 +0800" stop="20261225223000 +0800" channel="安多卫视">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261225223000 +0800" stop="20261225230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261225230000 +0800" stop="20261225230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225230500 +0800" stop="20261225232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261225232500 +0800" stop="20261225235959 +0800" channel="安多卫视">
+    <title lang="zh">纪录片</title>
+    <desc lang="zh">关注于各行各业的新兴企业的成长史，将企业鲜为人知的奋斗历程、资源优势、文化理念，以生动易懂的方式娓娓道来。以真实、客观、感人、详尽的纪录片形式呈现在大众面前。</desc>
+  </programme>
+<programme start="20261226000000 +0800" stop="20261226001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261226001000 +0800" stop="20261226003000 +0800" channel="安多卫视">
+    <title lang="zh">经济新观察23金色童年</title>
+  </programme>
+<programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261226010000 +0800" stop="20261226070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261226070100 +0800" stop="20261226073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261226073100 +0800" stop="20261226075100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261226075100 +0800" stop="20261226110000 +0800" channel="安多卫视">
+    <title lang="zh">芝麻胡同(18-21)</title>
+  </programme>
+<programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261226120000 +0800" stop="20261226122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261226122100 +0800" stop="20261226125000 +0800" channel="安多卫视">
+    <title lang="zh">河湟(5)</title>
+  </programme>
+<programme start="20261226125000 +0800" stop="20261226143000 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(21-22)</title>
+  </programme>
+<programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="安多卫视">
+    <title lang="zh">河湟(6)</title>
+  </programme>
+<programme start="20261226150000 +0800" stop="20261226180100 +0800" channel="安多卫视">
+    <title lang="zh">红旗渠(22-25)</title>
+  </programme>
+<programme start="20261226180100 +0800" stop="20261226183300 +0800" channel="安多卫视">
+    <title lang="zh">第一访谈262</title>
+  </programme>
+<programme start="20261226183300 +0800" stop="20261226185800 +0800" channel="安多卫视">
+    <title lang="zh">三星堆荣耀觉醒(3-4)</title>
+  </programme>
+<programme start="20261226185800 +0800" stop="20261226193000 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20261226193000 +0800" stop="20261226195200 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261226195200 +0800" stop="20261226200000 +0800" channel="安多卫视">
+    <title lang="zh">天气预报(1)</title>
+  <desc lang="zh">青岛电视台QTV-3频道播出的天气预报节目，提供青岛地区的天气情况、温度变化、降水概率等信息，为观众的日常生活和出行提供参考。</desc></programme>
+<programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261226203000 +0800" stop="20261226220500 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(23-24)</title>
+  </programme>
+<programme start="20261226220500 +0800" stop="20261226223000 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261226230000 +0800" stop="20261226230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261226230500 +0800" stop="20261226232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261226232500 +0800" stop="20261226235959 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261227000000 +0800" stop="20261227001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261227001000 +0800" stop="20261227003000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然236</title>
+  </programme>
+<programme start="20261227003000 +0800" stop="20261227010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261227010000 +0800" stop="20261227070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261227070100 +0800" stop="20261227073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261227073100 +0800" stop="20261227075100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261227075100 +0800" stop="20261227110000 +0800" channel="安多卫视">
+    <title lang="zh">芝麻胡同(22-25)</title>
+  </programme>
+<programme start="20261227110000 +0800" stop="20261227113000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261227113000 +0800" stop="20261227120000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261227120000 +0800" stop="20261227122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261227122100 +0800" stop="20261227125000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然236</title>
+  </programme>
+<programme start="20261227125000 +0800" stop="20261227143000 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(23-24)</title>
+  </programme>
+<programme start="20261227143000 +0800" stop="20261227150000 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20261227150000 +0800" stop="20261227180100 +0800" channel="安多卫视">
+    <title lang="zh">红旗渠(26-29)</title>
+  </programme>
+<programme start="20261227180100 +0800" stop="20261227183300 +0800" channel="安多卫视">
+    <title lang="zh">中国藏医药438</title>
+  </programme>
+<programme start="20261227183300 +0800" stop="20261227185800 +0800" channel="安多卫视">
+    <title lang="zh">三星堆荣耀觉醒(5-6)</title>
+  </programme>
+<programme start="20261227185800 +0800" stop="20261227193000 +0800" channel="安多卫视">
+    <title lang="zh">第一访谈262</title>
+  </programme>
+<programme start="20261227193000 +0800" stop="20261227195200 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261227195200 +0800" stop="20261227200000 +0800" channel="安多卫视">
+    <title lang="zh">天气预报(1)</title>
+  <desc lang="zh">青岛电视台QTV-3频道播出的天气预报节目，提供青岛地区的天气情况、温度变化、降水概率等信息，为观众的日常生活和出行提供参考。</desc></programme>
+<programme start="20261227200000 +0800" stop="20261227203000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261227203000 +0800" stop="20261227220500 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(25-26)</title>
+  </programme>
+<programme start="20261227220500 +0800" stop="20261227223000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然236</title>
+  </programme>
+<programme start="20261227223000 +0800" stop="20261227230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261227230000 +0800" stop="20261227230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261227230500 +0800" stop="20261227232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261227232500 +0800" stop="20261227235959 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然237</title>
+  </programme>
+<programme start="20261228000000 +0800" stop="20261228001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261228001000 +0800" stop="20261228003000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然238</title>
+  </programme>
+<programme start="20261228003000 +0800" stop="20261228010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261228010000 +0800" stop="20261228070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261228070100 +0800" stop="20261228073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261228073100 +0800" stop="20261228075100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261228075100 +0800" stop="20261228110000 +0800" channel="安多卫视">
+    <title lang="zh">芝麻胡同(26-29)</title>
+  </programme>
+<programme start="20261228110000 +0800" stop="20261228113000 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
+  </programme>
+<programme start="20261228113000 +0800" stop="20261228120000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261228120000 +0800" stop="20261228122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261228122100 +0800" stop="20261228125000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261228125000 +0800" stop="20261228143000 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(25-26)</title>
+  </programme>
+<programme start="20261228143000 +0800" stop="20261228150000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然236</title>
+  </programme>
+<programme start="20261228150000 +0800" stop="20261228162000 +0800" channel="安多卫视">
+    <title lang="zh">红旗渠(30-31)</title>
+  </programme>
+<programme start="20261228162000 +0800" stop="20261228180100 +0800" channel="安多卫视">
+    <title lang="zh">心跳源计划(1-2)</title>
+  </programme>
+<programme start="20261228180100 +0800" stop="20261228183300 +0800" channel="安多卫视">
+    <title lang="zh">美丽中国(2)</title>
+  <desc lang="zh">《美丽中国》是一部展现中国自然风光与人文风情的纪录片，以高清镜头记录祖国大地的壮丽山河、多元文化与生态之美，传递生态文明与美丽中国建设理念。</desc></programme>
+<programme start="20261228183300 +0800" stop="20261228185800 +0800" channel="安多卫视">
+    <title lang="zh">三星堆荣耀觉醒(7-8)</title>
+  </programme>
+<programme start="20261228185800 +0800" stop="20261228193000 +0800" channel="安多卫视">
+    <title lang="zh">美丽中国(3)</title>
+  <desc lang="zh">《美丽中国》是一部展现中国自然风光与人文风情的纪录片，以高清镜头记录祖国大地的壮丽山河、多元文化与生态之美，传递生态文明与美丽中国建设理念。</desc></programme>
+<programme start="20261228193000 +0800" stop="20261228195200 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261228195200 +0800" stop="20261228200000 +0800" channel="安多卫视">
+    <title lang="zh">天气预报(1)</title>
+  <desc lang="zh">青岛电视台QTV-3频道播出的天气预报节目，提供青岛地区的天气情况、温度变化、降水概率等信息，为观众的日常生活和出行提供参考。</desc></programme>
+<programme start="20261228200000 +0800" stop="20261228203000 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
+  </programme>
+<programme start="20261228203000 +0800" stop="20261228213000 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(27)</title>
+  </programme>
+<programme start="20261228213000 +0800" stop="20261228220500 +0800" channel="安多卫视">
+    <title lang="zh">前行者(1)</title>
+  <desc lang="zh">地下党谍战剧，设定在三十年代的上海。中共地下党员陈亨在敌人的心脏地带执行任务，以银行职员的身份为掩护收集情报。他与妻子各自的隐藏身份让二人生活充满惊险，一次次与死神擦肩而过。剧情展现了我党地下工作者的坚定信念和无私奉献，以及在白色恐怖下的艰难处境。</desc></programme>
+<programme start="20261228220500 +0800" stop="20261228223000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然237</title>
+  </programme>
+<programme start="20261228223000 +0800" stop="20261228230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261228230000 +0800" stop="20261228230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261228230500 +0800" stop="20261228232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261228232500 +0800" stop="20261228235959 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
+  </programme>
+<programme start="20261229000000 +0800" stop="20261229001000 +0800" channel="安多卫视">
+    <title lang="zh">精彩呈现</title>
+    <desc lang="zh">《精彩呈现》是CCTV-8K超高清频道的精品节目展播时段，汇集纪录片、文艺演出、风光片等多种类型的超高清内容，以8K极致画质为观众带来震撼的视听盛宴。</desc>
+  </programme>
+<programme start="20261229001000 +0800" stop="20261229003000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然238</title>
+  </programme>
+<programme start="20261229003000 +0800" stop="20261229010000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261229010000 +0800" stop="20261229070100 +0800" channel="安多卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261229070100 +0800" stop="20261229073100 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261229073100 +0800" stop="20261229075100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261229075100 +0800" stop="20261229110000 +0800" channel="安多卫视">
+    <title lang="zh">芝麻胡同(30-33)</title>
+  </programme>
+<programme start="20261229110000 +0800" stop="20261229113000 +0800" channel="安多卫视">
+    <title lang="zh">美丽中国(4)</title>
+  <desc lang="zh">《美丽中国》是一部展现中国自然风光与人文风情的纪录片，以高清镜头记录祖国大地的壮丽山河、多元文化与生态之美，传递生态文明与美丽中国建设理念。</desc></programme>
+<programme start="20261229113000 +0800" stop="20261229120000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261229120000 +0800" stop="20261229122100 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261229122100 +0800" stop="20261229125000 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
+  </programme>
+<programme start="20261229125000 +0800" stop="20261229134000 +0800" channel="安多卫视">
+    <title lang="zh">三泉溪暖(27)</title>
+  </programme>
+<programme start="20261229134000 +0800" stop="20261229143000 +0800" channel="安多卫视">
+    <title lang="zh">前行者(1)</title>
+  <desc lang="zh">地下党谍战剧，设定在三十年代的上海。中共地下党员陈亨在敌人的心脏地带执行任务，以银行职员的身份为掩护收集情报。他与妻子各自的隐藏身份让二人生活充满惊险，一次次与死神擦肩而过。剧情展现了我党地下工作者的坚定信念和无私奉献，以及在白色恐怖下的艰难处境。</desc></programme>
+<programme start="20261229143000 +0800" stop="20261229150000 +0800" channel="安多卫视">
+    <title lang="zh">美丽中国(5)</title>
+  <desc lang="zh">《美丽中国》是一部展现中国自然风光与人文风情的纪录片，以高清镜头记录祖国大地的壮丽山河、多元文化与生态之美，传递生态文明与美丽中国建设理念。</desc></programme>
+<programme start="20261229150000 +0800" stop="20261229180100 +0800" channel="安多卫视">
+    <title lang="zh">心跳源计划(3-6)</title>
+  </programme>
+<programme start="20261229180100 +0800" stop="20261229183300 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然235</title>
+  </programme>
+<programme start="20261229183300 +0800" stop="20261229185800 +0800" channel="安多卫视">
+    <title lang="zh">三星堆荣耀觉醒(9-10)</title>
+  </programme>
+<programme start="20261229185800 +0800" stop="20261229193000 +0800" channel="安多卫视">
+    <title lang="zh">奇趣大自然236</title>
+  </programme>
+<programme start="20261229193000 +0800" stop="20261229195200 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261229195200 +0800" stop="20261229200000 +0800" channel="安多卫视">
+    <title lang="zh">天气预报(1)</title>
+  <desc lang="zh">青岛电视台QTV-3频道播出的天气预报节目，提供青岛地区的天气情况、温度变化、降水概率等信息，为观众的日常生活和出行提供参考。</desc></programme>
+<programme start="20261229200000 +0800" stop="20261229203000 +0800" channel="安多卫视">
+    <title lang="zh">中国藏医药439</title>
+  </programme>
+<programme start="20261229203000 +0800" stop="20261229220500 +0800" channel="安多卫视">
+    <title lang="zh">前行者(2-3)</title>
+  </programme>
+<programme start="20261229220500 +0800" stop="20261229223000 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
+  </programme>
+<programme start="20261229223000 +0800" stop="20261229230000 +0800" channel="安多卫视">
+    <title lang="zh">藏语中央新闻联播</title>
+  <desc lang="zh">藏语中央新闻联播是中央广播电视总台新闻联播的藏语译播版本，用藏语向藏区观众传达国内外重要时政新闻与重大事件报道。</desc></programme>
+<programme start="20261229230000 +0800" stop="20261229230500 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261229230500 +0800" stop="20261229232500 +0800" channel="安多卫视">
+    <title lang="zh">安多新闻联播</title>
+  <desc lang="zh">安多新闻联播是安多卫视的主档藏语新闻节目，汇总播报安多藏区及全省各地时政、经济、社会、文化重要新闻，是藏区观众了解身边大事的主渠道。</desc></programme>
+<programme start="20261229232500 +0800" stop="20261229235959 +0800" channel="安多卫视">
+    <title lang="zh">中国藏医药439</title>
+  </programme>
+</tv>
