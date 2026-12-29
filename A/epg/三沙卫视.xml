@@ -1,0 +1,1498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="三沙卫视">
+    <display-name lang="zh">三沙卫视</display-name>
+    <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" />
+    <group>卫视</group>
+  </channel>
+<programme start="20261223000000 +0800" stop="20261223003000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261223003000 +0800" stop="20261223070000 +0800" channel="三沙卫视">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261223070000 +0800" stop="20261223070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261223070100 +0800" stop="20261223072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261223072000 +0800" stop="20261223080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261223080000 +0800" stop="20261223082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261223082800 +0800" stop="20261223084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223084300 +0800" stop="20261223084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261223084500 +0800" stop="20261223090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261223090000 +0800" stop="20261223104600 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261223104600 +0800" stop="20261223111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261223111000 +0800" stop="20261223114800 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261223114800 +0800" stop="20261223115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223115000 +0800" stop="20261223120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261223120000 +0800" stop="20261223122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261223122500 +0800" stop="20261223125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261223125000 +0800" stop="20261223131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261223131000 +0800" stop="20261223133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261223133000 +0800" stop="20261223140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261223140000 +0800" stop="20261223143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261223143000 +0800" stop="20261223150000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261223150000 +0800" stop="20261223164600 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261223164600 +0800" stop="20261223170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261223170000 +0800" stop="20261223173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261223173000 +0800" stop="20261223175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261223175700 +0800" stop="20261223180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261223180000 +0800" stop="20261223182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261223182000 +0800" stop="20261223183000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261223183000 +0800" stop="20261223185500 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261223185500 +0800" stop="20261223185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223185700 +0800" stop="20261223190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261223190000 +0800" stop="20261223193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261223193500 +0800" stop="20261223200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261223200000 +0800" stop="20261223203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261223203000 +0800" stop="20261223221800 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261223221800 +0800" stop="20261223223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261223223000 +0800" stop="20261223225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261223225500 +0800" stop="20261223232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261223232000 +0800" stop="20261224000000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261224000000 +0800" stop="20261224004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261224004000 +0800" stop="20261224012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261224012000 +0800" stop="20261224020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261224020000 +0800" stop="20261224025000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261224025000 +0800" stop="20261224033000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261224050000 +0800" stop="20261224054000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261224054000 +0800" stop="20261224062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261224062000 +0800" stop="20261224070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261224070000 +0800" stop="20261224070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261224070100 +0800" stop="20261224072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261224072000 +0800" stop="20261224080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261224080000 +0800" stop="20261224082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261224082800 +0800" stop="20261224084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224084300 +0800" stop="20261224084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261224084500 +0800" stop="20261224090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261224090000 +0800" stop="20261224104800 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261224104800 +0800" stop="20261224111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261224111000 +0800" stop="20261224114800 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261224114800 +0800" stop="20261224115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224115000 +0800" stop="20261224120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261224120000 +0800" stop="20261224122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261224122500 +0800" stop="20261224125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261224125000 +0800" stop="20261224131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261224131000 +0800" stop="20261224133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261224140000 +0800" stop="20261224143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261224150000 +0800" stop="20261224164800 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261224164800 +0800" stop="20261224170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261224173000 +0800" stop="20261224175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261224175700 +0800" stop="20261224180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261224180000 +0800" stop="20261224182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261224182000 +0800" stop="20261224183000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261224183000 +0800" stop="20261224185500 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261224185500 +0800" stop="20261224185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224185700 +0800" stop="20261224190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261224190000 +0800" stop="20261224193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261224193500 +0800" stop="20261224200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261224203000 +0800" stop="20261224220200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261224220200 +0800" stop="20261224223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261224223000 +0800" stop="20261224225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261224225500 +0800" stop="20261224232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261224232000 +0800" stop="20261225000000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261225000000 +0800" stop="20261225004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261225004000 +0800" stop="20261225012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261225012000 +0800" stop="20261225020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261225020000 +0800" stop="20261225025000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261225025000 +0800" stop="20261225033000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261225033000 +0800" stop="20261225040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261225043000 +0800" stop="20261225050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261225050000 +0800" stop="20261225054000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261225054000 +0800" stop="20261225062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261225062000 +0800" stop="20261225070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261225070000 +0800" stop="20261225070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261225070100 +0800" stop="20261225072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261225072000 +0800" stop="20261225080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261225080000 +0800" stop="20261225082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261225082800 +0800" stop="20261225084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225084300 +0800" stop="20261225084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261225084500 +0800" stop="20261225090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261225090000 +0800" stop="20261225103200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261225103200 +0800" stop="20261225111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261225111000 +0800" stop="20261225114800 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261225114800 +0800" stop="20261225115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225115000 +0800" stop="20261225120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261225120000 +0800" stop="20261225122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261225122500 +0800" stop="20261225125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261225125000 +0800" stop="20261225131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261225131000 +0800" stop="20261225133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261225133000 +0800" stop="20261225140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261225143000 +0800" stop="20261225150000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261225150000 +0800" stop="20261225163200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261225163200 +0800" stop="20261225170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261225173000 +0800" stop="20261225175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261225175700 +0800" stop="20261225180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261225180000 +0800" stop="20261225182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261225182000 +0800" stop="20261225182500 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261225182500 +0800" stop="20261225185500 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261225185500 +0800" stop="20261225185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225185700 +0800" stop="20261225190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261225190000 +0800" stop="20261225193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261225193500 +0800" stop="20261225200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261225203000 +0800" stop="20261225215100 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261225215100 +0800" stop="20261225223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261225223000 +0800" stop="20261225225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261225225500 +0800" stop="20261225232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261225232000 +0800" stop="20261226004000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261226000000 +0800" stop="20261226004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261226004000 +0800" stop="20261226012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261226012000 +0800" stop="20261226020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261226020000 +0800" stop="20261226025000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261226025000 +0800" stop="20261226033000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261226050000 +0800" stop="20261226054000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261226054000 +0800" stop="20261226062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261226062000 +0800" stop="20261226070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261226070000 +0800" stop="20261226070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261226070100 +0800" stop="20261226072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261226072000 +0800" stop="20261226080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261226080000 +0800" stop="20261226082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261226082800 +0800" stop="20261226084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261226084300 +0800" stop="20261226084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261226084500 +0800" stop="20261226090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261226090000 +0800" stop="20261226102100 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261226102100 +0800" stop="20261226111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261226111000 +0800" stop="20261226114800 +0800" channel="三沙卫视">
+    <title lang="zh">这就是中国三沙</title>
+  </programme>
+<programme start="20261226114800 +0800" stop="20261226115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261226115000 +0800" stop="20261226120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261226120000 +0800" stop="20261226122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261226122500 +0800" stop="20261226125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261226125000 +0800" stop="20261226131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261226131000 +0800" stop="20261226133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="三沙卫视">
+    <title lang="zh">这就是中国三沙</title>
+  </programme>
+<programme start="20261226150000 +0800" stop="20261226162100 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261226162100 +0800" stop="20261226170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261226173000 +0800" stop="20261226175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261226175700 +0800" stop="20261226180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261226180000 +0800" stop="20261226182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261226182000 +0800" stop="20261226183000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261226183000 +0800" stop="20261226185500 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261226185500 +0800" stop="20261226185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261226185700 +0800" stop="20261226190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261226190000 +0800" stop="20261226193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261226193500 +0800" stop="20261226200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261226203000 +0800" stop="20261226223000 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261226223000 +0800" stop="20261226225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261226225500 +0800" stop="20261226232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261226232000 +0800" stop="20261227000000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261227000000 +0800" stop="20261227004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261227004000 +0800" stop="20261227012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261227012000 +0800" stop="20261227020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261227020000 +0800" stop="20261227025000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261227025000 +0800" stop="20261227033000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261227033000 +0800" stop="20261227040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261227040000 +0800" stop="20261227043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261227043000 +0800" stop="20261227050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261227050000 +0800" stop="20261227054000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261227054000 +0800" stop="20261227062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261227062000 +0800" stop="20261227070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261227070000 +0800" stop="20261227070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261227070100 +0800" stop="20261227072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261227072000 +0800" stop="20261227080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261227080000 +0800" stop="20261227082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261227082800 +0800" stop="20261227084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261227084300 +0800" stop="20261227084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261227084500 +0800" stop="20261227090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261227090000 +0800" stop="20261227105900 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261227105900 +0800" stop="20261227111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261227111000 +0800" stop="20261227114800 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261227114800 +0800" stop="20261227115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261227115000 +0800" stop="20261227120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261227120000 +0800" stop="20261227122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261227122500 +0800" stop="20261227125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261227125000 +0800" stop="20261227131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261227131000 +0800" stop="20261227133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261227133000 +0800" stop="20261227140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261227140000 +0800" stop="20261227143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261227143000 +0800" stop="20261227150000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261227170000 +0800" stop="20261227173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261227173000 +0800" stop="20261227175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261227175700 +0800" stop="20261227180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261227180000 +0800" stop="20261227182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261227182000 +0800" stop="20261227183000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261227183000 +0800" stop="20261227185500 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261227185500 +0800" stop="20261227185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261227185700 +0800" stop="20261227190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261227190000 +0800" stop="20261227193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261227193500 +0800" stop="20261227200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261227200000 +0800" stop="20261227203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261227203000 +0800" stop="20261227215200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261227215200 +0800" stop="20261227223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261227223000 +0800" stop="20261227225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261227225500 +0800" stop="20261227232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261227232000 +0800" stop="20261228000000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261228000000 +0800" stop="20261228004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261228004000 +0800" stop="20261228012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261228012000 +0800" stop="20261228020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261228020000 +0800" stop="20261228025000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261228025000 +0800" stop="20261228033000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261228033000 +0800" stop="20261228040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261228040000 +0800" stop="20261228043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261228043000 +0800" stop="20261228050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261228050000 +0800" stop="20261228054000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261228054000 +0800" stop="20261228062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261228062000 +0800" stop="20261228070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261228070000 +0800" stop="20261228070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261228070100 +0800" stop="20261228072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261228072000 +0800" stop="20261228080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261228080000 +0800" stop="20261228082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261228082800 +0800" stop="20261228084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261228084300 +0800" stop="20261228084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261228084500 +0800" stop="20261228090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261228090000 +0800" stop="20261228102200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261228102200 +0800" stop="20261228111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261228111000 +0800" stop="20261228114800 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261228114800 +0800" stop="20261228115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261228115000 +0800" stop="20261228120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261228120000 +0800" stop="20261228122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261228122500 +0800" stop="20261228125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261228125000 +0800" stop="20261228131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261228131000 +0800" stop="20261228133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261228133000 +0800" stop="20261228140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261228140000 +0800" stop="20261228143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261228143000 +0800" stop="20261228150000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261228150000 +0800" stop="20261228162200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261228162200 +0800" stop="20261228170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261228170000 +0800" stop="20261228173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261228173000 +0800" stop="20261228175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261228175700 +0800" stop="20261228180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261228180000 +0800" stop="20261228182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261228182000 +0800" stop="20261228182500 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261228182500 +0800" stop="20261228185500 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261228185500 +0800" stop="20261228185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261228185700 +0800" stop="20261228190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261228190000 +0800" stop="20261228193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261228193500 +0800" stop="20261228200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261228200000 +0800" stop="20261228203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261228203000 +0800" stop="20261228222200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261228222200 +0800" stop="20261228223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261228223000 +0800" stop="20261228225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261228225500 +0800" stop="20261228232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261228232000 +0800" stop="20261229000000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261229000000 +0800" stop="20261229004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261229004000 +0800" stop="20261229012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261229012000 +0800" stop="20261229020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261229020000 +0800" stop="20261229025000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261229025000 +0800" stop="20261229033000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261229033000 +0800" stop="20261229040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261229040000 +0800" stop="20261229043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261229043000 +0800" stop="20261229050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261229050000 +0800" stop="20261229054000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261229054000 +0800" stop="20261229062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261229062000 +0800" stop="20261229070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261229070000 +0800" stop="20261229070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261229070100 +0800" stop="20261229072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261229072000 +0800" stop="20261229080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261229080000 +0800" stop="20261229082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261229082800 +0800" stop="20261229084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261229084300 +0800" stop="20261229084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261229084500 +0800" stop="20261229090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261229090000 +0800" stop="20261229105200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261229105200 +0800" stop="20261229111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261229111000 +0800" stop="20261229114800 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261229114800 +0800" stop="20261229115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261229115000 +0800" stop="20261229120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261229120000 +0800" stop="20261229122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261229122500 +0800" stop="20261229125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261229125000 +0800" stop="20261229131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261229131000 +0800" stop="20261229133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261229133000 +0800" stop="20261229140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261229140000 +0800" stop="20261229143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261229143000 +0800" stop="20261229150000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261229150000 +0800" stop="20261229165200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261229165200 +0800" stop="20261229170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261229170000 +0800" stop="20261229173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261229173000 +0800" stop="20261229175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261229175700 +0800" stop="20261229180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261229180000 +0800" stop="20261229182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261229182000 +0800" stop="20261229182500 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261229182500 +0800" stop="20261229185500 +0800" channel="三沙卫视">
+    <title lang="zh">乡村振兴电视夜校</title>
+    <desc lang="zh">《乡村振兴电视夜校》是海南卫视的乡村振兴专题节目，邀请专家为农民传授农业技术知识。节目助力乡村振兴战略实施。</desc>
+  </programme>
+<programme start="20261229185500 +0800" stop="20261229185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261229185700 +0800" stop="20261229190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261229190000 +0800" stop="20261229193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261229193500 +0800" stop="20261229200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261229200000 +0800" stop="20261229203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261229203000 +0800" stop="20261229222200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261229222200 +0800" stop="20261229223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261229223000 +0800" stop="20261229225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261229225500 +0800" stop="20261229232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261229232000 +0800" stop="20261230000000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261230000000 +0800" stop="20261230004000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261230004000 +0800" stop="20261230012000 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261230012000 +0800" stop="20261230020000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261230020000 +0800" stop="20261230025000 +0800" channel="三沙卫视">
+    <title lang="zh">自贸先行者</title>
+    <desc lang="zh">《自贸先行者》栏目组对华侨城为海南自贸港筑梦先行以及华侨城的美丽乡村实践探索表达高度认可，透过节目展示出华侨城助力海南自贸港建设的信心和决心。未来，华侨城集团将以“乡村振兴”为己任，在海南自贸港的建设大潮中彰显文旅央企担当，为高质量高标准加快建设自由贸易港提供强劲动力。</desc>
+  </programme>
+<programme start="20261230025000 +0800" stop="20261230033000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261230033000 +0800" stop="20261230040000 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261230040000 +0800" stop="20261230043000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261230043000 +0800" stop="20261230050000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261230050000 +0800" stop="20261230054000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261230054000 +0800" stop="20261230062000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261230062000 +0800" stop="20261230070000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261230070000 +0800" stop="20261230070100 +0800" channel="三沙卫视">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261230070100 +0800" stop="20261230072000 +0800" channel="三沙卫视">
+    <title lang="zh">专题</title>
+    <desc lang="zh">生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+<programme start="20261230072000 +0800" stop="20261230080000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261230080000 +0800" stop="20261230082800 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261230082800 +0800" stop="20261230084300 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261230084300 +0800" stop="20261230084500 +0800" channel="三沙卫视">
+    <title lang="zh">滨海旅游环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261230084500 +0800" stop="20261230090000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261230090000 +0800" stop="20261230105200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261230105200 +0800" stop="20261230111000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261230111000 +0800" stop="20261230114800 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261230114800 +0800" stop="20261230115000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261230115000 +0800" stop="20261230120000 +0800" channel="三沙卫视">
+    <title lang="zh">中国海岛环境预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261230120000 +0800" stop="20261230122500 +0800" channel="三沙卫视">
+    <title lang="zh">南海直播室</title>
+    <desc lang="zh">新闻类节目。</desc>
+  </programme>
+<programme start="20261230122500 +0800" stop="20261230125000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261230125000 +0800" stop="20261230131000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261230131000 +0800" stop="20261230133000 +0800" channel="三沙卫视">
+    <title lang="zh">诗意海洋</title>
+    <desc lang="zh">海洋纪录片集合。</desc>
+  </programme>
+<programme start="20261230133000 +0800" stop="20261230140000 +0800" channel="三沙卫视">
+    <title lang="zh">走向蔚蓝-海洋纪录片展播</title>
+    <desc lang="zh">纪录片《走向蔚蓝》致力于保护海洋的志愿者们通过多种丰富多彩的活动把全世界人们联系在一起，利用这些活动引领呼吁人们为保护海洋贡献自己一份力量。唤醒人们对海洋的保护意识，使更多的人来关注海洋、保护海洋 ，朝着“共建美丽海洋，共建美好家园”的大目标启航。</desc>
+  </programme>
+<programme start="20261230140000 +0800" stop="20261230143000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261230143000 +0800" stop="20261230150000 +0800" channel="三沙卫视">
+    <title lang="zh">精编节目</title>
+    <desc lang="zh">节目组对中国各地名山大川进行了走访，虽然每座山、每条川的地理位置、气候物产不尽相同，经济发展水平有高有低，但山里人对故土家园的挚爱和对美好生活的向往却是一致的。 《百山百川行》是一本蕴藏着动人故事的彩色《山海经》，一部闪着鲜活面容的华夏山川的影像风土志，彰显既有传承又具时代感的国家旅游形象。</desc>
+  </programme>
+<programme start="20261230150000 +0800" stop="20261230165200 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261230165200 +0800" stop="20261230170000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261230170000 +0800" stop="20261230173000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261230173000 +0800" stop="20261230175700 +0800" channel="三沙卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20261230175700 +0800" stop="20261230180000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙海洋预报</title>
+    <desc lang="zh">本栏目对省内海洋环境预报总站做好海洋预报减灾工作、服务社会公众、促进省内海洋经济又好又快发展产生积极的影响。</desc>
+  </programme>
+<programme start="20261230180000 +0800" stop="20261230182000 +0800" channel="三沙卫视">
+    <title lang="zh">风尚潮</title>
+    <desc lang="zh">时尚资讯类栏目。</desc>
+  </programme>
+<programme start="20261230182000 +0800" stop="20261230183000 +0800" channel="三沙卫视">
+    <title lang="zh">海洋音乐厅</title>
+    <desc lang="zh">海洋风主题歌曲。</desc>
+  </programme>
+<programme start="20261230183000 +0800" stop="20261230185500 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+<programme start="20261230185500 +0800" stop="20261230185700 +0800" channel="三沙卫视">
+    <title lang="zh">丝绸之路环境预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261230185700 +0800" stop="20261230190000 +0800" channel="三沙卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20261230190000 +0800" stop="20261230193500 +0800" channel="三沙卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261230193500 +0800" stop="20261230200000 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261230200000 +0800" stop="20261230203000 +0800" channel="三沙卫视">
+    <title lang="zh">海南新闻联播</title>
+    <desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+<programme start="20261230203000 +0800" stop="20261230220400 +0800" channel="三沙卫视">
+    <title lang="zh">电影时间</title>
+    <desc lang="zh">此时段播出电影。</desc>
+  </programme>
+<programme start="20261230220400 +0800" stop="20261230223000 +0800" channel="三沙卫视">
+    <title lang="zh">自宣段</title>
+    <desc lang="zh">播放本频道的宣传片。</desc>
+  </programme>
+<programme start="20261230223000 +0800" stop="20261230225500 +0800" channel="三沙卫视">
+    <title lang="zh">三沙新闻</title>
+    <desc lang="zh">三沙新闻报道中国海南省三沙市南海各岛的新闻和报道。</desc>
+  </programme>
+<programme start="20261230225500 +0800" stop="20261230232000 +0800" channel="三沙卫视">
+    <title lang="zh">英语新闻</title>
+    <desc lang="zh">三沙卫视英语新闻节目。</desc>
+  </programme>
+<programme start="20261230232000 +0800" stop="20261231004000 +0800" channel="三沙卫视">
+    <title lang="zh">巡航祖宗海</title>
+    <desc lang="zh">《巡航祖宗海》栏目是三沙卫视2017年1月份开播的纪实专题类栏目，周播，30分钟。“接地气”“在一线”通过记者亲历，深入岛礁、渔船、执法船与渔民、船员、执法人员同吃同住，真切的融入他们的工作和生活，挖掘有代表性的人、物、故事、风尚，反映三沙人为履行国家赋予的神圣使命以及志存高远、实干兴沙、逐梦不息的精神。同时通过大型策划“环海南岛海岸行”“中国海岸行”等大型策划着力呈现海南以及我国沿海各市县的海洋文化、风土人情、历史人文等内容，让更多的人了解、认知海洋，见证国家海洋强国筑梦脚步。</desc>
+  </programme>
+</tv>
