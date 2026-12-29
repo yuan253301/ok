@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="创世纪-H">
+    <display-name lang="zh">创世纪-H</display-name>
+</channel>
+<programme start="20260101000000 +0800" stop="20301231000000 +0800" channel="创世纪-H">
+    <title lang="zh">刚哥无敌</title>
+    <desc lang="zh">刚哥无敌</desc>
+</programme>
+</tv>
