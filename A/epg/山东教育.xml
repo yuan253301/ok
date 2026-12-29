@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+<channel id="山东教育">
+    <display-name lang="zh">山东教育</display-name>
+    <display-name lang="zh">山东教育卫视</display-name>
+    <display-name lang="zh">山东教育台</display-name>
+    <display-name lang="zh">山东教育频道</display-name>
+    <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" />
+    <group>山东</group>
+  </channel>
+<programme start="20261223004000 +0800" stop="20261223012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223012500 +0800" stop="20261223021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223021000 +0800" stop="20261223042000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223042000 +0800" stop="20261223055000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261223055000 +0800" stop="20261223062000 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261223062000 +0800" stop="20261223064300 +0800" channel="山东教育">
+    <title lang="zh">开放讲堂</title>
+    <desc lang="zh">《开放讲堂》是山东教育电视台的公开课栏目，整合山东省优质教育资源，为社会公众提供多样化的学习内容。节目涵盖科学技术、人文艺术、职业技能等领域，搭建终身学习的公共平台。</desc>
+  </programme>
+<programme start="20261223064300 +0800" stop="20261223070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261223070000 +0800" stop="20261223070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261223070200 +0800" stop="20261223071900 +0800" channel="山东教育">
+    <title lang="zh">教育纵深</title>
+    <desc lang="zh">《教育纵深》是山东教育电视台的教育评论栏目，聚焦教育改革热点话题，进行深度分析与探讨。节目邀请教育专家、一线教师、家长代表等各方人士，共同为教育发展建言献策，推动山东教育事业高质量发展。</desc>
+  </programme>
+<programme start="20261223071900 +0800" stop="20261223083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223083400 +0800" stop="20261223093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223093900 +0800" stop="20261223104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261223104400 +0800" stop="20261223114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261223114000 +0800" stop="20261223120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261223120200 +0800" stop="20261223142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261223142800 +0800" stop="20261223150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261223150000 +0800" stop="20261223165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261223165700 +0800" stop="20261223171200 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261223171200 +0800" stop="20261223173400 +0800" channel="山东教育">
+    <title lang="zh">美育少年行</title>
+  <desc lang="zh">美育少年行是美育教育节目，以美育少年行为题记录青少年美育实践与艺术成长，展现美育育人的成果与魅力。</desc></programme>
+<programme start="20261223173400 +0800" stop="20261223180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261223180900 +0800" stop="20261223184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261223184000 +0800" stop="20261223190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261223190000 +0800" stop="20261223193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261223193500 +0800" stop="20261223200000 +0800" channel="山东教育">
+    <title lang="zh">格致论道</title>
+    <desc lang="zh">《格致论道》是山东教育电视台的科普演讲栏目，邀请各领域专家学者分享前沿科技知识和创新研究成果。节目以通俗易懂的方式解读复杂科学问题，传播科学精神，激发公众对科学的兴趣与热爱。</desc>
+  </programme>
+<programme start="20261223200000 +0800" stop="20261223202500 +0800" channel="山东教育">
+    <title lang="zh">师者说</title>
+    <desc lang="zh">《师者说》是山东教育电视台的教师访谈栏目，邀请优秀教师分享教育教学经验与育人故事。节目展现新时代人民教师的崇高师德和育人智慧，弘扬尊师重教的社会风尚。</desc>
+  </programme>
+<programme start="20261223202500 +0800" stop="20261223223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261223223500 +0800" stop="20261223230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261223230700 +0800" stop="20261223235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261223235900 +0800" stop="20261224004000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261224004000 +0800" stop="20261224012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224012500 +0800" stop="20261224021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224021000 +0800" stop="20261224043500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224043500 +0800" stop="20261224061000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261224061000 +0800" stop="20261224064300 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261224064300 +0800" stop="20261224070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261224070000 +0800" stop="20261224070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261224070200 +0800" stop="20261224071900 +0800" channel="山东教育">
+    <title lang="zh">小手大滋味</title>
+    <desc lang="zh">《小手大滋味》是一部儿童美食体验纪录片，带领小朋友走进厨房，学习烹饪基础知识和传统美食文化。节目通过趣味互动，让孩子们在动手实践中感受食物的来之不易，培养勤俭节约、热爱生活的品质。</desc>
+  </programme>
+<programme start="20261224071900 +0800" stop="20261224083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224083400 +0800" stop="20261224093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224093900 +0800" stop="20261224104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261224104400 +0800" stop="20261224114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261224114000 +0800" stop="20261224120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261224120200 +0800" stop="20261224142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261224142800 +0800" stop="20261224150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261224150000 +0800" stop="20261224165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261224165700 +0800" stop="20261224171200 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261224171200 +0800" stop="20261224173400 +0800" channel="山东教育">
+    <title lang="zh">美育少年行</title>
+  <desc lang="zh">美育少年行是美育教育节目，以美育少年行为题记录青少年美育实践与艺术成长，展现美育育人的成果与魅力。</desc></programme>
+<programme start="20261224173400 +0800" stop="20261224180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261224180900 +0800" stop="20261224184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261224184000 +0800" stop="20261224190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261224190000 +0800" stop="20261224193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261224193500 +0800" stop="20261224200000 +0800" channel="山东教育">
+    <title lang="zh">格致论道</title>
+    <desc lang="zh">《格致论道》是山东教育电视台的科普演讲栏目，邀请各领域专家学者分享前沿科技知识和创新研究成果。节目以通俗易懂的方式解读复杂科学问题，传播科学精神，激发公众对科学的兴趣与热爱。</desc>
+  </programme>
+<programme start="20261224200000 +0800" stop="20261224202500 +0800" channel="山东教育">
+    <title lang="zh">开放讲堂</title>
+    <desc lang="zh">《开放讲堂》是山东教育电视台的公开课栏目，整合山东省优质教育资源，为社会公众提供多样化的学习内容。节目涵盖科学技术、人文艺术、职业技能等领域，搭建终身学习的公共平台。</desc>
+  </programme>
+<programme start="20261224202500 +0800" stop="20261224223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261224223500 +0800" stop="20261224230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261224230700 +0800" stop="20261224235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261224235900 +0800" stop="20261225004000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261225004000 +0800" stop="20261225012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225012500 +0800" stop="20261225021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225021000 +0800" stop="20261225043500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225043500 +0800" stop="20261225061000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261225061000 +0800" stop="20261225064300 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261225064300 +0800" stop="20261225070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261225070000 +0800" stop="20261225070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261225070200 +0800" stop="20261225071900 +0800" channel="山东教育">
+    <title lang="zh">教育纵深</title>
+    <desc lang="zh">《教育纵深》是山东教育电视台的教育评论栏目，聚焦教育改革热点话题，进行深度分析与探讨。节目邀请教育专家、一线教师、家长代表等各方人士，共同为教育发展建言献策，推动山东教育事业高质量发展。</desc>
+  </programme>
+<programme start="20261225071900 +0800" stop="20261225083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225083400 +0800" stop="20261225093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225093900 +0800" stop="20261225104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261225104400 +0800" stop="20261225114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261225114000 +0800" stop="20261225120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261225120200 +0800" stop="20261225142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261225142800 +0800" stop="20261225150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261225150000 +0800" stop="20261225165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261225165700 +0800" stop="20261225171200 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261225171200 +0800" stop="20261225173400 +0800" channel="山东教育">
+    <title lang="zh">美育少年行</title>
+  <desc lang="zh">美育少年行是美育教育节目，以美育少年行为题记录青少年美育实践与艺术成长，展现美育育人的成果与魅力。</desc></programme>
+<programme start="20261225173400 +0800" stop="20261225180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261225180900 +0800" stop="20261225184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261225184000 +0800" stop="20261225190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261225190000 +0800" stop="20261225193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261225193500 +0800" stop="20261225200000 +0800" channel="山东教育">
+    <title lang="zh">格致论道</title>
+    <desc lang="zh">《格致论道》是山东教育电视台的科普演讲栏目，邀请各领域专家学者分享前沿科技知识和创新研究成果。节目以通俗易懂的方式解读复杂科学问题，传播科学精神，激发公众对科学的兴趣与热爱。</desc>
+  </programme>
+<programme start="20261225200000 +0800" stop="20261225202500 +0800" channel="山东教育">
+    <title lang="zh">开放讲堂</title>
+    <desc lang="zh">《开放讲堂》是山东教育电视台的公开课栏目，整合山东省优质教育资源，为社会公众提供多样化的学习内容。节目涵盖科学技术、人文艺术、职业技能等领域，搭建终身学习的公共平台。</desc>
+  </programme>
+<programme start="20261225202500 +0800" stop="20261225223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261225223500 +0800" stop="20261225230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261225230700 +0800" stop="20261225235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261225235900 +0800" stop="20261226004000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261226004000 +0800" stop="20261226012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226012500 +0800" stop="20261226021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226021000 +0800" stop="20261226043500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226043500 +0800" stop="20261226061000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261226061000 +0800" stop="20261226064300 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261226064300 +0800" stop="20261226070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261226070000 +0800" stop="20261226070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261226070200 +0800" stop="20261226071900 +0800" channel="山东教育">
+    <title lang="zh">新课堂·健康校园</title>
+    <desc lang="zh">《新课堂-健康校园》是山东教育电视台的健康教育节目，聚焦校园健康话题，为师生提供科学的健康知识和实用的保健指导。节目涵盖心理健康、疾病预防、运动健身、营养膳食等内容，助力打造健康和谐的教育环境。</desc>
+  </programme>
+<programme start="20261226071900 +0800" stop="20261226083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226083400 +0800" stop="20261226093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226093900 +0800" stop="20261226104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261226104400 +0800" stop="20261226114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261226114000 +0800" stop="20261226120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261226120200 +0800" stop="20261226142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261226142800 +0800" stop="20261226150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261226150000 +0800" stop="20261226165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261226165700 +0800" stop="20261226171200 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261226171200 +0800" stop="20261226173400 +0800" channel="山东教育">
+    <title lang="zh">美育少年行</title>
+  <desc lang="zh">美育少年行是美育教育节目，以美育少年行为题记录青少年美育实践与艺术成长，展现美育育人的成果与魅力。</desc></programme>
+<programme start="20261226173400 +0800" stop="20261226180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261226180900 +0800" stop="20261226184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261226184000 +0800" stop="20261226190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261226190000 +0800" stop="20261226193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261226193500 +0800" stop="20261226195500 +0800" channel="山东教育">
+    <title lang="zh">开卷有益</title>
+    <desc lang="zh">《开卷有益》是山东教育电视台的读书分享栏目，邀请文化名人、学者教授为观众推荐好书、分享阅读心得。节目以书为媒，传播知识、启迪思想，在全社会营造爱读书、读好书的良好氛围，提升公众人文素养。</desc>
+  </programme>
+<programme start="20261226195500 +0800" stop="20261226202500 +0800" channel="山东教育">
+    <title lang="zh">优妈育儿堂</title>
+    <desc lang="zh">《优妈育儿堂》是山东教育电视台的家庭教育栏目，为年轻父母提供科学的育儿理念和方法指导。节目邀请育儿专家和优秀家长代表，分享亲子沟通、习惯养成、情商培养等方面的经验，助力家庭教育的优质发展。</desc>
+  </programme>
+<programme start="20261226202500 +0800" stop="20261226223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261226223500 +0800" stop="20261226230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261226230700 +0800" stop="20261226235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261226235900 +0800" stop="20261227004000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261227004000 +0800" stop="20261227012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227012500 +0800" stop="20261227021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227021000 +0800" stop="20261227043500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227043500 +0800" stop="20261227061000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261227061000 +0800" stop="20261227064300 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261227064300 +0800" stop="20261227070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261227070000 +0800" stop="20261227070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261227070200 +0800" stop="20261227071900 +0800" channel="山东教育">
+    <title lang="zh">小手大滋味</title>
+    <desc lang="zh">《小手大滋味》是一部儿童美食体验纪录片，带领小朋友走进厨房，学习烹饪基础知识和传统美食文化。节目通过趣味互动，让孩子们在动手实践中感受食物的来之不易，培养勤俭节约、热爱生活的品质。</desc>
+  </programme>
+<programme start="20261227071900 +0800" stop="20261227083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227083400 +0800" stop="20261227093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227093900 +0800" stop="20261227104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261227104400 +0800" stop="20261227114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261227114000 +0800" stop="20261227120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261227120200 +0800" stop="20261227142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261227142800 +0800" stop="20261227150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261227150000 +0800" stop="20261227165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261227165700 +0800" stop="20261227173400 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261227173400 +0800" stop="20261227180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261227180900 +0800" stop="20261227184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261227184000 +0800" stop="20261227190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261227190000 +0800" stop="20261227193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261227193500 +0800" stop="20261227195200 +0800" channel="山东教育">
+    <title lang="zh">教育纵深</title>
+    <desc lang="zh">《教育纵深》是山东教育电视台的教育评论栏目，聚焦教育改革热点话题，进行深度分析与探讨。节目邀请教育专家、一线教师、家长代表等各方人士，共同为教育发展建言献策，推动山东教育事业高质量发展。</desc>
+  </programme>
+<programme start="20261227195200 +0800" stop="20261227202500 +0800" channel="山东教育">
+    <title lang="zh">长大啦</title>
+    <desc lang="zh">《长大啦》是山东教育电视台的青少年成长栏目，记录少年儿童在成长过程中的点点滴滴。节目关注孩子的身心健康、兴趣培养和品格塑造，以积极向上的内容引导青少年健康快乐地成长。</desc>
+  </programme>
+<programme start="20261227202500 +0800" stop="20261227223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261227223500 +0800" stop="20261227230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261227230700 +0800" stop="20261227235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261227235900 +0800" stop="20261228000000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261228000000 +0800" stop="20261228005300 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228005300 +0800" stop="20261228011900 +0800" channel="山东教育">
+    <title lang="zh">新闻早敲门</title>
+  <desc lang="zh">新闻早敲门是早间新闻节目，以早敲门为定位播报教育新闻与早间资讯，为观众开启新一天提供信息参考。</desc></programme>
+<programme start="20261228011900 +0800" stop="20261228030500 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261228030500 +0800" stop="20261228034900 +0800" channel="山东教育">
+    <title lang="zh">青少节目</title>
+  <desc lang="zh">青少节目是青少年节目展播时段，播出各类青少年教育、文化与成长题材节目。</desc></programme>
+<programme start="20261228034900 +0800" stop="20261228041800 +0800" channel="山东教育">
+    <title lang="zh">校园星播报</title>
+  <desc lang="zh">校园星播报是校园新闻播报节目，报道山东各地校园动态、学生活动与校园文化，展现校园星播报的青春活力。</desc></programme>
+<programme start="20261228041800 +0800" stop="20261228043500 +0800" channel="山东教育">
+    <title lang="zh">教育筑梦人</title>
+  <desc lang="zh">教育筑梦人是教育人物专题节目，讲述教育筑梦人的故事与教育情怀，展现教育工作者筑梦育人的奉献精神。</desc></programme>
+<programme start="20261228043500 +0800" stop="20261228051100 +0800" channel="山东教育">
+    <title lang="zh">好家长新课堂</title>
+  <desc lang="zh">好家长新课堂是家庭教育节目，邀请好家长与教育专家共上新课堂，分享科学教子方法与家庭教育经验。</desc></programme>
+<programme start="20261228051100 +0800" stop="20261228055000 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261228055000 +0800" stop="20261228064000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228064000 +0800" stop="20261228070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261228070000 +0800" stop="20261228070100 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261228070100 +0800" stop="20261228073800 +0800" channel="山东教育">
+    <title lang="zh">新闻早敲门</title>
+  <desc lang="zh">新闻早敲门是早间新闻节目，以早敲门为定位播报教育新闻与早间资讯，为观众开启新一天提供信息参考。</desc></programme>
+<programme start="20261228073800 +0800" stop="20261228081900 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228081900 +0800" stop="20261228091300 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261228091300 +0800" stop="20261228100900 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261228100900 +0800" stop="20261228111400 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261228111400 +0800" stop="20261228113900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228113900 +0800" stop="20261228121000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228121000 +0800" stop="20261228144500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228144500 +0800" stop="20261228151800 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228151800 +0800" stop="20261228172000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228172000 +0800" stop="20261228174900 +0800" channel="山东教育">
+    <title lang="zh">校园星播报</title>
+  <desc lang="zh">校园星播报是校园新闻播报节目，报道山东各地校园动态、学生活动与校园文化，展现校园星播报的青春活力。</desc></programme>
+<programme start="20261228174900 +0800" stop="20261228181900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228181900 +0800" stop="20261228185000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228185000 +0800" stop="20261228190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261228190000 +0800" stop="20261228193200 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261228193200 +0800" stop="20261228200000 +0800" channel="山东教育">
+    <title lang="zh">优妈育儿堂</title>
+    <desc lang="zh">《优妈育儿堂》是山东教育电视台的家庭教育栏目，为年轻父母提供科学的育儿理念和方法指导。节目邀请育儿专家和优秀家长代表，分享亲子沟通、习惯养成、情商培养等方面的经验，助力家庭教育的优质发展。</desc>
+  </programme>
+<programme start="20261228200000 +0800" stop="20261228202500 +0800" channel="山东教育">
+    <title lang="zh">超级家访</title>
+  <desc lang="zh">超级家访是家庭教育纪实节目，以超级家访形式走进学生家庭，关注亲子关系与家庭教育，展现家校共育的实践。</desc></programme>
+<programme start="20261228202500 +0800" stop="20261228204500 +0800" channel="山东教育">
+    <title lang="zh">旗帜·中国青年说</title>
+  <desc lang="zh">旗帜·中国青年说是青年思政节目，以旗帜为引领讲述中国青年说时代故事与青春担当，展现新时代青年的理想信念。</desc></programme>
+<programme start="20261228204500 +0800" stop="20261228211000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228211000 +0800" stop="20261228214100 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228214100 +0800" stop="20261228221100 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261228221100 +0800" stop="20261228224100 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261228224100 +0800" stop="20261228232900 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261228232900 +0800" stop="20261229000000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261229004000 +0800" stop="20261229012500 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229012500 +0800" stop="20261229021000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229021000 +0800" stop="20261229042000 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229042000 +0800" stop="20261229055000 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261229055000 +0800" stop="20261229062000 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261229062000 +0800" stop="20261229064300 +0800" channel="山东教育">
+    <title lang="zh">开放讲堂</title>
+    <desc lang="zh">《开放讲堂》是山东教育电视台的公开课栏目，整合山东省优质教育资源，为社会公众提供多样化的学习内容。节目涵盖科学技术、人文艺术、职业技能等领域，搭建终身学习的公共平台。</desc>
+  </programme>
+<programme start="20261229064300 +0800" stop="20261229070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261229070000 +0800" stop="20261229070200 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261229070200 +0800" stop="20261229071900 +0800" channel="山东教育">
+    <title lang="zh">教育纵深</title>
+    <desc lang="zh">《教育纵深》是山东教育电视台的教育评论栏目，聚焦教育改革热点话题，进行深度分析与探讨。节目邀请教育专家、一线教师、家长代表等各方人士，共同为教育发展建言献策，推动山东教育事业高质量发展。</desc>
+  </programme>
+<programme start="20261229071900 +0800" stop="20261229083400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229083400 +0800" stop="20261229093900 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229093900 +0800" stop="20261229104400 +0800" channel="山东教育">
+    <title lang="zh">地雷英雄传</title>
+  </programme>
+<programme start="20261229104400 +0800" stop="20261229114000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261229114000 +0800" stop="20261229120200 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261229120200 +0800" stop="20261229142800 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261229142800 +0800" stop="20261229150000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261229150000 +0800" stop="20261229165700 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261229165700 +0800" stop="20261229171200 +0800" channel="山东教育">
+    <title lang="zh">丝路</title>
+    <desc lang="zh">《丝路》是一部大型历史文化纪录片，以丝绸之路为线索，展现东西方文明交流互鉴的历史。节目制作精良，画面恢弘壮阔。</desc>
+  </programme>
+<programme start="20261229171200 +0800" stop="20261229173400 +0800" channel="山东教育">
+    <title lang="zh">美育少年行</title>
+  <desc lang="zh">美育少年行是美育教育节目，以美育少年行为题记录青少年美育实践与艺术成长，展现美育育人的成果与魅力。</desc></programme>
+<programme start="20261229173400 +0800" stop="20261229180900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261229180900 +0800" stop="20261229184000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261229184000 +0800" stop="20261229190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261229190000 +0800" stop="20261229193500 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261229193500 +0800" stop="20261229200000 +0800" channel="山东教育">
+    <title lang="zh">格致论道</title>
+    <desc lang="zh">《格致论道》是山东教育电视台的科普演讲栏目，邀请各领域专家学者分享前沿科技知识和创新研究成果。节目以通俗易懂的方式解读复杂科学问题，传播科学精神，激发公众对科学的兴趣与热爱。</desc>
+  </programme>
+<programme start="20261229200000 +0800" stop="20261229202500 +0800" channel="山东教育">
+    <title lang="zh">师者说</title>
+    <desc lang="zh">《师者说》是山东教育电视台的教师访谈栏目，邀请优秀教师分享教育教学经验与育人故事。节目展现新时代人民教师的崇高师德和育人智慧，弘扬尊师重教的社会风尚。</desc>
+  </programme>
+<programme start="20261229202500 +0800" stop="20261229223500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261229223500 +0800" stop="20261229230700 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261229230700 +0800" stop="20261229235900 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261229235900 +0800" stop="20261230004000 +0800" channel="山东教育">
+    <title lang="zh">静屏</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261230000000 +0800" stop="20261230005300 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230005300 +0800" stop="20261230011900 +0800" channel="山东教育">
+    <title lang="zh">新闻早敲门</title>
+  <desc lang="zh">新闻早敲门是早间新闻节目，以早敲门为定位播报教育新闻与早间资讯，为观众开启新一天提供信息参考。</desc></programme>
+<programme start="20261230011900 +0800" stop="20261230030500 +0800" channel="山东教育">
+    <title lang="zh">红色影像馆</title>
+    <desc lang="zh">《红色影像馆》是一部红色历史文献纪录片，通过珍贵的历史影像资料，重温革命先辈的丰功伟绩与峥嵘岁月。节目挖掘经典红色电影背后的创作故事，展现中国共产党领导人民进行革命、建设和改革的伟大历程，是开展爱国主义教育的重要素材。</desc>
+  </programme>
+<programme start="20261230030500 +0800" stop="20261230034900 +0800" channel="山东教育">
+    <title lang="zh">青少节目</title>
+  <desc lang="zh">青少节目是青少年节目展播时段，播出各类青少年教育、文化与成长题材节目。</desc></programme>
+<programme start="20261230034900 +0800" stop="20261230051100 +0800" channel="山东教育">
+    <title lang="zh">检修</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20261230051100 +0800" stop="20261230055000 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261230055000 +0800" stop="20261230064000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230064000 +0800" stop="20261230070000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261230070000 +0800" stop="20261230070100 +0800" channel="山东教育">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20261230070100 +0800" stop="20261230073800 +0800" channel="山东教育">
+    <title lang="zh">新闻早敲门</title>
+  <desc lang="zh">新闻早敲门是早间新闻节目，以早敲门为定位播报教育新闻与早间资讯，为观众开启新一天提供信息参考。</desc></programme>
+<programme start="20261230073800 +0800" stop="20261230081900 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230081900 +0800" stop="20261230091300 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261230091300 +0800" stop="20261230100900 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261230100900 +0800" stop="20261230111400 +0800" channel="山东教育">
+    <title lang="zh">电视剧</title>
+    <desc lang="zh">临沂综合频道播出的电视剧时段，为观众提供各种类型的电视剧，满足观众的娱乐需求。</desc>
+  </programme>
+<programme start="20261230111400 +0800" stop="20261230113900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230113900 +0800" stop="20261230121000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230121000 +0800" stop="20261230144500 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230144500 +0800" stop="20261230151800 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230151800 +0800" stop="20261230172000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230172000 +0800" stop="20261230174900 +0800" channel="山东教育">
+    <title lang="zh">校园星播报</title>
+  <desc lang="zh">校园星播报是校园新闻播报节目，报道山东各地校园动态、学生活动与校园文化，展现校园星播报的青春活力。</desc></programme>
+<programme start="20261230174900 +0800" stop="20261230181900 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230181900 +0800" stop="20261230185000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230185000 +0800" stop="20261230190000 +0800" channel="山东教育">
+    <title lang="zh">教育新闻</title>
+    <desc lang="zh">泰安电视台综合频道推出的教育类新闻节目，报道泰安的教育动态和重要事件，关注教育改革和发展。</desc>
+  </programme>
+<programme start="20261230190000 +0800" stop="20261230193200 +0800" channel="山东教育">
+    <title lang="zh">转播中央台新闻联播</title>
+    <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  </programme>
+<programme start="20261230193200 +0800" stop="20261230200000 +0800" channel="山东教育">
+    <title lang="zh">优妈育儿堂</title>
+    <desc lang="zh">《优妈育儿堂》是山东教育电视台的家庭教育栏目，为年轻父母提供科学的育儿理念和方法指导。节目邀请育儿专家和优秀家长代表，分享亲子沟通、习惯养成、情商培养等方面的经验，助力家庭教育的优质发展。</desc>
+  </programme>
+<programme start="20261230200000 +0800" stop="20261230202500 +0800" channel="山东教育">
+    <title lang="zh">超级家访</title>
+  <desc lang="zh">超级家访是家庭教育纪实节目，以超级家访形式走进学生家庭，关注亲子关系与家庭教育，展现家校共育的实践。</desc></programme>
+<programme start="20261230202500 +0800" stop="20261230204500 +0800" channel="山东教育">
+    <title lang="zh">旗帜·中国青年说</title>
+  <desc lang="zh">旗帜·中国青年说是青年思政节目，以旗帜为引领讲述中国青年说时代故事与青春担当，展现新时代青年的理想信念。</desc></programme>
+<programme start="20261230204500 +0800" stop="20261230211000 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230211000 +0800" stop="20261230214100 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230214100 +0800" stop="20261230221100 +0800" channel="山东教育">
+    <title lang="zh">等着我</title>
+    <desc lang="zh">《等着我》是央视的公益寻人节目，帮助失散亲人团聚。节目传递了人间真情，广受好评。</desc>
+  </programme>
+<programme start="20261230221100 +0800" stop="20261230224100 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+<programme start="20261230224100 +0800" stop="20261230232900 +0800" channel="山东教育">
+    <title lang="zh">孔子大学堂</title>
+    <desc lang="zh">《孔子大学堂》是山东教育电视台推出的中华优秀传统文化教育栏目，邀请知名学者解读孔子思想与儒家经典的现代意义。节目从《论语》《大学》《中庸》等经典出发，探讨修身、齐家、治国、平天下的人生智慧，传承中华文脉，弘扬中华精神。</desc>
+  </programme>
+<programme start="20261230232900 +0800" stop="20261231000000 +0800" channel="山东教育">
+    <title lang="zh">真相百分百</title>
+    <desc lang="zh">创业栏目，提供最新的加盟项目。</desc>
+  </programme>
+</tv>
