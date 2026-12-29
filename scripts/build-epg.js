@@ -9,7 +9,7 @@ const zlib = require('zlib');
 const https = require('https');
 
 const REPO = path.resolve(__dirname, '..');
-const EPG_DIR = path.join(REPO, 'epg');
+const EPG_DIR = path.join(REPO, 'A', 'epg');
 const LIST = path.join(REPO, 'tv.txt');
 const SOURCE = 'https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc-desc.xml.gz';
 
@@ -91,3 +91,4 @@ function placeholder(name) {
   }
   console.log(`真实 ${real} / 保留占位 ${kept} / 新建占位 ${made}`);
 })().catch(e => { console.error(e); process.exit(1); });
+
