@@ -2,8 +2,12 @@ name: update-epg
 
 on:
   schedule:
-    # 每天 22:00 UTC = 次日 06:00 北京时间
-    - cron: '0 22 * * *'
+    # GitHub 的定时任务不可靠：整点分钟(0分)最拥堵，官方说明高负载时会丢弃。
+    # 故意错开整点，并设两个时间点做冗余：任意一次成功即可。
+    # 22:23 UTC = 次日 06:23 北京时间
+    - cron: '23 22 * * *'
+    # 02:41 UTC = 次日 10:41 北京时间（第一次被丢弃时的兜底，内容无变化会自动跳过提交）
+    - cron: '41 2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,4 +37,3 @@ jobs:
             git commit -m "auto: update epg $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push
           fi
-
