@@ -18,93 +18,6 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV16.png" />
     <group>央视</group>
   </channel>
-<programme start="20261224001000 +0800" stop="20261224010500 +0800" channel="CCTV16">
-    <title lang="zh">奥林匹克典藏:亚运篇-杭州亚运会</title>
-  </programme>
-<programme start="20261224010500 +0800" stop="20261224020500 +0800" channel="CCTV16">
-    <title lang="zh">短道速滑世界巡回赛中国上海站</title>
-  </programme>
-<programme start="20261224020500 +0800" stop="20261224033000 +0800" channel="CCTV16">
-    <title lang="zh">2026年世界体操锦标赛单项决赛</title>
-  <desc lang="zh">2026年世界体操锦标赛单项决赛</desc></programme>
-<programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="CCTV16">
-    <title lang="zh">2026年射箭世界杯总决赛</title>
-  </programme>
-<programme start="20261224040000 +0800" stop="20261224052500 +0800" channel="CCTV16">
-    <title lang="zh">CBA第16轮:北京首钢-辽宁本钢</title>
-  </programme>
-<programme start="20261224052500 +0800" stop="20261224055500 +0800" channel="CCTV16">
-    <title lang="zh">米兰科尔蒂纳冬奥会自由式滑雪</title>
-  </programme>
-<programme start="20261224055500 +0800" stop="20261224062500 +0800" channel="CCTV16">
-    <title lang="zh">体坛零距离</title>
-    <desc lang="zh">以探访+对话的模式，走进事件现场和生活场景，走近优秀运动员、教练员、民间运动榜样人物。</desc>
-  </programme>
-<programme start="20261224062500 +0800" stop="20261224075000 +0800" channel="CCTV16">
-    <title lang="zh">2026年ATP年终总决赛</title>
-  </programme>
-<programme start="20261224075000 +0800" stop="20261224084000 +0800" channel="CCTV16">
-    <title lang="zh">奥林匹克典藏:巴黎奥运会</title>
-  </programme>
-<programme start="20261224084000 +0800" stop="20261224094000 +0800" channel="CCTV16">
-    <title lang="zh">2026年世界羽联世界巡回赛总决赛</title>
-  </programme>
-<programme start="20261224094000 +0800" stop="20261224110500 +0800" channel="CCTV16">
-    <title lang="zh">花样滑冰大奖赛总决赛女子单人滑</title>
-  </programme>
-<programme start="20261224110500 +0800" stop="20261224120000 +0800" channel="CCTV16">
-    <title lang="zh">奥林匹克典藏:亚运篇-杭州亚运会</title>
-  </programme>
-<programme start="20261224120000 +0800" stop="20261224122000 +0800" channel="CCTV16">
-    <title lang="zh">艺术里的奥林匹克(74)</title>
-    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
-  </programme>
-<programme start="20261224122000 +0800" stop="20261224125000 +0800" channel="CCTV16">
-    <title lang="zh">体坛零距离</title>
-    <desc lang="zh">以探访+对话的模式，走进事件现场和生活场景，走近优秀运动员、教练员、民间运动榜样人物。</desc>
-  </programme>
-<programme start="20261224125000 +0800" stop="20261224135000 +0800" channel="CCTV16">
-    <title lang="zh">奥林匹克典藏:东京奥运会乒乓球</title>
-  </programme>
-<programme start="20261224135000 +0800" stop="20261224142300 +0800" channel="CCTV16">
-    <title lang="zh">米兰荣耀:单板滑雪男子大跳台</title>
-  </programme>
-<programme start="20261224142300 +0800" stop="20261224155000 +0800" channel="CCTV16">
-    <title lang="zh">2026/2027斯诺克英国锦标赛决赛</title>
-  </programme>
-<programme start="20261224155000 +0800" stop="20261224160500 +0800" channel="CCTV16">
-    <title lang="zh">场·面</title>
-    <desc lang="zh">精彩赛事。</desc>
-  </programme>
-<programme start="20261224160500 +0800" stop="20261224162500 +0800" channel="CCTV16">
-    <title lang="zh">艺术里的奥林匹克(75)</title>
-    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
-  </programme>
-<programme start="20261224162500 +0800" stop="20261224172500 +0800" channel="CCTV16">
-    <title lang="zh">速度滑冰世界杯荷兰海伦芬站</title>
-  </programme>
-<programme start="20261224172500 +0800" stop="20261224175500 +0800" channel="CCTV16">
-    <title lang="zh">2026国际篮联三人篮球世界巡回赛</title>
-  <desc lang="zh">2026国际篮联三人篮球世界巡回赛</desc></programme>
-<programme start="20261224175500 +0800" stop="20261224191000 +0800" channel="CCTV16">
-    <title lang="zh">奥林匹克典藏:亚运篇-2026亚运会</title>
-  </programme>
-<programme start="20261224191000 +0800" stop="20261224193000 +0800" channel="CCTV16">
-    <title lang="zh">艺术里的奥林匹克(76)</title>
-    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
-  </programme>
-<programme start="20261224193000 +0800" stop="20261224213500 +0800" channel="CCTV16">
-    <title lang="zh">CBA:北京控股-青岛崂山啤酒</title>
-  </programme>
-<programme start="20261224213500 +0800" stop="20261224223500 +0800" channel="CCTV16">
-    <title lang="zh">WTT总决赛2026比赛</title>
-  </programme>
-<programme start="20261224223500 +0800" stop="20261224233500 +0800" channel="CCTV16">
-    <title lang="zh">米兰荣耀:自由式滑雪空中技巧</title>
-  </programme>
-<programme start="20261224233500 +0800" stop="20261225010500 +0800" channel="CCTV16">
-    <title lang="zh">2026国际足联U17世界杯半决赛</title>
-  </programme>
 <programme start="20261225010500 +0800" stop="20261225020500 +0800" channel="CCTV16">
     <title lang="zh">短道速滑世界巡回赛中国上海站</title>
   </programme>
@@ -704,5 +617,88 @@
   </programme>
 <programme start="20261231233000 +0800" stop="20270101002000 +0800" channel="CCTV16">
     <title lang="zh">奥林匹克典藏:亚运篇-2026亚运会</title>
+  </programme>
+<programme start="20270101002000 +0800" stop="20270101003500 +0800" channel="CCTV16">
+    <title lang="zh">平昌冬奥会短道速滑男子500米</title>
+  </programme>
+<programme start="20270101003500 +0800" stop="20270101010500 +0800" channel="CCTV16">
+    <title lang="zh">2026国际篮联三人篮球世界巡回赛</title>
+  <desc lang="zh">2026国际篮联三人篮球世界巡回赛</desc></programme>
+<programme start="20270101010500 +0800" stop="20270101023000 +0800" channel="CCTV16">
+    <title lang="zh">2026/2027赛季斯诺克英国锦标赛</title>
+  </programme>
+<programme start="20270101023000 +0800" stop="20270101040000 +0800" channel="CCTV16">
+    <title lang="zh">2026年ATP年终总决赛半决赛</title>
+  </programme>
+<programme start="20270101040000 +0800" stop="20270101052500 +0800" channel="CCTV16">
+    <title lang="zh">CBA:山西汾酒-福建晋江文旅</title>
+  </programme>
+<programme start="20270101052500 +0800" stop="20270101062500 +0800" channel="CCTV16">
+    <title lang="zh">米兰科尔蒂纳冬奥会高山滑雪男子</title>
+  </programme>
+<programme start="20270101062500 +0800" stop="20270101074000 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:亚运篇-杭州亚运会</title>
+  </programme>
+<programme start="20270101074000 +0800" stop="20270101090500 +0800" channel="CCTV16">
+    <title lang="zh">花样滑冰大奖赛总决赛双人滑</title>
+  </programme>
+<programme start="20270101090500 +0800" stop="20270101100500 +0800" channel="CCTV16">
+    <title lang="zh">WTT总决赛2026比赛</title>
+  </programme>
+<programme start="20270101100500 +0800" stop="20270101110200 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:2022年北京冬奥会</title>
+  </programme>
+<programme start="20270101110200 +0800" stop="20270101120000 +0800" channel="CCTV16">
+    <title lang="zh">短道速滑世界巡回赛韩国首尔站</title>
+  </programme>
+<programme start="20270101120000 +0800" stop="20270101122000 +0800" channel="CCTV16">
+    <title lang="zh">艺术里的奥林匹克(79)</title>
+    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
+  </programme>
+<programme start="20270101122000 +0800" stop="20270101125000 +0800" channel="CCTV16">
+    <title lang="zh">2026/2027英超联赛第17轮集锦</title>
+  </programme>
+<programme start="20270101125000 +0800" stop="20270101141500 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克荣光:亚运篇-广州亚运会</title>
+  </programme>
+<programme start="20270101141500 +0800" stop="20270101151500 +0800" channel="CCTV16">
+    <title lang="zh">速度滑冰世界杯荷兰海伦芬站</title>
+  </programme>
+<programme start="20270101151500 +0800" stop="20270101154500 +0800" channel="CCTV16">
+    <title lang="zh">体坛零距离</title>
+    <desc lang="zh">以探访+对话的模式，走进事件现场和生活场景，走近优秀运动员、教练员、民间运动榜样人物。</desc>
+  </programme>
+<programme start="20270101154500 +0800" stop="20270101160500 +0800" channel="CCTV16">
+    <title lang="zh">艺术里的奥林匹克(80)</title>
+    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
+  </programme>
+<programme start="20270101160500 +0800" stop="20270101162000 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克荣光:亚运篇-杭州亚运会</title>
+  </programme>
+<programme start="20270101162000 +0800" stop="20270101171000 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:东京奥运会举重</title>
+  <desc lang="zh">奥林匹克典藏:东京奥运会射击</desc></programme>
+<programme start="20270101171000 +0800" stop="20270101184000 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:巴黎奥运会网球</title>
+  </programme>
+<programme start="20270101184000 +0800" stop="20270101194000 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:2022年北京冬奥会</title>
+  </programme>
+<programme start="20270101194000 +0800" stop="20270101195500 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克荣光:亚运篇-杭州亚运会</title>
+  </programme>
+<programme start="20270101195500 +0800" stop="20270101205500 +0800" channel="CCTV16">
+    <title lang="zh">逐冰追雪</title>
+    <desc lang="zh">北京时间2020年12月3日《逐冰追雪》为您带来：勇敢者的冰雪项目——跳台滑雪；跳台滑雪世界杯芬兰卢卡站赛况；花滑中国杯闪耀重庆，众星展望新赛季。</desc>
+  </programme>
+<programme start="20270101205500 +0800" stop="20270101211500 +0800" channel="CCTV16">
+    <title lang="zh">艺术里的奥林匹克(81)</title>
+    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
+  </programme>
+<programme start="20270101211500 +0800" stop="20270101223500 +0800" channel="CCTV16">
+    <title lang="zh">奥林匹克典藏:东京奥运会乒乓球</title>
+  </programme>
+<programme start="20270101223500 +0800" stop="20270102000000 +0800" channel="CCTV16">
+    <title lang="zh">CBA:深圳马可波罗-宁波町渥</title>
   </programme>
 </tv>

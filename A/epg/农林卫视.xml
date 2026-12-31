@@ -5,198 +5,6 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" />
     <group>卫视</group>
   </channel>
-<programme start="20261224000500 +0800" stop="20261224004600 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224004600 +0800" stop="20261224005600 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261224005600 +0800" stop="20261224011100 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261224011100 +0800" stop="20261224014200 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224014200 +0800" stop="20261224022200 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224022200 +0800" stop="20261224024000 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224024000 +0800" stop="20261224025000 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261224025000 +0800" stop="20261224030500 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261224030500 +0800" stop="20261224030800 +0800" channel="农林卫视">
-    <title lang="zh">音画三秦</title>
-    <desc lang="zh">文旅风光节目，以视听结合形式展现陕西三秦大地的自然山水、人文古迹与地域风情。</desc>
-  </programme>
-<programme start="20261224030800 +0800" stop="20261224034100 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224034100 +0800" stop="20261224042200 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224042200 +0800" stop="20261224043700 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224043700 +0800" stop="20261224044800 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261224044800 +0800" stop="20261224050300 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261224050300 +0800" stop="20261224051800 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224051800 +0800" stop="20261224055000 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224055000 +0800" stop="20261224060000 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261224060000 +0800" stop="20261224061000 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261224061000 +0800" stop="20261224062000 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261224062000 +0800" stop="20261224065000 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224065000 +0800" stop="20261224073000 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224073000 +0800" stop="20261224074500 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261224074500 +0800" stop="20261224075700 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261224075700 +0800" stop="20261224081400 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224081400 +0800" stop="20261224084400 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224084400 +0800" stop="20261224093500 +0800" channel="农林卫视">
-    <title lang="zh">游击英雄</title>
-    <desc lang="zh">1939年冬，日军进攻巴山县城，国民党警卫营营长徐绍华奉命抵挡，掩护大部队撤离，农村妇女葛秋月进城时差点遭到日军强，幸得徐绍华相救。警卫营在抗击日军中，几乎全军覆没，徐绍华灰心丧气，葛秋月带来巴山游击队从后方袭击日军，救出徐绍华。巴山游击队长朱明在战斗中牺牲，临终交托秋月和日军作战到底。日军扫荡葛家村，葛秋月家破人亡，痛不欲生。但是秋月没有被打倒，她带着游击队继续和日军作战。葛秋月在战斗中，把抗日队伍发展壮大，成立了猎豹抗日支队，成功地阻击了日军的多次攻占，保护了巴山县老百姓的生命安全，谱写了一曲曲悲壮的民族赞歌。</desc>
-  </programme>
-<programme start="20261224093500 +0800" stop="20261224102500 +0800" channel="农林卫视">
-    <title lang="zh">游击英雄</title>
-    <desc lang="zh">1939年冬，日军进攻巴山县城，国民党警卫营营长徐绍华奉命抵挡，掩护大部队撤离，农村妇女葛秋月进城时差点遭到日军强，幸得徐绍华相救。警卫营在抗击日军中，几乎全军覆没，徐绍华灰心丧气，葛秋月带来巴山游击队从后方袭击日军，救出徐绍华。巴山游击队长朱明在战斗中牺牲，临终交托秋月和日军作战到底。日军扫荡葛家村，葛秋月家破人亡，痛不欲生。但是秋月没有被打倒，她带着游击队继续和日军作战。葛秋月在战斗中，把抗日队伍发展壮大，成立了猎豹抗日支队，成功地阻击了日军的多次攻占，保护了巴山县老百姓的生命安全，谱写了一曲曲悲壮的民族赞歌。</desc>
-  </programme>
-<programme start="20261224102500 +0800" stop="20261224111500 +0800" channel="农林卫视">
-    <title lang="zh">游击英雄</title>
-    <desc lang="zh">1939年冬，日军进攻巴山县城，国民党警卫营营长徐绍华奉命抵挡，掩护大部队撤离，农村妇女葛秋月进城时差点遭到日军强，幸得徐绍华相救。警卫营在抗击日军中，几乎全军覆没，徐绍华灰心丧气，葛秋月带来巴山游击队从后方袭击日军，救出徐绍华。巴山游击队长朱明在战斗中牺牲，临终交托秋月和日军作战到底。日军扫荡葛家村，葛秋月家破人亡，痛不欲生。但是秋月没有被打倒，她带着游击队继续和日军作战。葛秋月在战斗中，把抗日队伍发展壮大，成立了猎豹抗日支队，成功地阻击了日军的多次攻占，保护了巴山县老百姓的生命安全，谱写了一曲曲悲壮的民族赞歌。</desc>
-  </programme>
-<programme start="20261224111500 +0800" stop="20261224120800 +0800" channel="农林卫视">
-    <title lang="zh">游击英雄</title>
-    <desc lang="zh">1939年冬，日军进攻巴山县城，国民党警卫营营长徐绍华奉命抵挡，掩护大部队撤离，农村妇女葛秋月进城时差点遭到日军强，幸得徐绍华相救。警卫营在抗击日军中，几乎全军覆没，徐绍华灰心丧气，葛秋月带来巴山游击队从后方袭击日军，救出徐绍华。巴山游击队长朱明在战斗中牺牲，临终交托秋月和日军作战到底。日军扫荡葛家村，葛秋月家破人亡，痛不欲生。但是秋月没有被打倒，她带着游击队继续和日军作战。葛秋月在战斗中，把抗日队伍发展壮大，成立了猎豹抗日支队，成功地阻击了日军的多次攻占，保护了巴山县老百姓的生命安全，谱写了一曲曲悲壮的民族赞歌。</desc>
-  </programme>
-<programme start="20261224120800 +0800" stop="20261224122000 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261224122000 +0800" stop="20261224131200 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224131200 +0800" stop="20261224134200 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224134200 +0800" stop="20261224143300 +0800" channel="农林卫视">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
-  </programme>
-<programme start="20261224143300 +0800" stop="20261224152300 +0800" channel="农林卫视">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
-  </programme>
-<programme start="20261224152300 +0800" stop="20261224161300 +0800" channel="农林卫视">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
-  </programme>
-<programme start="20261224161300 +0800" stop="20261224165400 +0800" channel="农林卫视">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
-  </programme>
-<programme start="20261224165400 +0800" stop="20261224174400 +0800" channel="农林卫视">
-    <title lang="zh">包青天</title>
-    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
-  </programme>
-<programme start="20261224174400 +0800" stop="20261224183400 +0800" channel="农林卫视">
-    <title lang="zh">薛丁山</title>
-    <desc lang="zh">该剧讲述的是大唐贞观年间，苏凤父子反唐，薛仁贵元帅奉命征剿却惨遭奸人所害，其子薛丁山请缨，以无敌之势夺得帅印，与母亲及妹妹出发西征的故事。唐高宗年间，大唐所辖西凉封地西凉王,采纳其元帅舒宝同谋略，欲称霸中原，举兵长安。薛仁贵奉命挂帅征西平乱，高宗李治御驾亲征，但途中不幸被困锁阳城。舒宝同率军师铁板道人和飞钹禅师，以百万雄兵把锁阳城围得水泄不通。秦怀玉和尉迟宝林等将领突围时不幸牺牲，薛仁贵被舒宝同剧毒飞刀重创。老将程咬金奉旨回京搬救兵。薛仁贵之子薛丁山，在师傅王敖老祖教诲下，熟读兵书阵法，练得盖世武功。经殿试，薛丁山击败众英雄豪杰夺得征西二路元帅。他即点兵布将，命罗通为前部先锋。</desc>
-  </programme>
-<programme start="20261224183400 +0800" stop="20261224192500 +0800" channel="农林卫视">
-    <title lang="zh">薛丁山</title>
-    <desc lang="zh">该剧讲述的是大唐贞观年间，苏凤父子反唐，薛仁贵元帅奉命征剿却惨遭奸人所害，其子薛丁山请缨，以无敌之势夺得帅印，与母亲及妹妹出发西征的故事。唐高宗年间，大唐所辖西凉封地西凉王,采纳其元帅舒宝同谋略，欲称霸中原，举兵长安。薛仁贵奉命挂帅征西平乱，高宗李治御驾亲征，但途中不幸被困锁阳城。舒宝同率军师铁板道人和飞钹禅师，以百万雄兵把锁阳城围得水泄不通。秦怀玉和尉迟宝林等将领突围时不幸牺牲，薛仁贵被舒宝同剧毒飞刀重创。老将程咬金奉旨回京搬救兵。薛仁贵之子薛丁山，在师傅王敖老祖教诲下，熟读兵书阵法，练得盖世武功。经殿试，薛丁山击败众英雄豪杰夺得征西二路元帅。他即点兵布将，命罗通为前部先锋。</desc>
-  </programme>
-<programme start="20261224192500 +0800" stop="20261224201500 +0800" channel="农林卫视">
-    <title lang="zh">薛丁山</title>
-    <desc lang="zh">该剧讲述的是大唐贞观年间，苏凤父子反唐，薛仁贵元帅奉命征剿却惨遭奸人所害，其子薛丁山请缨，以无敌之势夺得帅印，与母亲及妹妹出发西征的故事。唐高宗年间，大唐所辖西凉封地西凉王,采纳其元帅舒宝同谋略，欲称霸中原，举兵长安。薛仁贵奉命挂帅征西平乱，高宗李治御驾亲征，但途中不幸被困锁阳城。舒宝同率军师铁板道人和飞钹禅师，以百万雄兵把锁阳城围得水泄不通。秦怀玉和尉迟宝林等将领突围时不幸牺牲，薛仁贵被舒宝同剧毒飞刀重创。老将程咬金奉旨回京搬救兵。薛仁贵之子薛丁山，在师傅王敖老祖教诲下，熟读兵书阵法，练得盖世武功。经殿试，薛丁山击败众英雄豪杰夺得征西二路元帅。他即点兵布将，命罗通为前部先锋。</desc>
-  </programme>
-<programme start="20261224201500 +0800" stop="20261224210900 +0800" channel="农林卫视">
-    <title lang="zh">薛丁山</title>
-    <desc lang="zh">该剧讲述的是大唐贞观年间，苏凤父子反唐，薛仁贵元帅奉命征剿却惨遭奸人所害，其子薛丁山请缨，以无敌之势夺得帅印，与母亲及妹妹出发西征的故事。唐高宗年间，大唐所辖西凉封地西凉王,采纳其元帅舒宝同谋略，欲称霸中原，举兵长安。薛仁贵奉命挂帅征西平乱，高宗李治御驾亲征，但途中不幸被困锁阳城。舒宝同率军师铁板道人和飞钹禅师，以百万雄兵把锁阳城围得水泄不通。秦怀玉和尉迟宝林等将领突围时不幸牺牲，薛仁贵被舒宝同剧毒飞刀重创。老将程咬金奉旨回京搬救兵。薛仁贵之子薛丁山，在师傅王敖老祖教诲下，熟读兵书阵法，练得盖世武功。经殿试，薛丁山击败众英雄豪杰夺得征西二路元帅。他即点兵布将，命罗通为前部先锋。</desc>
-  </programme>
-<programme start="20261224210900 +0800" stop="20261224212500 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224212500 +0800" stop="20261224214600 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261224214600 +0800" stop="20261224215600 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261224215600 +0800" stop="20261224222900 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261224222900 +0800" stop="20261224231100 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261224231100 +0800" stop="20261224233300 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261224233300 +0800" stop="20261225000500 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
 <programme start="20261225000500 +0800" stop="20261225004600 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
@@ -1152,19 +960,19 @@
     <title lang="zh">第一农经</title>
     <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
   </programme>
-<programme start="20261229233300 +0800" stop="20261230003000 +0800" channel="农林卫视">
+<programme start="20261229233300 +0800" stop="20261230000500 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261230003000 +0800" stop="20261230004000 +0800" channel="农林卫视">
+<programme start="20261230000500 +0800" stop="20261230004600 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20261230004600 +0800" stop="20261230005600 +0800" channel="农林卫视">
     <title lang="zh">为老乡支一招</title>
     <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
   </programme>
-<programme start="20261230004000 +0800" stop="20261230005500 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261230005500 +0800" stop="20261230061000 +0800" channel="农林卫视">
+<programme start="20261230005600 +0800" stop="20261230061000 +0800" channel="农林卫视">
     <title lang="zh">农村大市场</title>
     <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
   </programme>
@@ -1176,155 +984,143 @@
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261230065000 +0800" stop="20261230070500 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261230070500 +0800" stop="20261230071500 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261230071500 +0800" stop="20261230075500 +0800" channel="农林卫视">
+<programme start="20261230065000 +0800" stop="20261230073000 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261230075500 +0800" stop="20261230083500 +0800" channel="农林卫视">
+<programme start="20261230073000 +0800" stop="20261230074500 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20261230074500 +0800" stop="20261230075700 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20261230075700 +0800" stop="20261230081400 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20261230081400 +0800" stop="20261230084400 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261230083500 +0800" stop="20261230091600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261230084400 +0800" stop="20261230093500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
   </programme>
-<programme start="20261230091600 +0800" stop="20261230095600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261230093500 +0800" stop="20261230102500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
   </programme>
-<programme start="20261230095600 +0800" stop="20261230103700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261230102500 +0800" stop="20261230111500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
   </programme>
-<programme start="20261230103700 +0800" stop="20261230111700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261230111500 +0800" stop="20261230120800 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
   </programme>
-<programme start="20261230111700 +0800" stop="20261230120800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230120800 +0800" stop="20261230122800 +0800" channel="农林卫视">
+<programme start="20261230120800 +0800" stop="20261230122000 +0800" channel="农林卫视">
     <title lang="zh">中国农资秀</title>
     <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
   </programme>
-<programme start="20261230122800 +0800" stop="20261230132500 +0800" channel="农林卫视">
+<programme start="20261230122000 +0800" stop="20261230131200 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261230132500 +0800" stop="20261230140500 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230140500 +0800" stop="20261230144700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230144700 +0800" stop="20261230152800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230152800 +0800" stop="20261230160900 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230160900 +0800" stop="20261230164900 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230164900 +0800" stop="20261230174200 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230174200 +0800" stop="20261230183300 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230183300 +0800" stop="20261230192300 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230192300 +0800" stop="20261230201500 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230201500 +0800" stop="20261230203600 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261230203600 +0800" stop="20261230205200 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261230205200 +0800" stop="20261230212900 +0800" channel="农林卫视">
+<programme start="20261230131200 +0800" stop="20261230134200 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261230212900 +0800" stop="20261230214500 +0800" channel="农林卫视">
+<programme start="20261230134200 +0800" stop="20261230143300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261230143300 +0800" stop="20261230152300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261230152300 +0800" stop="20261230161300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261230161300 +0800" stop="20261230165400 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261230165400 +0800" stop="20261230174400 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261230174400 +0800" stop="20261230183400 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261230183400 +0800" stop="20261230192500 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261230192500 +0800" stop="20261230201500 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261230201500 +0800" stop="20261230210900 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261230210900 +0800" stop="20261230212500 +0800" channel="农林卫视">
     <title lang="zh">第一农经</title>
     <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
   </programme>
-<programme start="20261230214500 +0800" stop="20261230215500 +0800" channel="农林卫视">
+<programme start="20261230212500 +0800" stop="20261230214600 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20261230214600 +0800" stop="20261230215600 +0800" channel="农林卫视">
     <title lang="zh">中国农资秀</title>
     <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
   </programme>
-<programme start="20261230215500 +0800" stop="20261230221200 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261230221200 +0800" stop="20261230224600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230224600 +0800" stop="20261230231800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261230231800 +0800" stop="20261230235000 +0800" channel="农林卫视">
+<programme start="20261230215600 +0800" stop="20261230222900 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261230235000 +0800" stop="20261230235959 +0800" channel="农林卫视">
+<programme start="20261230222900 +0800" stop="20261230231100 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261231000000 +0800" stop="20261231003000 +0800" channel="农林卫视">
+<programme start="20261230231100 +0800" stop="20261230233300 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20261230233300 +0800" stop="20261231000500 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20261231000500 +0800" stop="20261231004600 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261231003000 +0800" stop="20261231004000 +0800" channel="农林卫视">
+<programme start="20261231004600 +0800" stop="20261231005600 +0800" channel="农林卫视">
     <title lang="zh">为老乡支一招</title>
     <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
   </programme>
-<programme start="20261231004000 +0800" stop="20261231005500 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261231005500 +0800" stop="20261231011000 +0800" channel="农林卫视">
+<programme start="20261231005600 +0800" stop="20261231011100 +0800" channel="农林卫视">
     <title lang="zh">农村大市场</title>
     <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
   </programme>
-<programme start="20261231011000 +0800" stop="20261231014000 +0800" channel="农林卫视">
+<programme start="20261231011100 +0800" stop="20261231014200 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261231014000 +0800" stop="20261231022000 +0800" channel="农林卫视">
+<programme start="20261231014200 +0800" stop="20261231022200 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261231022000 +0800" stop="20261231023900 +0800" channel="农林卫视">
+<programme start="20261231022200 +0800" stop="20261231024000 +0800" channel="农林卫视">
     <title lang="zh">第一农经</title>
     <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
   </programme>
-<programme start="20261231023900 +0800" stop="20261231025000 +0800" channel="农林卫视">
+<programme start="20261231024000 +0800" stop="20261231025000 +0800" channel="农林卫视">
     <title lang="zh">为老乡支一招</title>
     <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
   </programme>
@@ -1380,123 +1176,307 @@
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261231065000 +0800" stop="20261231070500 +0800" channel="农林卫视">
-    <title lang="zh">农村大市场</title>
-    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
-  </programme>
-<programme start="20261231070500 +0800" stop="20261231071500 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261231071500 +0800" stop="20261231075500 +0800" channel="农林卫视">
+<programme start="20261231065000 +0800" stop="20261231073000 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
-<programme start="20261231075500 +0800" stop="20261231083500 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261231083500 +0800" stop="20261231091600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231091600 +0800" stop="20261231095600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231095600 +0800" stop="20261231103700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231103700 +0800" stop="20261231111700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231111700 +0800" stop="20261231120800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231120800 +0800" stop="20261231122800 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261231122800 +0800" stop="20261231132500 +0800" channel="农林卫视">
-    <title lang="zh">秦之声大剧院</title>
-    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
-  </programme>
-<programme start="20261231132500 +0800" stop="20261231140500 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231140500 +0800" stop="20261231144700 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231144700 +0800" stop="20261231152800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231152800 +0800" stop="20261231160900 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231160900 +0800" stop="20261231164900 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231164900 +0800" stop="20261231174200 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231174200 +0800" stop="20261231183300 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231183300 +0800" stop="20261231192300 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231192300 +0800" stop="20261231201500 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
-  </programme>
-<programme start="20261231201500 +0800" stop="20261231203600 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261231203600 +0800" stop="20261231205200 +0800" channel="农林卫视">
-    <title lang="zh">为老乡支一招</title>
-    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
-  </programme>
-<programme start="20261231205200 +0800" stop="20261231212900 +0800" channel="农林卫视">
-    <title lang="zh">拉家常</title>
-    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
-  </programme>
-<programme start="20261231212900 +0800" stop="20261231214500 +0800" channel="农林卫视">
-    <title lang="zh">第一农经</title>
-    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
-  </programme>
-<programme start="20261231214500 +0800" stop="20261231215500 +0800" channel="农林卫视">
-    <title lang="zh">中国农资秀</title>
-    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
-  </programme>
-<programme start="20261231215500 +0800" stop="20261231221200 +0800" channel="农林卫视">
+<programme start="20261231073000 +0800" stop="20261231074500 +0800" channel="农林卫视">
     <title lang="zh">农村大市场</title>
     <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
   </programme>
-<programme start="20261231221200 +0800" stop="20261231224600 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261231074500 +0800" stop="20261231075700 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
   </programme>
-<programme start="20261231224600 +0800" stop="20261231231800 +0800" channel="农林卫视">
-    <title lang="zh">剧场</title>
-    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+<programme start="20261231075700 +0800" stop="20261231081400 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
   </programme>
-<programme start="20261231231800 +0800" stop="20261231235000 +0800" channel="农林卫视">
+<programme start="20261231081400 +0800" stop="20261231084400 +0800" channel="农林卫视">
     <title lang="zh">拉家常</title>
     <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
   </programme>
-<programme start="20261231235000 +0800" stop="20270101005500 +0800" channel="农林卫视">
+<programme start="20261231084400 +0800" stop="20261231093500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
+  </programme>
+<programme start="20261231093500 +0800" stop="20261231102500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
+  </programme>
+<programme start="20261231102500 +0800" stop="20261231111500 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
+  </programme>
+<programme start="20261231111500 +0800" stop="20261231120800 +0800" channel="农林卫视">
+    <title lang="zh">穆桂英挂帅</title>
+    <desc lang="zh">经典古装传奇戏曲/电视剧，讲述巾帼英雄穆桂英挂帅出征、保家卫国的英雄故事，彰显家国情怀。</desc>
+  </programme>
+<programme start="20261231120800 +0800" stop="20261231122000 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20261231122000 +0800" stop="20261231131200 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20261231131200 +0800" stop="20261231134200 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20261231134200 +0800" stop="20261231143300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261231143300 +0800" stop="20261231152300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261231152300 +0800" stop="20261231161300 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261231161300 +0800" stop="20261231165400 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261231165400 +0800" stop="20261231174400 +0800" channel="农林卫视">
+    <title lang="zh">再造之恩</title>
+    <desc lang="zh">温良贤淑的富家小姐楚云鹤，身不由己嫁入深宅大院，操持家业赈济百姓，一度和土匪武装势同水火，却阴差阳错成了土匪首领。爱过她的家院侍卫百子离她而去，加入革命队伍，成长为解放军的侦查排长，领命剿匪。土匪在解放军面前溃不成军，楚云鹤屡屡逃脱之后，终于被百子亲手抓获。她的传奇故事惊动了党中央，毛主席亲自批示枪下留人。为报共产党的不杀之恩，楚云鹤转而配合解放军剿匪，战斗中他们经历了生死考验。</desc>
+  </programme>
+<programme start="20261231174400 +0800" stop="20261231183400 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261231183400 +0800" stop="20261231192500 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261231192500 +0800" stop="20261231201500 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261231201500 +0800" stop="20261231210900 +0800" channel="农林卫视">
+    <title lang="zh">包青天</title>
+    <desc lang="zh">经典古装断案剧，讲述包拯秉公执法、为民请命的故事。</desc>
+  </programme>
+<programme start="20261231210900 +0800" stop="20261231212500 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20261231212500 +0800" stop="20261231214600 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20261231214600 +0800" stop="20261231215600 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20261231215600 +0800" stop="20261231222900 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20261231222900 +0800" stop="20261231231100 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20261231231100 +0800" stop="20261231233300 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20261231233300 +0800" stop="20270101005500 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101005500 +0800" stop="20270101011000 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20270101011000 +0800" stop="20270101014000 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101014000 +0800" stop="20270101022000 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20270101022000 +0800" stop="20270101023900 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20270101023900 +0800" stop="20270101025000 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20270101025000 +0800" stop="20270101030500 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20270101030500 +0800" stop="20270101030800 +0800" channel="农林卫视">
+    <title lang="zh">音画三秦</title>
+    <desc lang="zh">文旅风光节目，以视听结合形式展现陕西三秦大地的自然山水、人文古迹与地域风情。</desc>
+  </programme>
+<programme start="20270101030800 +0800" stop="20270101034100 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101034100 +0800" stop="20270101042200 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20270101042200 +0800" stop="20270101043700 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20270101043700 +0800" stop="20270101044800 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20270101044800 +0800" stop="20270101050300 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20270101050300 +0800" stop="20270101051800 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20270101051800 +0800" stop="20270101055000 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101055000 +0800" stop="20270101060000 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20270101060000 +0800" stop="20270101061000 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20270101061000 +0800" stop="20270101062000 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20270101062000 +0800" stop="20270101065000 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101065000 +0800" stop="20270101070500 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20270101070500 +0800" stop="20270101071500 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20270101071500 +0800" stop="20270101075500 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20270101075500 +0800" stop="20270101083500 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101083500 +0800" stop="20270101091600 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101091600 +0800" stop="20270101095600 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101095600 +0800" stop="20270101103700 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101103700 +0800" stop="20270101111700 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101111700 +0800" stop="20270101120800 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101120800 +0800" stop="20270101122800 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20270101122800 +0800" stop="20270101132300 +0800" channel="农林卫视">
+    <title lang="zh">秦之声大剧院</title>
+    <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
+  </programme>
+<programme start="20270101132300 +0800" stop="20270101140500 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101140500 +0800" stop="20270101144700 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101144700 +0800" stop="20270101152800 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101152800 +0800" stop="20270101160900 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101160900 +0800" stop="20270101164900 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101164900 +0800" stop="20270101174200 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101174200 +0800" stop="20270101183300 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101183300 +0800" stop="20270101192300 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101192300 +0800" stop="20270101201500 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101201500 +0800" stop="20270101203600 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20270101203600 +0800" stop="20270101205200 +0800" channel="农林卫视">
+    <title lang="zh">为老乡支一招</title>
+    <desc lang="zh">实用农技服务节目，邀请专家现场讲解种植、养殖技巧与农业生产知识，为农民朋友提供便民指导。</desc>
+  </programme>
+<programme start="20270101205200 +0800" stop="20270101212900 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101212900 +0800" stop="20270101214500 +0800" channel="农林卫视">
+    <title lang="zh">第一农经</title>
+    <desc lang="zh">农业财经资讯节目，聚焦三农政策、农产品市场、农业产业动态，为农业从业者提供专业市场分析与参考。</desc>
+  </programme>
+<programme start="20270101214500 +0800" stop="20270101215500 +0800" channel="农林卫视">
+    <title lang="zh">中国农资秀</title>
+    <desc lang="zh">农资服务专题节目，介绍优质肥料、农药、农机等农业生产资料，普及科学农资使用知识，助力科学种田。</desc>
+  </programme>
+<programme start="20270101215500 +0800" stop="20270101221200 +0800" channel="农林卫视">
+    <title lang="zh">农村大市场</title>
+    <desc lang="zh">涉农服务类节目，搭建农产品产销对接平台，推广特色农产品，助力乡村产业发展与农民增收。</desc>
+  </programme>
+<programme start="20270101221200 +0800" stop="20270101224600 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101224600 +0800" stop="20270101231800 +0800" channel="农林卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101231800 +0800" stop="20270101235000 +0800" channel="农林卫视">
+    <title lang="zh">拉家常</title>
+    <desc lang="zh">乡村民生访谈节目，贴近农村生活，倾听百姓心声，关注基层群众的生活冷暖与真实诉求。</desc>
+  </programme>
+<programme start="20270101235000 +0800" stop="20270102003000 +0800" channel="农林卫视">
     <title lang="zh">秦之声大剧院</title>
     <desc lang="zh">经典秦腔剧目展演栏目，汇集名家名段与精品折子戏，传承秦腔艺术，展现西北戏曲文化魅力。</desc>
   </programme>
