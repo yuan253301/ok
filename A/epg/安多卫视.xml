@@ -5,120 +5,245 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E9%9D%92%E6%B5%B7/%E9%9D%92%E6%B5%B7%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" />
     <group>卫视</group>
   </channel>
-<programme start="20261231000000 +0800" stop="20261231001300 +0800" channel="安多卫视">
-    <title lang="zh">青海新闻联播</title>
-    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
-  </programme>
-<programme start="20261231001300 +0800" stop="20261231010000 +0800" channel="安多卫视">
+<programme start="20270101000000 +0800" stop="20270101001300 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231010000 +0800" stop="20261231062000 +0800" channel="安多卫视">
+<programme start="20270101001300 +0800" stop="20270101010000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101010000 +0800" stop="20270101062000 +0800" channel="安多卫视">
     <title lang="zh">节目结束</title>
     <desc lang="zh">此阶段没有电视节目播放。</desc>
   </programme>
-<programme start="20261231062000 +0800" stop="20261231070100 +0800" channel="安多卫视">
+<programme start="20270101062000 +0800" stop="20270101070100 +0800" channel="安多卫视">
     <title lang="zh">节目结束</title>
     <desc lang="zh">此阶段没有电视节目播放。</desc>
   </programme>
-<programme start="20261231070100 +0800" stop="20261231073100 +0800" channel="安多卫视">
+<programme start="20270101070100 +0800" stop="20270101073100 +0800" channel="安多卫视">
     <title lang="zh">重播中央台新闻联播</title>
   <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc></programme>
-<programme start="20261231073100 +0800" stop="20261231080500 +0800" channel="安多卫视">
-    <title lang="zh">名家讲坛</title>
-  <desc lang="zh">名家讲坛是一档学术文化类讲座栏目，邀请各领域知名专家学者就历史文化、哲学文学、科技前沿等话题进行演讲。节目以通俗易懂的方式传播知识，拓宽观众视野，激发思考与探索兴趣。内容深入浅出，兼具学术性与大众性，是终身学习的优质平台。</desc></programme>
-<programme start="20261231080500 +0800" stop="20261231085200 +0800" channel="安多卫视">
+<programme start="20270101073100 +0800" stop="20270101080500 +0800" channel="安多卫视">
+    <title lang="zh">时事访谈</title>
+  </programme>
+<programme start="20270101080500 +0800" stop="20270101085200 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231085200 +0800" stop="20261231093900 +0800" channel="安多卫视">
+<programme start="20270101085200 +0800" stop="20270101093900 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231093900 +0800" stop="20261231102600 +0800" channel="安多卫视">
+<programme start="20270101093900 +0800" stop="20270101102600 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231102600 +0800" stop="20261231111300 +0800" channel="安多卫视">
+<programme start="20270101102600 +0800" stop="20270101111300 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231111300 +0800" stop="20261231120000 +0800" channel="安多卫视">
+<programme start="20270101111300 +0800" stop="20270101120000 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231120000 +0800" stop="20261231122100 +0800" channel="安多卫视">
+<programme start="20270101120000 +0800" stop="20270101122100 +0800" channel="安多卫视">
     <title lang="zh">青海新闻联播</title>
     <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
   </programme>
-<programme start="20261231122100 +0800" stop="20261231125100 +0800" channel="安多卫视">
-    <title lang="zh">新闻透析</title>
+<programme start="20270101122100 +0800" stop="20270101125100 +0800" channel="安多卫视">
+    <title lang="zh">放眼看世界</title>
   </programme>
-<programme start="20261231125100 +0800" stop="20261231133400 +0800" channel="安多卫视">
+<programme start="20270101125100 +0800" stop="20270101133400 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231133400 +0800" stop="20261231141800 +0800" channel="安多卫视">
+<programme start="20270101133400 +0800" stop="20270101141800 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231141800 +0800" stop="20261231150200 +0800" channel="安多卫视">
+<programme start="20270101141800 +0800" stop="20270101150200 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231150200 +0800" stop="20261231154600 +0800" channel="安多卫视">
+<programme start="20270101150200 +0800" stop="20270101154600 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231154600 +0800" stop="20261231163000 +0800" channel="安多卫视">
+<programme start="20270101154600 +0800" stop="20270101163000 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231163000 +0800" stop="20261231170100 +0800" channel="安多卫视">
-    <title lang="zh">江河浪花</title>
-  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
-<programme start="20261231170100 +0800" stop="20261231172500 +0800" channel="安多卫视">
+<programme start="20270101163000 +0800" stop="20270101170100 +0800" channel="安多卫视">
+    <title lang="zh">聊天</title>
+  </programme>
+<programme start="20270101170100 +0800" stop="20270101172500 +0800" channel="安多卫视">
     <title lang="zh">动画片</title>
     <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
   </programme>
-<programme start="20261231172500 +0800" stop="20261231175700 +0800" channel="安多卫视">
-    <title lang="zh">聊天</title>
-  </programme>
-<programme start="20261231175700 +0800" stop="20261231184300 +0800" channel="安多卫视">
+<programme start="20270101172500 +0800" stop="20270101175700 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20270101175700 +0800" stop="20270101184300 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231184300 +0800" stop="20261231193000 +0800" channel="安多卫视">
+<programme start="20270101184300 +0800" stop="20270101193000 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231193000 +0800" stop="20261231195500 +0800" channel="安多卫视">
+<programme start="20270101193000 +0800" stop="20270101195500 +0800" channel="安多卫视">
     <title lang="zh">青海新闻联播</title>
     <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
   </programme>
-<programme start="20261231195500 +0800" stop="20261231195800 +0800" channel="安多卫视">
+<programme start="20270101195500 +0800" stop="20270101195800 +0800" channel="安多卫视">
     <title lang="zh">天气预报</title>
     <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
   </programme>
-<programme start="20261231195800 +0800" stop="20261231203000 +0800" channel="安多卫视">
-    <title lang="zh">时事访谈</title>
+<programme start="20270101195800 +0800" stop="20270101203000 +0800" channel="安多卫视">
+    <title lang="zh">译苑</title>
   </programme>
-<programme start="20261231203000 +0800" stop="20261231205000 +0800" channel="安多卫视">
-    <title lang="zh">放眼看世界</title>
+<programme start="20270101203000 +0800" stop="20270101205000 +0800" channel="安多卫视">
+    <title lang="zh">与法同行</title>
   </programme>
-<programme start="20261231205000 +0800" stop="20261231214000 +0800" channel="安多卫视">
+<programme start="20270101205000 +0800" stop="20270101214000 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231214000 +0800" stop="20261231223000 +0800" channel="安多卫视">
+<programme start="20270101214000 +0800" stop="20270101223000 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
   </programme>
-<programme start="20261231223000 +0800" stop="20261231230500 +0800" channel="安多卫视">
+<programme start="20270101223000 +0800" stop="20270101230500 +0800" channel="安多卫视">
     <title lang="zh">重播中央台新闻联播</title>
   <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc></programme>
-<programme start="20261231230500 +0800" stop="20261231000000 +0800" channel="安多卫视">
+<programme start="20270101230500 +0800" stop="20270101235300 +0800" channel="安多卫视">
     <title lang="zh">剧场</title>
     <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270101235300 +0800" stop="20270101000000 +0800" channel="安多卫视">
+    <title lang="zh">青海新闻联播</title>
+    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
+  </programme>
+<programme start="20270102000000 +0800" stop="20270102001300 +0800" channel="安多卫视">
+    <title lang="zh">青海新闻联播</title>
+    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
+  </programme>
+<programme start="20270102001300 +0800" stop="20270102010000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102010000 +0800" stop="20270102062000 +0800" channel="安多卫视">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20270102062000 +0800" stop="20270102070100 +0800" channel="安多卫视">
+    <title lang="zh">节目结束</title>
+    <desc lang="zh">此阶段没有电视节目播放。</desc>
+  </programme>
+<programme start="20270102070100 +0800" stop="20270102073100 +0800" channel="安多卫视">
+    <title lang="zh">重播中央台新闻联播</title>
+  <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc></programme>
+<programme start="20270102073100 +0800" stop="20270102080500 +0800" channel="安多卫视">
+    <title lang="zh">知识园地</title>
+  </programme>
+<programme start="20270102080500 +0800" stop="20270102085200 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102085200 +0800" stop="20270102093900 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102093900 +0800" stop="20270102102600 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102102600 +0800" stop="20270102111300 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102111300 +0800" stop="20270102120000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102120000 +0800" stop="20270102122100 +0800" channel="安多卫视">
+    <title lang="zh">青海新闻联播</title>
+    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
+  </programme>
+<programme start="20270102122100 +0800" stop="20270102125100 +0800" channel="安多卫视">
+    <title lang="zh">新闻透析</title>
+  </programme>
+<programme start="20270102125100 +0800" stop="20270102133400 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102133400 +0800" stop="20270102141800 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102141800 +0800" stop="20270102150200 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102150200 +0800" stop="20270102154600 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102154600 +0800" stop="20270102163000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102163000 +0800" stop="20270102170100 +0800" channel="安多卫视">
+    <title lang="zh">雪域足迹</title>
+  </programme>
+<programme start="20270102170100 +0800" stop="20270102172500 +0800" channel="安多卫视">
+    <title lang="zh">动画片</title>
+    <desc lang="zh">为观众朋友奉上国内外优秀动画片作品。</desc>
+  </programme>
+<programme start="20270102172500 +0800" stop="20270102175700 +0800" channel="安多卫视">
+    <title lang="zh">健康指南</title>
+    <desc lang="zh">《健康指南》是CCTV卫生健康频道的健康科普栏目，聚焦季节养生、疾病预防、健康饮食等话题，为观众提供科学权威的健康指导与养生建议。</desc>
+  </programme>
+<programme start="20270102175700 +0800" stop="20270102184300 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102184300 +0800" stop="20270102193000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102193000 +0800" stop="20270102195500 +0800" channel="安多卫视">
+    <title lang="zh">青海新闻联播</title>
+    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
+  </programme>
+<programme start="20270102195500 +0800" stop="20270102195800 +0800" channel="安多卫视">
+    <title lang="zh">天气预报</title>
+    <desc lang="zh">《天气预报》为您提供天气气象信息,及时发布天气预报、灾害预警、气象云图、台风、暴雨雪等气象信息,为人民的生产生活提供全面精确的气象服务。</desc>
+  </programme>
+<programme start="20270102195800 +0800" stop="20270102203000 +0800" channel="安多卫视">
+    <title lang="zh">江河浪花</title>
+  <desc lang="zh">江河浪花是一档自然人文类专题栏目，以江河为主题展现沿线风土人情与自然风光。节目跟随河流走向，记录两岸百姓的生活故事与地域文化，呈现水与人的深厚情感。画面优美，叙事朴实，带领观众领略江河滋养下的多彩人文画卷。</desc></programme>
+<programme start="20270102203000 +0800" stop="20270102205000 +0800" channel="安多卫视">
+    <title lang="zh">金色童年</title>
+  <desc lang="zh">金色童年是一档面向少年儿童的综艺栏目，关注儿童成长与才艺展示。节目设有故事讲述、歌舞表演、互动游戏等环节，为孩子们提供展示自我的舞台。内容健康向上，氛围温馨活泼，陪伴小观众度过快乐的童年时光，深受家长与孩子喜爱。</desc></programme>
+<programme start="20270102205000 +0800" stop="20270102214000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102214000 +0800" stop="20270102223000 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102223000 +0800" stop="20270102230500 +0800" channel="安多卫视">
+    <title lang="zh">重播中央台新闻联播</title>
+  <desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc></programme>
+<programme start="20270102230500 +0800" stop="20270102235300 +0800" channel="安多卫视">
+    <title lang="zh">剧场</title>
+    <desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  </programme>
+<programme start="20270102235300 +0800" stop="20270102000000 +0800" channel="安多卫视">
+    <title lang="zh">青海新闻联播</title>
+    <desc lang="zh">青海电视台最主要的一档综合性电视新闻节目。内容涉及青海省政治、经济、文化及社会生活方方面面，是宣传党的各项方针政策，反映青海各项事业建设成就和各族各界群众意愿，实现上情下达的重要窗口。</desc>
   </programme>
 </tv>
