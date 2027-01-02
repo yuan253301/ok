@@ -5,277 +5,6 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" />
     <group>其他</group>
   </channel>
-<programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="环球旅游">
-    <title lang="zh">爱上川菜、寰行迹</title>
-    <desc lang="zh">爱上川菜、寰行迹</desc>
-  </programme>
-<programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="环球旅游">
-    <title lang="zh">乡间物语、小导游大视界</title>
-    <desc lang="zh">乡间物语、小导游大视界</desc>
-  </programme>
-<programme start="20261226010000 +0800" stop="20261226020000 +0800" channel="环球旅游">
-    <title lang="zh">岁月旋律</title>
-  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
-<programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="环球旅游">
-    <title lang="zh">爱上川菜、寰行迹</title>
-    <desc lang="zh">爱上川菜、寰行迹</desc>
-  </programme>
-<programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="环球旅游">
-    <title lang="zh">乡间物语、小导游大视界</title>
-    <desc lang="zh">乡间物语、小导游大视界</desc>
-  </programme>
-<programme start="20261226030000 +0800" stop="20261226040000 +0800" channel="环球旅游">
-    <title lang="zh">岁月旋律</title>
-  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
-<programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="环球旅游">
-    <title lang="zh">爱上川菜、寰行迹</title>
-    <desc lang="zh">爱上川菜、寰行迹</desc>
-  </programme>
-<programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="环球旅游">
-    <title lang="zh">乡间物语、小导游大视界</title>
-    <desc lang="zh">乡间物语、小导游大视界</desc>
-  </programme>
-<programme start="20261226050000 +0800" stop="20261226060000 +0800" channel="环球旅游">
-    <title lang="zh">岁月旋律</title>
-  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
-<programme start="20261226060000 +0800" stop="20261226063000 +0800" channel="环球旅游">
-    <title lang="zh">爱上川菜、寰行迹</title>
-    <desc lang="zh">爱上川菜、寰行迹</desc>
-  </programme>
-<programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="环球旅游">
-    <title lang="zh">乡间物语、小导游大视界</title>
-    <desc lang="zh">乡间物语、小导游大视界</desc>
-  </programme>
-<programme start="20261226070000 +0800" stop="20261226080000 +0800" channel="环球旅游">
-    <title lang="zh">岁月旋律</title>
-  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
-<programme start="20261226080000 +0800" stop="20261226082000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226082000 +0800" stop="20261226083000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226083000 +0800" stop="20261226084000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226084000 +0800" stop="20261226090500 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:舟山美食</title>
-    <desc lang="zh">环球寻源:舟山美食</desc>
-  </programme>
-<programme start="20261226090500 +0800" stop="20261226091000 +0800" channel="环球旅游">
-    <title lang="zh">唱响公益旋律</title>
-    <desc lang="zh">唱响公益旋律</desc>
-  </programme>
-<programme start="20261226091000 +0800" stop="20261226094000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226094000 +0800" stop="20261226100000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226100000 +0800" stop="20261226101000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226101000 +0800" stop="20261226102000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226102000 +0800" stop="20261226103000 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:燕之坊</title>
-    <desc lang="zh">环球寻源:燕之坊</desc>
-  </programme>
-<programme start="20261226103000 +0800" stop="20261226103500 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226103500 +0800" stop="20261226105500 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226105500 +0800" stop="20261226112000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226112000 +0800" stop="20261226112500 +0800" channel="环球旅游">
-    <title lang="zh">十堰宣传片</title>
-    <desc lang="zh">十堰宣传片</desc>
-  </programme>
-<programme start="20261226112500 +0800" stop="20261226113000 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226113000 +0800" stop="20261226115000 +0800" channel="环球旅游">
-    <title lang="zh">湖北恩施</title>
-  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
-<programme start="20261226115000 +0800" stop="20261226120500 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
-    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
-  </programme>
-<programme start="20261226120500 +0800" stop="20261226123000 +0800" channel="环球旅游">
-    <title lang="zh">华夏寻珍:鉴宝</title>
-    <desc lang="zh">华夏寻珍:鉴宝</desc>
-  </programme>
-<programme start="20261226123000 +0800" stop="20261226125000 +0800" channel="环球旅游">
-    <title lang="zh">湖北十堰</title>
-  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
-<programme start="20261226125000 +0800" stop="20261226130000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226130000 +0800" stop="20261226132000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226132000 +0800" stop="20261226133000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226133000 +0800" stop="20261226134000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226134000 +0800" stop="20261226140500 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:舟山美食</title>
-    <desc lang="zh">环球寻源:舟山美食</desc>
-  </programme>
-<programme start="20261226140500 +0800" stop="20261226141000 +0800" channel="环球旅游">
-    <title lang="zh">唱响公益旋律</title>
-    <desc lang="zh">唱响公益旋律</desc>
-  </programme>
-<programme start="20261226141000 +0800" stop="20261226144000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226144000 +0800" stop="20261226150000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226150000 +0800" stop="20261226151000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226151000 +0800" stop="20261226152000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226152000 +0800" stop="20261226153000 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:燕之坊</title>
-    <desc lang="zh">环球寻源:燕之坊</desc>
-  </programme>
-<programme start="20261226153000 +0800" stop="20261226153500 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226153500 +0800" stop="20261226155500 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226155500 +0800" stop="20261226162000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226162000 +0800" stop="20261226162500 +0800" channel="环球旅游">
-    <title lang="zh">十堰宣传片</title>
-    <desc lang="zh">十堰宣传片</desc>
-  </programme>
-<programme start="20261226162500 +0800" stop="20261226163000 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226163000 +0800" stop="20261226165000 +0800" channel="环球旅游">
-    <title lang="zh">湖北恩施</title>
-  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
-<programme start="20261226165000 +0800" stop="20261226170500 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
-    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
-  </programme>
-<programme start="20261226170500 +0800" stop="20261226173000 +0800" channel="环球旅游">
-    <title lang="zh">华夏寻珍:鉴宝</title>
-    <desc lang="zh">华夏寻珍:鉴宝</desc>
-  </programme>
-<programme start="20261226173000 +0800" stop="20261226175000 +0800" channel="环球旅游">
-    <title lang="zh">湖北十堰</title>
-  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
-<programme start="20261226175000 +0800" stop="20261226180000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226180000 +0800" stop="20261226190000 +0800" channel="环球旅游">
-    <title lang="zh">青少年文艺节目展播(6)</title>
-  <desc lang="zh">青少年文艺节目展播是一档青少年才艺展示类栏目，呈现青少年群体的歌舞、器乐、朗诵等文艺表演，为年轻一代提供展示艺术才华的舞台。</desc></programme>
-<programme start="20261226190000 +0800" stop="20261226191000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226191000 +0800" stop="20261226194000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226194000 +0800" stop="20261226200000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226200000 +0800" stop="20261226201000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226201000 +0800" stop="20261226202000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226202000 +0800" stop="20261226203000 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:燕之坊</title>
-    <desc lang="zh">环球寻源:燕之坊</desc>
-  </programme>
-<programme start="20261226203000 +0800" stop="20261226203500 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226203500 +0800" stop="20261226205500 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226205500 +0800" stop="20261226212000 +0800" channel="环球旅游">
-    <title lang="zh">钱币里的中国</title>
-    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
-  </programme>
-<programme start="20261226212000 +0800" stop="20261226212500 +0800" channel="环球旅游">
-    <title lang="zh">十堰宣传片</title>
-    <desc lang="zh">十堰宣传片</desc>
-  </programme>
-<programme start="20261226212500 +0800" stop="20261226213000 +0800" channel="环球旅游">
-    <title lang="zh">公益广告获奖作品</title>
-    <desc lang="zh">公益广告获奖作品</desc>
-  </programme>
-<programme start="20261226213000 +0800" stop="20261226215000 +0800" channel="环球旅游">
-    <title lang="zh">湖北恩施</title>
-  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
-<programme start="20261226215000 +0800" stop="20261226220500 +0800" channel="环球旅游">
-    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
-    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
-  </programme>
-<programme start="20261226220500 +0800" stop="20261226223000 +0800" channel="环球旅游">
-    <title lang="zh">华夏寻珍:鉴宝</title>
-    <desc lang="zh">华夏寻珍:鉴宝</desc>
-  </programme>
-<programme start="20261226223000 +0800" stop="20261226225000 +0800" channel="环球旅游">
-    <title lang="zh">湖北十堰</title>
-  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
-<programme start="20261226225000 +0800" stop="20261226230000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226230000 +0800" stop="20261226232000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
-<programme start="20261226232000 +0800" stop="20261226233000 +0800" channel="环球旅游">
-    <title lang="zh">科普好书</title>
-    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
-  </programme>
-<programme start="20261226233000 +0800" stop="20261226234000 +0800" channel="环球旅游">
-    <title lang="zh">京彩之旅-大美房山</title>
-    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
-  </programme>
-<programme start="20261226234000 +0800" stop="20261227000000 +0800" channel="环球旅游">
-    <title lang="zh">新疆和田</title>
-  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
 <programme start="20261227000000 +0800" stop="20261227003000 +0800" channel="环球旅游">
     <title lang="zh">爱上川菜、寰行迹</title>
     <desc lang="zh">爱上川菜、寰行迹</desc>
@@ -2183,6 +1912,289 @@
     <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
   </programme>
 <programme start="20270102234000 +0800" stop="20270103000000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103000000 +0800" stop="20270103003000 +0800" channel="环球旅游">
+    <title lang="zh">爱上川菜、寰行迹</title>
+    <desc lang="zh">爱上川菜、寰行迹</desc>
+  </programme>
+<programme start="20270103003000 +0800" stop="20270103010000 +0800" channel="环球旅游">
+    <title lang="zh">乡间物语、小导游大视界</title>
+    <desc lang="zh">乡间物语、小导游大视界</desc>
+  </programme>
+<programme start="20270103010000 +0800" stop="20270103020000 +0800" channel="环球旅游">
+    <title lang="zh">岁月旋律</title>
+  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
+<programme start="20270103020000 +0800" stop="20270103023000 +0800" channel="环球旅游">
+    <title lang="zh">爱上川菜、寰行迹</title>
+    <desc lang="zh">爱上川菜、寰行迹</desc>
+  </programme>
+<programme start="20270103023000 +0800" stop="20270103030000 +0800" channel="环球旅游">
+    <title lang="zh">乡间物语、小导游大视界</title>
+    <desc lang="zh">乡间物语、小导游大视界</desc>
+  </programme>
+<programme start="20270103030000 +0800" stop="20270103040000 +0800" channel="环球旅游">
+    <title lang="zh">岁月旋律</title>
+  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
+<programme start="20270103040000 +0800" stop="20270103043000 +0800" channel="环球旅游">
+    <title lang="zh">爱上川菜、寰行迹</title>
+    <desc lang="zh">爱上川菜、寰行迹</desc>
+  </programme>
+<programme start="20270103043000 +0800" stop="20270103050000 +0800" channel="环球旅游">
+    <title lang="zh">乡间物语、小导游大视界</title>
+    <desc lang="zh">乡间物语、小导游大视界</desc>
+  </programme>
+<programme start="20270103050000 +0800" stop="20270103060000 +0800" channel="环球旅游">
+    <title lang="zh">岁月旋律</title>
+  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
+<programme start="20270103060000 +0800" stop="20270103063000 +0800" channel="环球旅游">
+    <title lang="zh">爱上川菜、寰行迹</title>
+    <desc lang="zh">爱上川菜、寰行迹</desc>
+  </programme>
+<programme start="20270103063000 +0800" stop="20270103070000 +0800" channel="环球旅游">
+    <title lang="zh">乡间物语、小导游大视界</title>
+    <desc lang="zh">乡间物语、小导游大视界</desc>
+  </programme>
+<programme start="20270103070000 +0800" stop="20270103080000 +0800" channel="环球旅游">
+    <title lang="zh">岁月旋律</title>
+  <desc lang="zh">岁月旋律是一档经典音乐欣赏类栏目，播放各个年代的经典歌曲与优美旋律，以音乐串联时光记忆，带领观众在动人歌声中回味岁月故事。</desc></programme>
+<programme start="20270103080000 +0800" stop="20270103082000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103082000 +0800" stop="20270103083000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103083000 +0800" stop="20270103084000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103084000 +0800" stop="20270103090500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:舟山美食</title>
+    <desc lang="zh">环球寻源:舟山美食</desc>
+  </programme>
+<programme start="20270103090500 +0800" stop="20270103091000 +0800" channel="环球旅游">
+    <title lang="zh">唱响公益旋律</title>
+    <desc lang="zh">唱响公益旋律</desc>
+  </programme>
+<programme start="20270103091000 +0800" stop="20270103094000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103094000 +0800" stop="20270103100000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103100000 +0800" stop="20270103101000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103101000 +0800" stop="20270103102000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103102000 +0800" stop="20270103103000 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:燕之坊</title>
+    <desc lang="zh">环球寻源:燕之坊</desc>
+  </programme>
+<programme start="20270103103000 +0800" stop="20270103103500 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103103500 +0800" stop="20270103105500 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103105500 +0800" stop="20270103112000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103112000 +0800" stop="20270103112500 +0800" channel="环球旅游">
+    <title lang="zh">十堰宣传片</title>
+    <desc lang="zh">十堰宣传片</desc>
+  </programme>
+<programme start="20270103112500 +0800" stop="20270103113000 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103113000 +0800" stop="20270103115000 +0800" channel="环球旅游">
+    <title lang="zh">湖北恩施</title>
+  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
+<programme start="20270103115000 +0800" stop="20270103120500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
+    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
+  </programme>
+<programme start="20270103120500 +0800" stop="20270103123000 +0800" channel="环球旅游">
+    <title lang="zh">华夏寻珍:鉴宝</title>
+    <desc lang="zh">华夏寻珍:鉴宝</desc>
+  </programme>
+<programme start="20270103123000 +0800" stop="20270103125000 +0800" channel="环球旅游">
+    <title lang="zh">湖北十堰</title>
+  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
+<programme start="20270103125000 +0800" stop="20270103130000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103130000 +0800" stop="20270103132000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103132000 +0800" stop="20270103133000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103133000 +0800" stop="20270103134000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103134000 +0800" stop="20270103140500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:舟山美食</title>
+    <desc lang="zh">环球寻源:舟山美食</desc>
+  </programme>
+<programme start="20270103140500 +0800" stop="20270103141000 +0800" channel="环球旅游">
+    <title lang="zh">唱响公益旋律</title>
+    <desc lang="zh">唱响公益旋律</desc>
+  </programme>
+<programme start="20270103141000 +0800" stop="20270103144000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103144000 +0800" stop="20270103150000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103150000 +0800" stop="20270103151000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103151000 +0800" stop="20270103152000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103152000 +0800" stop="20270103153000 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:燕之坊</title>
+    <desc lang="zh">环球寻源:燕之坊</desc>
+  </programme>
+<programme start="20270103153000 +0800" stop="20270103153500 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103153500 +0800" stop="20270103155500 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103155500 +0800" stop="20270103162000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103162000 +0800" stop="20270103162500 +0800" channel="环球旅游">
+    <title lang="zh">十堰宣传片</title>
+    <desc lang="zh">十堰宣传片</desc>
+  </programme>
+<programme start="20270103162500 +0800" stop="20270103163000 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103163000 +0800" stop="20270103165000 +0800" channel="环球旅游">
+    <title lang="zh">湖北恩施</title>
+  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
+<programme start="20270103165000 +0800" stop="20270103170500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
+    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
+  </programme>
+<programme start="20270103170500 +0800" stop="20270103173000 +0800" channel="环球旅游">
+    <title lang="zh">华夏寻珍:鉴宝</title>
+    <desc lang="zh">华夏寻珍:鉴宝</desc>
+  </programme>
+<programme start="20270103173000 +0800" stop="20270103175000 +0800" channel="环球旅游">
+    <title lang="zh">湖北十堰</title>
+  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
+<programme start="20270103175000 +0800" stop="20270103180000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103180000 +0800" stop="20270103182000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103182000 +0800" stop="20270103183000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103183000 +0800" stop="20270103184000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103184000 +0800" stop="20270103190500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:舟山美食</title>
+    <desc lang="zh">环球寻源:舟山美食</desc>
+  </programme>
+<programme start="20270103190500 +0800" stop="20270103191000 +0800" channel="环球旅游">
+    <title lang="zh">唱响公益旋律</title>
+    <desc lang="zh">唱响公益旋律</desc>
+  </programme>
+<programme start="20270103191000 +0800" stop="20270103194000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103194000 +0800" stop="20270103200000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103200000 +0800" stop="20270103201000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103201000 +0800" stop="20270103202000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103202000 +0800" stop="20270103203000 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:燕之坊</title>
+    <desc lang="zh">环球寻源:燕之坊</desc>
+  </programme>
+<programme start="20270103203000 +0800" stop="20270103203500 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103203500 +0800" stop="20270103205500 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103205500 +0800" stop="20270103212000 +0800" channel="环球旅游">
+    <title lang="zh">钱币里的中国</title>
+    <desc lang="zh">融合钱币文化与生态保护的创新节目，通过钱币讲述生态环境变迁和保护的感人故事。</desc>
+  </programme>
+<programme start="20270103212000 +0800" stop="20270103212500 +0800" channel="环球旅游">
+    <title lang="zh">十堰宣传片</title>
+    <desc lang="zh">十堰宣传片</desc>
+  </programme>
+<programme start="20270103212500 +0800" stop="20270103213000 +0800" channel="环球旅游">
+    <title lang="zh">公益广告获奖作品</title>
+    <desc lang="zh">公益广告获奖作品</desc>
+  </programme>
+<programme start="20270103213000 +0800" stop="20270103215000 +0800" channel="环球旅游">
+    <title lang="zh">湖北恩施</title>
+  <desc lang="zh">湖北恩施是一部旅游人文纪录片，展现恩施土家族苗族自治州的奇山秀水、民族风情与特色物产，以优美镜头记录武陵山区的自然奇观与多彩民族文化，令人心驰神往，沉醉于其中。</desc></programme>
+<programme start="20270103215000 +0800" stop="20270103220500 +0800" channel="环球旅游">
+    <title lang="zh">环球寻源:丰宁、黄旗小米</title>
+    <desc lang="zh">环球寻源:丰宁、黄旗小米</desc>
+  </programme>
+<programme start="20270103220500 +0800" stop="20270103223000 +0800" channel="环球旅游">
+    <title lang="zh">华夏寻珍:鉴宝</title>
+    <desc lang="zh">华夏寻珍:鉴宝</desc>
+  </programme>
+<programme start="20270103223000 +0800" stop="20270103225000 +0800" channel="环球旅游">
+    <title lang="zh">湖北十堰</title>
+  <desc lang="zh">湖北十堰是一部旅游人文纪录片，呈现十堰市的武当山道教文化、丹江口水源地与汽车城工业风貌，展现鄂西北山水人文与现代产业的交融之美，尽显这座城市的独特魅力与风采神韵。</desc></programme>
+<programme start="20270103225000 +0800" stop="20270103230000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103230000 +0800" stop="20270103232000 +0800" channel="环球旅游">
+    <title lang="zh">新疆和田</title>
+  <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
+<programme start="20270103232000 +0800" stop="20270103233000 +0800" channel="环球旅游">
+    <title lang="zh">科普好书</title>
+    <desc lang="zh">推介优秀生态环境科普读物的节目，向观众传播生态保护理念和科学知识。</desc>
+  </programme>
+<programme start="20270103233000 +0800" stop="20270103234000 +0800" channel="环球旅游">
+    <title lang="zh">京彩之旅-大美房山</title>
+    <desc lang="zh">旅游节目，介绍北京房山的自然风光与文化景点。</desc>
+  </programme>
+<programme start="20270103234000 +0800" stop="20270104000000 +0800" channel="环球旅游">
     <title lang="zh">新疆和田</title>
   <desc lang="zh">新疆和田是一部人文地理纪录片，深入记录和田地区的自然风光、维吾尔族风情与玉石文化，展现丝路重镇的悠久历史与大漠绿洲的独特魅力，呈现西域风情的绚丽多彩的美丽画卷。</desc></programme>
 </tv>

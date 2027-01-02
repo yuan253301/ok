@@ -15,67 +15,6 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5+.png" />
     <group>央视</group>
   </channel>
-<programme start="20261226003700 +0800" stop="20261226010700 +0800" channel="CCTV5+">
-    <title lang="zh">短道速滑世巡赛加拿大温哥华站</title>
-  </programme>
-<programme start="20261226010700 +0800" stop="20261226023600 +0800" channel="CCTV5+">
-    <title lang="zh">CBA:山西汾酒-青岛崂山啤酒</title>
-  </programme>
-<programme start="20261226023600 +0800" stop="20261226040000 +0800" channel="CCTV5+">
-    <title lang="zh">英超联赛第12轮:桑德兰-托特纳姆</title>
-  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
-<programme start="20261226040000 +0800" stop="20261226053000 +0800" channel="CCTV5+">
-    <title lang="zh">2026年中国网球公开赛女单半决赛</title>
-  </programme>
-<programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="CCTV5+">
-    <title lang="zh">国际篮联三人篮球世巡赛香港站</title>
-  </programme>
-<programme start="20261226060000 +0800" stop="20261226073000 +0800" channel="CCTV5+">
-    <title lang="zh">2026年世界田联钻石联赛洛桑站</title>
-  <desc lang="zh">2026年世界田联钻石联赛尤金站</desc></programme>
-<programme start="20261226073000 +0800" stop="20261226083000 +0800" channel="CCTV5+">
-    <title lang="zh">速度滑冰世界杯挪威斯塔万格站</title>
-  </programme>
-<programme start="20261226083000 +0800" stop="20261226100000 +0800" channel="CCTV5+">
-    <title lang="zh">CBA:北京控股-青岛崂山啤酒</title>
-  </programme>
-<programme start="20261226100000 +0800" stop="20261226110100 +0800" channel="CCTV5+">
-    <title lang="zh">2026年世界泳联短池游泳锦标赛</title>
-  </programme>
-<programme start="20261226110100 +0800" stop="20261226123100 +0800" channel="CCTV5+">
-    <title lang="zh">2026/2027意甲第16轮:米兰-科莫</title>
-  </programme>
-<programme start="20261226123100 +0800" stop="20261226140200 +0800" channel="CCTV5+">
-    <title lang="zh">2026年ATP年终总决赛半决赛</title>
-  </programme>
-<programme start="20261226140200 +0800" stop="20261226143200 +0800" channel="CCTV5+">
-    <title lang="zh">2026国际篮联三人篮球世界巡回赛</title>
-  <desc lang="zh">2026国际篮联三人篮球世界巡回赛</desc></programme>
-<programme start="20261226143200 +0800" stop="20261226153300 +0800" channel="CCTV5+">
-    <title lang="zh">短道速滑世界巡回赛韩国首尔站</title>
-  </programme>
-<programme start="20261226153300 +0800" stop="20261226163400 +0800" channel="CCTV5+">
-    <title lang="zh">2026年世界羽联世界巡回赛总决赛</title>
-  </programme>
-<programme start="20261226163400 +0800" stop="20261226180500 +0800" channel="CCTV5+">
-    <title lang="zh">花样滑冰大奖赛总决赛女子单人滑</title>
-  </programme>
-<programme start="20261226180500 +0800" stop="20261226193500 +0800" channel="CCTV5+">
-    <title lang="zh">CBA第18轮:上海久事-山东高速</title>
-  </programme>
-<programme start="20261226193500 +0800" stop="20261226210600 +0800" channel="CCTV5+">
-    <title lang="zh">国际乒联混合团体世界杯半决赛</title>
-  </programme>
-<programme start="20261226210600 +0800" stop="20261226220700 +0800" channel="CCTV5+">
-    <title lang="zh">华彩2026:CMG体育记忆(5)</title>
-  </programme>
-<programme start="20261226220700 +0800" stop="20261226230800 +0800" channel="CCTV5+">
-    <title lang="zh">逐冰追雪</title>
-    <desc lang="zh">北京时间2020年12月3日《逐冰追雪》为您带来：勇敢者的冰雪项目——跳台滑雪；跳台滑雪世界杯芬兰卢卡站赛况；花滑中国杯闪耀重庆，众星展望新赛季。</desc>
-  </programme>
-<programme start="20261226230800 +0800" stop="20261227003800 +0800" channel="CCTV5+">
-    <title lang="zh">2026/2027赛季斯诺克国际锦标赛</title>
-  </programme>
 <programme start="20261227003800 +0800" stop="20261227010600 +0800" channel="CCTV5+">
     <title lang="zh">短道速滑世界巡回赛蒙特利尔站</title>
   </programme>
@@ -506,5 +445,62 @@
   </programme>
 <programme start="20270102225500 +0800" stop="20270103010600 +0800" channel="CCTV5+">
     <title lang="zh">英超第19轮:阿森纳-伊普斯威奇</title>
+  </programme>
+<programme start="20270103010600 +0800" stop="20270103023600 +0800" channel="CCTV5+">
+    <title lang="zh">CBA:浙江稠州金租-山西汾酒</title>
+  </programme>
+<programme start="20270103023600 +0800" stop="20270103040000 +0800" channel="CCTV5+">
+    <title lang="zh">英超联赛第15轮:阿森纳-伯恩茅斯</title>
+  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
+<programme start="20270103040000 +0800" stop="20270103053000 +0800" channel="CCTV5+">
+    <title lang="zh">2026年中国网球公开赛女单决赛</title>
+  </programme>
+<programme start="20270103053000 +0800" stop="20270103060000 +0800" channel="CCTV5+">
+    <title lang="zh">国际篮联三人篮球世巡赛总决赛</title>
+  </programme>
+<programme start="20270103060000 +0800" stop="20270103073000 +0800" channel="CCTV5+">
+    <title lang="zh">世界田联钻石联赛斯德哥尔摩站</title>
+  </programme>
+<programme start="20270103073000 +0800" stop="20270103090000 +0800" channel="CCTV5+">
+    <title lang="zh">2026/2027赛季斯诺克国际锦标赛</title>
+  </programme>
+<programme start="20270103090000 +0800" stop="20270103103000 +0800" channel="CCTV5+">
+    <title lang="zh">CBA第21轮:上海久事-北京首钢</title>
+  </programme>
+<programme start="20270103103000 +0800" stop="20270103113100 +0800" channel="CCTV5+">
+    <title lang="zh">速度滑冰世界杯挪威斯塔万格站</title>
+  </programme>
+<programme start="20270103113100 +0800" stop="20270103122700 +0800" channel="CCTV5+">
+    <title lang="zh">2026年世界职业拳王争霸赛</title>
+  </programme>
+<programme start="20270103122700 +0800" stop="20270103133000 +0800" channel="CCTV5+">
+    <title lang="zh">国际马联场地障碍世界杯米赫伦站</title>
+  </programme>
+<programme start="20270103133000 +0800" stop="20270103134700 +0800" channel="CCTV5+">
+    <title lang="zh">荣耀十分:2026世界泳联短池游泳</title>
+  </programme>
+<programme start="20270103134700 +0800" stop="20270103151800 +0800" channel="CCTV5+">
+    <title lang="zh">英超联赛第18轮:埃弗顿-曼城</title>
+  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
+<programme start="20270103151800 +0800" stop="20270103165100 +0800" channel="CCTV5+">
+    <title lang="zh">花样滑冰大奖赛总决赛双人滑</title>
+  </programme>
+<programme start="20270103165100 +0800" stop="20270103182200 +0800" channel="CCTV5+">
+    <title lang="zh">CBA第21轮:广东东阳光-北京控股</title>
+  <desc lang="zh">CBA第4轮:广东东阳光-宁波町渥</desc></programme>
+<programme start="20270103182200 +0800" stop="20270103192500 +0800" channel="CCTV5+">
+    <title lang="zh">华彩2026:CMG体育记忆(13)</title>
+  </programme>
+<programme start="20270103192500 +0800" stop="20270103213500 +0800" channel="CCTV5+">
+    <title lang="zh">意甲联赛第17轮:国际米兰-萨索洛</title>
+  </programme>
+<programme start="20270103213500 +0800" stop="20270103215500 +0800" channel="CCTV5+">
+    <title lang="zh">精彩一刻:蹦床世界杯里乔内站</title>
+  <desc lang="zh">精彩一刻:斯诺克世界公开赛</desc></programme>
+<programme start="20270103215500 +0800" stop="20270103225500 +0800" channel="CCTV5+">
+    <title lang="zh">2026/2027法甲第15轮:勒芒-里昂</title>
+  </programme>
+<programme start="20270103225500 +0800" stop="20270104000500 +0800" channel="CCTV5+">
+    <title lang="zh">2026/2027法甲第15轮:勒芒-里昂</title>
   </programme>
 </tv>

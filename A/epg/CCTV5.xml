@@ -15,91 +15,6 @@
     <icon src="https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5.png" />
     <group>央视</group>
   </channel>
-<programme start="20261226000500 +0800" stop="20261226010600 +0800" channel="CCTV5">
-    <title lang="zh">2026年世界举重锦标赛</title>
-  </programme>
-<programme start="20261226010600 +0800" stop="20261226023600 +0800" channel="CCTV5">
-    <title lang="zh">英超联赛第13轮:曼城-利兹联</title>
-  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
-<programme start="20261226023600 +0800" stop="20261226040000 +0800" channel="CCTV5">
-    <title lang="zh">CBA第16轮:北京首钢-辽宁本钢</title>
-  </programme>
-<programme start="20261226040000 +0800" stop="20261226053000 +0800" channel="CCTV5">
-    <title lang="zh">2026年世界田联钻石联赛苏黎世站</title>
-  <desc lang="zh">2026年世界田联钻石联赛尤金站</desc></programme>
-<programme start="20261226053000 +0800" stop="20261226055500 +0800" channel="CCTV5">
-    <title lang="zh">精品赛事记录:2026年射箭世界杯</title>
-  </programme>
-<programme start="20261226055500 +0800" stop="20261226060000 +0800" channel="CCTV5">
-    <title lang="zh">中华人民共和国国歌</title>
-    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
-  </programme>
-<programme start="20261226060000 +0800" stop="20261226063000 +0800" channel="CCTV5">
-    <title lang="zh">英格兰足球超级联赛第11轮集锦</title>
-  </programme>
-<programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="CCTV5">
-    <title lang="zh">健身动起来</title>
-    <desc lang="zh">中央电视台体育频道《健身动起来》——集欣赏性、教学性、娱乐性、互动性于一体的大众健身栏目。</desc>
-  </programme>
-<programme start="20261226070000 +0800" stop="20261226080300 +0800" channel="CCTV5">
-    <title lang="zh">体坛晨报</title>
-    <desc lang="zh">早看早听早知道，为您开启体育的一天。</desc>
-  </programme>
-<programme start="20261226080300 +0800" stop="20261226083000 +0800" channel="CCTV5">
-    <title lang="zh">跳台滑雪世界杯奥地利欣岑巴赫站</title>
-  </programme>
-<programme start="20261226083000 +0800" stop="20261226095500 +0800" channel="CCTV5">
-    <title lang="zh">英超联赛第16轮:桑德兰-水晶宫</title>
-  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
-<programme start="20261226095500 +0800" stop="20261226112000 +0800" channel="CCTV5">
-    <title lang="zh">2026年ATP年终总决赛半决赛</title>
-  </programme>
-<programme start="20261226112000 +0800" stop="20261226123000 +0800" channel="CCTV5">
-    <title lang="zh">2026/2027NBA常规赛:掘金-勇士</title>
-  </programme>
-<programme start="20261226123000 +0800" stop="20261226124500 +0800" channel="CCTV5">
-    <title lang="zh">体坛快讯</title>
-    <desc lang="zh">《体坛快讯》是中央电视台体育频道全力打造的品牌栏目。中央电视台体育频道是国内创办最早、规模最大、拥有众多顶级赛事国内独家报道权的专业体育频道，于1995年1月1日正式开播，通过亚太1A卫星覆盖全国，每天平均播出16小时以上。中央电视台体育频道自2005年9月5日起全面改版，实现全天24小时播出。新改版的体育频道突出赛事、加强新闻、改进编排，在原有的早中晚三档体育新闻栏目《早安中国》、《体坛快讯》和《体育世界》基础上，新增两个半小时左右的新闻栏目，分别在早上7点和晚间24点播出。另外，体育频道将增加体育赛事的转播和国际顶级赛事的重播，形成赛事转播和新闻报道两条主线的风格。每逢在国内举办的重大赛事，如2008年北京奥运会，2010年亚运会，《体坛快讯》都更会在名称和形式上进行革新来适应赛事报道的需要。《体坛快讯》是中央电视台体育频道的一个特色栏目，播出时间为每天中午12点。它在第一时间将世界各地的体育新闻动态以图文形式播放给电视观众，深受一些体育迷的喜爱，自从创办以来收视率不断攀升。《体坛快讯》紧循体育频道以新世纪、新形象为宗旨，让中国亿万观众与世界体育同行，分享世界杯狂欢盛宴，亲历奥运会精彩全程，体验欧洲杯群雄逐鹿。《体坛快讯》体育热点问题追踪报道、全民健身及娱乐、体育知识普及教育等。体育频道每年把三大赛事、六项联赛、一千二百场赛事结果给广大电视观众，深受体育爱好者的喜爱。</desc>
-  </programme>
-<programme start="20261226124500 +0800" stop="20261226140500 +0800" channel="CCTV5">
-    <title lang="zh">2026/2027NBA常规赛:掘金-勇士</title>
-  </programme>
-<programme start="20261226140500 +0800" stop="20261226142800 +0800" channel="CCTV5">
-    <title lang="zh">艺术里的奥林匹克</title>
-    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
-  </programme>
-<programme start="20261226142800 +0800" stop="20261226153100 +0800" channel="CCTV5">
-    <title lang="zh">2026年世界泳联短池游泳锦标赛</title>
-  </programme>
-<programme start="20261226153100 +0800" stop="20261226165500 +0800" channel="CCTV5">
-    <title lang="zh">CBA第18轮:上海久事-山东高速</title>
-  </programme>
-<programme start="20261226165500 +0800" stop="20261226170000 +0800" channel="CCTV5">
-    <title lang="zh">健身动起来</title>
-    <desc lang="zh">中央电视台体育频道《健身动起来》——集欣赏性、教学性、娱乐性、互动性于一体的大众健身栏目。</desc>
-  </programme>
-<programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="CCTV5">
-    <title lang="zh">雪车世界杯意大利科尔蒂纳站</title>
-  </programme>
-<programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="CCTV5">
-    <title lang="zh">国际篮联三人篮球世巡赛总决赛</title>
-  </programme>
-<programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="CCTV5">
-    <title lang="zh">体育新闻</title>
-    <desc lang="zh">《体育新闻》是中央电视台体育频道全力打造的品牌栏目。中央电视台体育频道是国内创办最早、规模最大、拥有界众多顶级赛事国内独家报道权的专业体育频道，占据全国体育电视节目 80 ％以上收视份额。于1995年1月1日正式开播，通过亚太1A卫星覆盖全国，每天平均播出16小时以上。最全面的播报，通过超越时空界限，接收寰宇体坛最前沿、最全面、最丰富的国内外体育讯息。报道与世界同步，发生在地球每一个空间和时间的体育事件就在您的眼前，足不出户，国际国内体坛风云了然于胸，尽情饕餮。每日就国内外的体坛资讯做出最及时、全面的报道,并对世界、奥运会、欧洲五大联赛、NBA、乒乓球、网球等诸多体育赛事,精心制作专辑或访谈专题进行报道。最及时的体坛资讯，最权威的新闻报道，一切尽在CCTV5体育新闻。</desc>
-  </programme>
-<programme start="20261226183000 +0800" stop="20261226193000 +0800" channel="CCTV5">
-    <title lang="zh">华彩2026:CMG体育记忆(6)</title>
-  </programme>
-<programme start="20261226193000 +0800" stop="20261226215500 +0800" channel="CCTV5">
-    <title lang="zh">CBA第18轮:北京首钢-广东东阳光</title>
-  <desc lang="zh">CBA第4轮:广东东阳光-宁波町渥</desc></programme>
-<programme start="20261226215500 +0800" stop="20261226225500 +0800" channel="CCTV5">
-    <title lang="zh">WTT总决赛2026比赛</title>
-  </programme>
-<programme start="20261226225500 +0800" stop="20261227010600 +0800" channel="CCTV5">
-    <title lang="zh">英超联赛:伊普斯威奇-布伦特福德</title>
-  </programme>
 <programme start="20261227010600 +0800" stop="20261227023600 +0800" channel="CCTV5">
     <title lang="zh">2026国际足联U17世界杯决赛</title>
   </programme>
@@ -517,7 +432,7 @@
   </programme>
 <programme start="20261231170000 +0800" stop="20261231180000 +0800" channel="CCTV5">
     <title lang="zh">健康舞起来-首届CMG广场舞大赛</title>
-  <desc lang="zh">健康舞起来-首届CMG广场舞大赛</desc></programme>
+  <desc lang="zh">《健康舞起来》是中央电视台体育频道的一档大众健身栏目。该栏目集欣赏性、教学性、娱乐性、互动性于一体，以展示和教授大众健身方式中的健身舞蹈为节目主要内容，与当年的《健美五分钟》一脉相承并成长发展为25分钟。栏目于2026年8月播出了首届CMG广场舞大赛的相关内容，并于2026年8月8日举办了首届CMG广场舞大赛。</desc></programme>
 <programme start="20261231180000 +0800" stop="20261231183000 +0800" channel="CCTV5">
     <title lang="zh">体育新闻</title>
     <desc lang="zh">《体育新闻》是中央电视台体育频道全力打造的品牌栏目。中央电视台体育频道是国内创办最早、规模最大、拥有界众多顶级赛事国内独家报道权的专业体育频道，占据全国体育电视节目 80 ％以上收视份额。于1995年1月1日正式开播，通过亚太1A卫星覆盖全国，每天平均播出16小时以上。最全面的播报，通过超越时空界限，接收寰宇体坛最前沿、最全面、最丰富的国内外体育讯息。报道与世界同步，发生在地球每一个空间和时间的体育事件就在您的眼前，足不出户，国际国内体坛风云了然于胸，尽情饕餮。每日就国内外的体坛资讯做出最及时、全面的报道,并对世界、奥运会、欧洲五大联赛、NBA、乒乓球、网球等诸多体育赛事,精心制作专辑或访谈专题进行报道。最及时的体坛资讯，最权威的新闻报道，一切尽在CCTV5体育新闻。</desc>
@@ -620,7 +535,7 @@
   </programme>
 <programme start="20270101160000 +0800" stop="20270101170000 +0800" channel="CCTV5">
     <title lang="zh">健康舞起来-首届CMG广场舞大赛</title>
-  <desc lang="zh">健康舞起来-首届CMG广场舞大赛</desc></programme>
+  <desc lang="zh">《健康舞起来》是中央电视台体育频道的一档大众健身栏目。该栏目集欣赏性、教学性、娱乐性、互动性于一体，以展示和教授大众健身方式中的健身舞蹈为节目主要内容，与当年的《健美五分钟》一脉相承并成长发展为25分钟。栏目于2026年8月播出了首届CMG广场舞大赛的相关内容，并于2026年8月8日举办了首届CMG广场舞大赛。</desc></programme>
 <programme start="20270101170000 +0800" stop="20270101180000 +0800" channel="CCTV5">
     <title lang="zh">运动一起赢</title>
     <desc lang="zh">《运动一起赢》节目是中央广播电视总台体育青少节目中心打造的一档电视与新媒体深度融合的节目。节目致力于宣传和推广群众体育赛事，推动全民健身、科学运动，打造总台全民健身赛事大IP。</desc>
@@ -710,7 +625,7 @@
   </programme>
 <programme start="20270102143000 +0800" stop="20270102153000 +0800" channel="CCTV5">
     <title lang="zh">健康舞起来-首届CMG广场舞大赛</title>
-  <desc lang="zh">健康舞起来-首届CMG广场舞大赛</desc></programme>
+  <desc lang="zh">《健康舞起来》是中央电视台体育频道的一档大众健身栏目。该栏目集欣赏性、教学性、娱乐性、互动性于一体，以展示和教授大众健身方式中的健身舞蹈为节目主要内容，与当年的《健美五分钟》一脉相承并成长发展为25分钟。栏目于2026年8月播出了首届CMG广场舞大赛的相关内容，并于2026年8月8日举办了首届CMG广场舞大赛。</desc></programme>
 <programme start="20270102153000 +0800" stop="20270102173000 +0800" channel="CCTV5">
     <title lang="zh">中国排球超级联赛女子第12轮</title>
   </programme>
@@ -732,5 +647,90 @@
   </programme>
 <programme start="20270102225500 +0800" stop="20270103000000 +0800" channel="CCTV5">
     <title lang="zh">意甲联赛第17轮:佛罗伦萨-拉齐奥</title>
+  </programme>
+<programme start="20270103000000 +0800" stop="20270103020500 +0800" channel="CCTV5">
+    <title lang="zh">法甲联赛第15轮:布雷斯特-马赛</title>
+  </programme>
+<programme start="20270103020500 +0800" stop="20270103023600 +0800" channel="CCTV5">
+    <title lang="zh">短道速滑世界巡回赛温哥华站</title>
+  </programme>
+<programme start="20270103023600 +0800" stop="20270103040000 +0800" channel="CCTV5">
+    <title lang="zh">CBA:山西汾酒-福建晋江文旅</title>
+  </programme>
+<programme start="20270103040000 +0800" stop="20270103052000 +0800" channel="CCTV5">
+    <title lang="zh">2026年世界田联钻石联赛多哈站</title>
+  <desc lang="zh">2026年世界田联钻石联赛尤金站</desc></programme>
+<programme start="20270103052000 +0800" stop="20270103053000 +0800" channel="CCTV5">
+    <title lang="zh">荣耀十分:场地自行车世界锦标赛</title>
+  </programme>
+<programme start="20270103053000 +0800" stop="20270103055500 +0800" channel="CCTV5">
+    <title lang="zh">2026年射箭世界杯中国站</title>
+  <desc lang="zh">2026年射箭世界杯中国站</desc></programme>
+<programme start="20270103055500 +0800" stop="20270103060000 +0800" channel="CCTV5">
+    <title lang="zh">中华人民共和国国歌</title>
+    <desc lang="zh">垫片，播放中华人民共和国国歌。</desc>
+  </programme>
+<programme start="20270103060000 +0800" stop="20270103063000 +0800" channel="CCTV5">
+    <title lang="zh">2026/2027英超联赛第14轮集锦</title>
+  </programme>
+<programme start="20270103063000 +0800" stop="20270103070000 +0800" channel="CCTV5">
+    <title lang="zh">健身动起来</title>
+    <desc lang="zh">中央电视台体育频道《健身动起来》——集欣赏性、教学性、娱乐性、互动性于一体的大众健身栏目。</desc>
+  </programme>
+<programme start="20270103070000 +0800" stop="20270103080400 +0800" channel="CCTV5">
+    <title lang="zh">体坛晨报</title>
+    <desc lang="zh">早看早听早知道，为您开启体育的一天。</desc>
+  </programme>
+<programme start="20270103080400 +0800" stop="20270103093000 +0800" channel="CCTV5">
+    <title lang="zh">英超联赛第18轮:富勒姆-阿森纳</title>
+  <desc lang="zh">英超联赛第5轮:伯恩茅斯-利物浦</desc></programme>
+<programme start="20270103093000 +0800" stop="20270103110000 +0800" channel="CCTV5">
+    <title lang="zh">健康舞起来-首届CMG广场舞大赛</title>
+  <desc lang="zh">《健康舞起来》是中央电视台体育频道的一档大众健身栏目。该栏目集欣赏性、教学性、娱乐性、互动性于一体，以展示和教授大众健身方式中的健身舞蹈为节目主要内容，与当年的《健美五分钟》一脉相承并成长发展为25分钟。栏目于2026年8月播出了首届CMG广场舞大赛的相关内容，并于2026年8月8日举办了首届CMG广场舞大赛。</desc></programme>
+<programme start="20270103110000 +0800" stop="20270103120000 +0800" channel="CCTV5">
+    <title lang="zh">NBA常规赛:凯尔特人-开拓者</title>
+  </programme>
+<programme start="20270103120000 +0800" stop="20270103121500 +0800" channel="CCTV5">
+    <title lang="zh">体坛快讯</title>
+    <desc lang="zh">《体坛快讯》是中央电视台体育频道全力打造的品牌栏目。中央电视台体育频道是国内创办最早、规模最大、拥有众多顶级赛事国内独家报道权的专业体育频道，于1995年1月1日正式开播，通过亚太1A卫星覆盖全国，每天平均播出16小时以上。中央电视台体育频道自2005年9月5日起全面改版，实现全天24小时播出。新改版的体育频道突出赛事、加强新闻、改进编排，在原有的早中晚三档体育新闻栏目《早安中国》、《体坛快讯》和《体育世界》基础上，新增两个半小时左右的新闻栏目，分别在早上7点和晚间24点播出。另外，体育频道将增加体育赛事的转播和国际顶级赛事的重播，形成赛事转播和新闻报道两条主线的风格。每逢在国内举办的重大赛事，如2008年北京奥运会，2010年亚运会，《体坛快讯》都更会在名称和形式上进行革新来适应赛事报道的需要。《体坛快讯》是中央电视台体育频道的一个特色栏目，播出时间为每天中午12点。它在第一时间将世界各地的体育新闻动态以图文形式播放给电视观众，深受一些体育迷的喜爱，自从创办以来收视率不断攀升。《体坛快讯》紧循体育频道以新世纪、新形象为宗旨，让中国亿万观众与世界体育同行，分享世界杯狂欢盛宴，亲历奥运会精彩全程，体验欧洲杯群雄逐鹿。《体坛快讯》体育热点问题追踪报道、全民健身及娱乐、体育知识普及教育等。体育频道每年把三大赛事、六项联赛、一千二百场赛事结果给广大电视观众，深受体育爱好者的喜爱。</desc>
+  </programme>
+<programme start="20270103121500 +0800" stop="20270103133500 +0800" channel="CCTV5">
+    <title lang="zh">NBA常规赛:凯尔特人-开拓者</title>
+  </programme>
+<programme start="20270103133500 +0800" stop="20270103135500 +0800" channel="CCTV5">
+    <title lang="zh">艺术里的奥林匹克</title>
+    <desc lang="zh">《艺术里的奥林匹克》每期时长15分钟。这是一档以艺术的视角展示奥林匹克文化和奥林匹克精神的文化类精品节目，通过对古今中外与奥林匹克相关的艺术作品深度展示与解读，传递奥林匹克相互理解、友谊、团结和公平竞争的精神内涵。同时也展现出中国精神、中国价值、中国力量。</desc>
+  </programme>
+<programme start="20270103135500 +0800" stop="20270103145000 +0800" channel="CCTV5">
+    <title lang="zh">2026年世界羽联世界巡回赛总决赛</title>
+  </programme>
+<programme start="20270103145000 +0800" stop="20270103150000 +0800" channel="CCTV5">
+    <title lang="zh">荣耀十分:2026世界田联钻石联赛</title>
+  </programme>
+<programme start="20270103150000 +0800" stop="20270103170000 +0800" channel="CCTV5">
+    <title lang="zh">中国排球超级联赛男子第12轮</title>
+  </programme>
+<programme start="20270103170000 +0800" stop="20270103170500 +0800" channel="CCTV5">
+    <title lang="zh">健身动起来</title>
+    <desc lang="zh">中央电视台体育频道《健身动起来》——集欣赏性、教学性、娱乐性、互动性于一体的大众健身栏目。</desc>
+  </programme>
+<programme start="20270103170500 +0800" stop="20270103180000 +0800" channel="CCTV5">
+    <title lang="zh">2026年世界职业拳王争霸赛</title>
+  </programme>
+<programme start="20270103180000 +0800" stop="20270103183200 +0800" channel="CCTV5">
+    <title lang="zh">体育新闻</title>
+    <desc lang="zh">《体育新闻》是中央电视台体育频道全力打造的品牌栏目。中央电视台体育频道是国内创办最早、规模最大、拥有界众多顶级赛事国内独家报道权的专业体育频道，占据全国体育电视节目 80 ％以上收视份额。于1995年1月1日正式开播，通过亚太1A卫星覆盖全国，每天平均播出16小时以上。最全面的播报，通过超越时空界限，接收寰宇体坛最前沿、最全面、最丰富的国内外体育讯息。报道与世界同步，发生在地球每一个空间和时间的体育事件就在您的眼前，足不出户，国际国内体坛风云了然于胸，尽情饕餮。每日就国内外的体坛资讯做出最及时、全面的报道,并对世界、奥运会、欧洲五大联赛、NBA、乒乓球、网球等诸多体育赛事,精心制作专辑或访谈专题进行报道。最及时的体坛资讯，最权威的新闻报道，一切尽在CCTV5体育新闻。</desc>
+  </programme>
+<programme start="20270103183200 +0800" stop="20270103193000 +0800" channel="CCTV5">
+    <title lang="zh">华彩2026:CMG体育记忆(14)</title>
+  </programme>
+<programme start="20270103193000 +0800" stop="20270103215500 +0800" channel="CCTV5">
+    <title lang="zh">CBA第22轮:山东高速-山西汾酒</title>
+  </programme>
+<programme start="20270103215500 +0800" stop="20270103225500 +0800" channel="CCTV5">
+    <title lang="zh">英超第19轮:切尔西-纽卡斯尔联</title>
+  </programme>
+<programme start="20270103225500 +0800" stop="20270104000600 +0800" channel="CCTV5">
+    <title lang="zh">英超第19轮:切尔西-纽卡斯尔联</title>
   </programme>
 </tv>
